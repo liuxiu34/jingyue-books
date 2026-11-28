@@ -93,3 +93,25 @@
 | Laocoön | 人物 | **拉奥孔** | 1 | 古典神话人物/雕像。 |
 | Mr. Cratchit | 人物 | **克拉奇特先生** | 1 | 鲍勃的正式称呼 |
 | old Jacob | 人物 | **老雅各布** | 1 | 对马利的称呼 |
+
+## 翻译过程补充（各章译者发现并采用的表外专名）
+
+| 英文 | 中文译名 | 说明 |
+|---|---|---|
+| Dick Wilkins | 迪克·威尔金斯 | 费兹威格的学徒 |
+| Sir Roger de Coverley | 罗杰·德·科弗利爵士 | 乡村舞曲名 |
+| Jack Robinson | 杰克·罗宾逊 | 习语"快得像说一声杰克·罗宾逊" |
+| Genii | 神怪 | 《一千零一夜》语境 |
+| negus | 尼格斯甜酒 | 热调饮品 |
+| Norfolk Biffins | 诺福克"比芬"苹果 | 苹果品种 |
+| Twelfth-cake | 主显节蛋糕 | 节令食品 |
+| Twelfth-Night party | 主显节聚会 | |
+| Plenty's horn | 丰饶之角 | 典故 |
+| Glee / Catch | 格利歌 / 轮唱曲 | 聚会歌曲形式 |
+| Yes and No | "是与不是" | 聚会游戏名 |
+| How, When, and Where | "何人、何时、何地" | 聚会游戏名 |
+| old Scratch | 老魔王 | 魔鬼俗称，影射斯克鲁奇 |
+| farthing | 法新 | 旧币，1/4 便士 |
+| smoking bishop | "主教"热酒 | 圣诞热饮 |
+| strait-waistcoat | 约束衣 | |
+| Total-Abstinence Principle | 绝对戒绝原则 | 保留 spirits（鬼魂/烈酒）双关 |
