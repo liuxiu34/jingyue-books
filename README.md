@@ -2,7 +2,7 @@
 
 按国家分类的公版书 TXT 收藏（UTF-8，无版权头尾声明，章节标题用 `# 第X…` / `# Chapter` 格式）。
 
-**总计：374 本独立书，374 个文件**（其中 0 个为重复副本，md5 与正本完全相同；中文 32 本；其余为外文待翻——非英语原文已用【】标注：日语原文 5 本、西语 4 本、葡语 4 本，其余 329 本为英文原著或英译本）
+**总计：373 本独立书，373 个文件**（其中 0 个为重复副本，md5 与正本完全相同；中文 31 本；其余为外文待翻——非英语原文已用【】标注：日语原文 5 本、西语 4 本、葡语 4 本，其余 329 本为英文原著或英译本）
 
 > 体检（2026-11-28）：全部文件 UTF-8 完整可读，无空文件；除拉丁美洲 8 本与日本 5 本外均有 `# ` 章节标记。重复副本即同书两份（正本在作者目录、副本以中文书名放在国家目录），内容 md5 一致，未删除。
 
@@ -40,7 +40,7 @@
 - 宋词三百首（105 KB）【中文】 `zhu-zu-mou/宋词三百首/宋词三百首.txt`
 - 庄子（250 KB）【中文】 `zhuang-zi/庄子/庄子.txt`
 
-## 英国（158 个文件）
+## 英国（157 个文件）
 
 - the-theory-of-moral-sentiments（934 KB） `adam-smith/the-theory-of-moral-sentiments/the-theory-of-moral-sentiments.txt`
 - crome-yellow（336 KB） `aldous-huxley/crome-yellow/crome-yellow.txt`
@@ -51,7 +51,6 @@
 - brigadier-gerard-stories（758 KB） `arthur-conan-doyle/brigadier-gerard-stories/brigadier-gerard-stories.txt`
 - his-last-bow（328 KB） `arthur-conan-doyle/his-last-bow/his-last-bow.txt`
 - sir-nigel（699 KB） `arthur-conan-doyle/sir-nigel/sir-nigel.txt`
-- the-adventures-of-sherlock-holmes-deepseek-v4.1-flash（532 KB）【中文】 `arthur-conan-doyle/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes-deepseek-v4.1-flash.txt`
 - the-adventures-of-sherlock-holmes（570 KB） `arthur-conan-doyle/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.txt`
 - the-casebook-of-sherlock-holmes（455 KB） `arthur-conan-doyle/the-casebook-of-sherlock-holmes/the-casebook-of-sherlock-holmes.txt`
 - the-hound-of-the-baskervilles（322 KB） `arthur-conan-doyle/the-hound-of-the-baskervilles/the-hound-of-the-baskervilles.txt`
