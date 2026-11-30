@@ -1,0 +1,4446 @@
+[
+ {
+  "散落版": "俄国\\anton-chekhov\\ivanov.txt",
+  "文件夹版": "俄国\\anton-chekhov\\ivanov\\ivanov.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 129,
+  "文件夹版KB": 130,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\short-fiction.txt",
+  "文件夹版": "俄国\\anton-chekhov\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 4403,
+  "文件夹版KB": 4435,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\the-cherry-orchard.txt",
+  "文件夹版": "俄国\\anton-chekhov\\the-cherry-orchard\\the-cherry-orchard.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 100,
+  "文件夹版KB": 102,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\the-duel.txt",
+  "文件夹版": "俄国\\anton-chekhov\\the-duel\\the-duel.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 228,
+  "文件夹版KB": 230,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\the-seagull.txt",
+  "文件夹版": "俄国\\anton-chekhov\\the-seagull\\the-seagull.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 104,
+  "文件夹版KB": 105,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\three-sisters.txt",
+  "文件夹版": "俄国\\anton-chekhov\\three-sisters\\three-sisters.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 124,
+  "文件夹版KB": 126,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\anton-chekhov\\uncle-vanya.txt",
+  "文件夹版": "俄国\\anton-chekhov\\uncle-vanya\\uncle-vanya.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 94,
+  "文件夹版KB": 95,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\crime-and-punishment.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\crime-and-punishment\\crime-and-punishment.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1151,
+  "文件夹版KB": 1159,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\demons.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\demons\\demons.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1448,
+  "文件夹版KB": 1458,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\notes-from-underground.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\notes-from-underground\\notes-from-underground.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 239,
+  "文件夹版KB": 241,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\poor-folk.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\poor-folk\\poor-folk.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 293,
+  "文件夹版KB": 294,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\the-brothers-karamazov.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\the-brothers-karamazov\\the-brothers-karamazov.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1944,
+  "文件夹版KB": 1956,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\the-gambler.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\the-gambler\\the-gambler.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 333,
+  "文件夹版KB": 335,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\the-house-of-the-dead.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\the-house-of-the-dead\\the-house-of-the-dead.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 682,
+  "文件夹版KB": 685,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\fyodor-dostoevsky\\the-idiot.txt",
+  "文件夹版": "俄国\\fyodor-dostoevsky\\the-idiot\\the-idiot.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1359,
+  "文件夹版KB": 1369,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\ivan-turgenev\\a-house-of-gentlefolk.txt",
+  "文件夹版": "俄国\\ivan-turgenev\\a-house-of-gentlefolk\\a-house-of-gentlefolk.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 350,
+  "文件夹版KB": 352,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\ivan-turgenev\\fathers-and-children.txt",
+  "文件夹版": "俄国\\ivan-turgenev\\fathers-and-children\\fathers-and-children.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 415,
+  "文件夹版KB": 419,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\ivan-turgenev\\on-the-eve.txt",
+  "文件夹版": "俄国\\ivan-turgenev\\on-the-eve\\on-the-eve.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 322,
+  "文件夹版KB": 325,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\a-confession.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\a-confession\\a-confession.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 142,
+  "文件夹版KB": 143,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\anna-karenina.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\anna-karenina\\anna-karenina.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1970,
+  "文件夹版KB": 1985,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\hadji-murad.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\hadji-murad\\hadji-murad.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 279,
+  "文件夹版KB": 282,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\resurrection.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\resurrection\\resurrection.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 972,
+  "文件夹版KB": 979,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\short-fiction.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 3612,
+  "文件夹版KB": 3641,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\the-kingdom-of-god-is-within-you.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\the-kingdom-of-god-is-within-you\\the-kingdom-of-god-is-within-you.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 702,
+  "文件夹版KB": 705,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\the-power-of-darkness.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\the-power-of-darkness\\the-power-of-darkness.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 153,
+  "文件夹版KB": 155,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\war-and-peace.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\war-and-peace\\war-and-peace.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 3216,
+  "文件夹版KB": 3240,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\leo-tolstoy\\what-is-art.txt",
+  "文件夹版": "俄国\\leo-tolstoy\\what-is-art\\what-is-art.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 458,
+  "文件夹版KB": 461,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\nikolai-gogol\\dead-souls.txt",
+  "文件夹版": "俄国\\nikolai-gogol\\dead-souls\\dead-souls.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 805,
+  "文件夹版KB": 809,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\nikolai-gogol\\short-fiction.txt",
+  "文件夹版": "俄国\\nikolai-gogol\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 969,
+  "文件夹版KB": 974,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\nikolai-gogol\\the-inspector-general.txt",
+  "文件夹版": "俄国\\nikolai-gogol\\the-inspector-general\\the-inspector-general.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 153,
+  "文件夹版KB": 155,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "加拿大\\l-m-montgomery\\anne-of-avonlea.txt",
+  "文件夹版": "加拿大\\l-m-montgomery\\anne-of-avonlea\\anne-of-avonlea.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 496,
+  "文件夹版KB": 499,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "加拿大\\l-m-montgomery\\anne-of-green-gables.txt",
+  "文件夹版": "加拿大\\l-m-montgomery\\anne-of-green-gables\\anne-of-green-gables.txt",
+  "关系": "内容不同",
+  "散落版KB": 565,
+  "文件夹版KB": 583,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记39个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "加拿大\\l-m-montgomery\\emily-of-new-moon.txt",
+  "文件夹版": "加拿大\\l-m-montgomery\\emily-of-new-moon\\emily-of-new-moon.txt",
+  "关系": "内容不同",
+  "散落版KB": 629,
+  "文件夹版KB": 648,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记32个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "加拿大\\l-m-montgomery\\the-blue-castle.txt",
+  "文件夹版": "加拿大\\l-m-montgomery\\the-blue-castle\\the-blue-castle.txt",
+  "关系": "内容不同",
+  "散落版KB": 394,
+  "文件夹版KB": 416,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记46个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\aeschylus\\agamemnon.txt",
+  "文件夹版": "古希腊罗马\\aeschylus\\agamemnon\\agamemnon.txt",
+  "关系": "内容不同",
+  "散落版KB": 119,
+  "文件夹版KB": 266,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记7个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\aeschylus\\the-eumenides.txt",
+  "文件夹版": "古希腊罗马\\aeschylus\\the-eumenides\\the-eumenides.txt",
+  "关系": "内容不同",
+  "散落版KB": 85,
+  "文件夹版KB": 220,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\aeschylus\\the-libation-bearers.txt",
+  "文件夹版": "古希腊罗马\\aeschylus\\the-libation-bearers\\the-libation-bearers.txt",
+  "关系": "内容不同",
+  "散落版KB": 85,
+  "文件夹版KB": 266,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\aesop\\fables.txt",
+  "文件夹版": "古希腊罗马\\aesop\\fables\\fables.txt",
+  "关系": "内容不同",
+  "散落版KB": 205,
+  "文件夹版KB": 207,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记286个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\homer\\the-iliad.txt",
+  "文件夹版": "古希腊罗马\\homer\\the-iliad\\the-iliad.txt",
+  "关系": "内容不同",
+  "散落版KB": 876,
+  "文件夹版KB": 2569,
+  "散落分": 2,
+  "文件夹分": -3,
+  "判定": "散落版质量更好（散落:章节标记26个 vs 文件夹:无章节标记+疑似OCR乱码）"
+ },
+ {
+  "散落版": "古希腊罗马\\homer\\the-odyssey.txt",
+  "文件夹版": "古希腊罗马\\homer\\the-odyssey\\the-odyssey.txt",
+  "关系": "内容不同",
+  "散落版KB": 661,
+  "文件夹版KB": 707,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记26个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\plato\\dialogues.txt",
+  "文件夹版": "古希腊罗马\\plato\\dialogues\\dialogues.txt",
+  "关系": "内容不同",
+  "散落版KB": 6598,
+  "文件夹版KB": 1151,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记131个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\ajax.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\ajax\\ajax.txt",
+  "关系": "内容不同",
+  "散落版KB": 66,
+  "文件夹版KB": 448,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\antigone.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\antigone\\antigone.txt",
+  "关系": "内容不同",
+  "散落版KB": 59,
+  "文件夹版KB": 515,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记3个 vs 文件夹:章节标记15个），大小: 散落59KB vs 文件夹508KB"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\electra.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\electra\\electra.txt",
+  "关系": "内容不同",
+  "散落版KB": 70,
+  "文件夹版KB": 520,
+  "散落分": 2,
+  "文件夹分": 0,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:章节标记26个+疑似OCR乱码）"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\oedipus-rex.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\oedipus-rex\\oedipus-rex.txt",
+  "关系": "内容不同",
+  "散落版KB": 72,
+  "文件夹版KB": 325,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\philoctetes.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\philoctetes\\philoctetes.txt",
+  "关系": "内容不同",
+  "散落版KB": 71,
+  "文件夹版KB": 176,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "古希腊罗马\\sophocles\\the-trachiniae.txt",
+  "文件夹版": "古希腊罗马\\sophocles\\the-trachiniae\\the-trachiniae.txt",
+  "关系": "内容不同",
+  "散落版KB": 58,
+  "文件夹版KB": 534,
+  "散落分": 2,
+  "文件夹分": -3,
+  "判定": "散落版质量更好（散落:章节标记4个 vs 文件夹:无章节标记+疑似OCR乱码）"
+ },
+ {
+  "散落版": "德国\\franz-kafka\\the-castle.txt",
+  "文件夹版": "德国\\franz-kafka\\the-castle\\the-castle.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 563,
+  "文件夹版KB": 564,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "德国\\friedrich-nietzsche\\beyond-good-and-evil.txt",
+  "文件夹版": "德国\\friedrich-nietzsche\\beyond-good-and-evil\\beyond-good-and-evil.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 382,
+  "文件夹版KB": 383,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "德国\\friedrich-nietzsche\\the-genealogy-of-morals.txt",
+  "文件夹版": "德国\\friedrich-nietzsche\\the-genealogy-of-morals\\the-genealogy-of-morals.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 311,
+  "文件夹版KB": 312,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "德国\\friedrich-nietzsche\\thus-spake-zarathustra.txt",
+  "文件夹版": "德国\\friedrich-nietzsche\\thus-spake-zarathustra\\thus-spake-zarathustra.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 515,
+  "文件夹版KB": 523,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "意大利\\dante-alighieri\\the-divine-comedy.txt",
+  "文件夹版": "意大利\\dante-alighieri\\the-divine-comedy\\the-divine-comedy.txt",
+  "关系": "内容不同",
+  "散落版KB": 1781,
+  "文件夹版KB": 770,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记109个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "意大利\\niccolo-machiavelli\\discourses-on-livy.txt",
+  "文件夹版": "意大利\\niccolo-machiavelli\\discourses-on-livy\\discourses-on-livy.txt",
+  "关系": "内容不同",
+  "散落版KB": 763,
+  "文件夹版KB": 991,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记146个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\the-black-tulip.txt",
+  "文件夹版": "法国\\alexandre-dumas\\the-black-tulip\\the-black-tulip.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 412,
+  "文件夹版KB": 417,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\the-count-of-monte-cristo.txt",
+  "文件夹版": "法国\\alexandre-dumas\\the-count-of-monte-cristo\\the-count-of-monte-cristo.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2640,
+  "文件夹版KB": 2669,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\the-three-musketeers.txt",
+  "文件夹版": "法国\\alexandre-dumas\\the-three-musketeers\\the-three-musketeers.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1306,
+  "文件夹版KB": 1322,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\the-vicomte-de-bragelonne.txt",
+  "文件夹版": "法国\\alexandre-dumas\\the-vicomte-de-bragelonne\\the-vicomte-de-bragelonne.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 4114,
+  "文件夹版KB": 4163,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\the-wolf-leader.txt",
+  "文件夹版": "法国\\alexandre-dumas\\the-wolf-leader\\the-wolf-leader.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 483,
+  "文件夹版KB": 487,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\alexandre-dumas\\twenty-years-after.txt",
+  "文件夹版": "法国\\alexandre-dumas\\twenty-years-after\\twenty-years-after.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1384,
+  "文件夹版KB": 1404,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\gustave-flaubert\\madame-bovary.txt",
+  "文件夹版": "法国\\gustave-flaubert\\madame-bovary\\madame-bovary.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 648,
+  "文件夹版KB": 653,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\gustave-flaubert\\salammbo.txt",
+  "文件夹版": "法国\\gustave-flaubert\\salammbo\\salammbo.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 601,
+  "文件夹版KB": 605,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\gustave-flaubert\\sentimental-education.txt",
+  "文件夹版": "法国\\gustave-flaubert\\sentimental-education\\sentimental-education.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 987,
+  "文件夹版KB": 997,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\gustave-flaubert\\short-fiction.txt",
+  "文件夹版": "法国\\gustave-flaubert\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 215,
+  "文件夹版KB": 217,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\guy-de-maupassant\\bel-ami.txt",
+  "文件夹版": "法国\\guy-de-maupassant\\bel-ami\\bel-ami.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 598,
+  "文件夹版KB": 603,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\guy-de-maupassant\\pierre-and-jean.txt",
+  "文件夹版": "法国\\guy-de-maupassant\\pierre-and-jean\\pierre-and-jean.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 279,
+  "文件夹版KB": 281,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\guy-de-maupassant\\short-fiction.txt",
+  "文件夹版": "法国\\guy-de-maupassant\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 4518,
+  "文件夹版KB": 4564,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\a-daughter-of-eve.txt",
+  "文件夹版": "法国\\honore-de-balzac\\a-daughter-of-eve\\a-daughter-of-eve.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 255,
+  "文件夹版KB": 256,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\a-marriage-settlement.txt",
+  "文件夹版": "法国\\honore-de-balzac\\a-marriage-settlement\\a-marriage-settlement.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 282,
+  "文件夹版KB": 284,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\a-start-in-life.txt",
+  "文件夹版": "法国\\honore-de-balzac\\a-start-in-life\\a-start-in-life.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 334,
+  "文件夹版KB": 337,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\a-woman-of-thirty.txt",
+  "文件夹版": "法国\\honore-de-balzac\\a-woman-of-thirty\\a-woman-of-thirty.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 393,
+  "文件夹版KB": 395,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\albert-savarus.txt",
+  "文件夹版": "法国\\honore-de-balzac\\albert-savarus\\albert-savarus.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 235,
+  "文件夹版KB": 237,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\beatrix.txt",
+  "文件夹版": "法国\\honore-de-balzac\\beatrix\\beatrix.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 666,
+  "文件夹版KB": 671,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\eugenie-grandet.txt",
+  "文件夹版": "法国\\honore-de-balzac\\eugenie-grandet\\eugenie-grandet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 420,
+  "文件夹版KB": 423,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\father-goriot.txt",
+  "文件夹版": "法国\\honore-de-balzac\\father-goriot\\father-goriot.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 566,
+  "文件夹版KB": 570,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\letters-of-two-brides.txt",
+  "文件夹版": "法国\\honore-de-balzac\\letters-of-two-brides\\letters-of-two-brides.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 448,
+  "文件夹版KB": 451,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\lost-illusions.txt",
+  "文件夹版": "法国\\honore-de-balzac\\lost-illusions\\lost-illusions.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1386,
+  "文件夹版KB": 1394,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\modeste-mignon.txt",
+  "文件夹版": "法国\\honore-de-balzac\\modeste-mignon\\modeste-mignon.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 526,
+  "文件夹版KB": 529,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\parisians-in-the-country.txt",
+  "文件夹版": "法国\\honore-de-balzac\\parisians-in-the-country\\parisians-in-the-country.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 437,
+  "文件夹版KB": 441,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\shorts-from-scenes-from-private-life.txt",
+  "文件夹版": "法国\\honore-de-balzac\\shorts-from-scenes-from-private-life\\shorts-from-scenes-from-private-life.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1829,
+  "文件夹版KB": 1838,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\the-celibates.txt",
+  "文件夹版": "法国\\honore-de-balzac\\the-celibates\\the-celibates.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1029,
+  "文件夹版KB": 1036,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\the-jealousies-of-a-country-town.txt",
+  "文件夹版": "法国\\honore-de-balzac\\the-jealousies-of-a-country-town\\the-jealousies-of-a-country-town.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 610,
+  "文件夹版KB": 613,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\the-lily-of-the-valley.txt",
+  "文件夹版": "法国\\honore-de-balzac\\the-lily-of-the-valley\\the-lily-of-the-valley.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 575,
+  "文件夹版KB": 578,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\honore-de-balzac\\ursule-mirouet.txt",
+  "文件夹版": "法国\\honore-de-balzac\\ursule-mirouet\\ursule-mirouet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 475,
+  "文件夹版KB": 479,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\an-antarctic-mystery.txt",
+  "文件夹版": "法国\\jules-verne\\an-antarctic-mystery\\an-antarctic-mystery.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 445,
+  "文件夹版KB": 450,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\around-the-world-in-eighty-days.txt",
+  "文件夹版": "法国\\jules-verne\\around-the-world-in-eighty-days\\around-the-world-in-eighty-days.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 365,
+  "文件夹版KB": 368,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\dick-sands-the-boy-captain.txt",
+  "文件夹版": "法国\\jules-verne\\dick-sands-the-boy-captain\\dick-sands-the-boy-captain.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 571,
+  "文件夹版KB": 576,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\facing-the-flag.txt",
+  "文件夹版": "法国\\jules-verne\\facing-the-flag\\facing-the-flag.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 313,
+  "文件夹版KB": 316,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\five-weeks-in-a-balloon.txt",
+  "文件夹版": "法国\\jules-verne\\five-weeks-in-a-balloon\\five-weeks-in-a-balloon.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 524,
+  "文件夹版KB": 529,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\from-the-earth-to-the-moon.txt",
+  "文件夹版": "法国\\jules-verne\\from-the-earth-to-the-moon\\from-the-earth-to-the-moon.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 298,
+  "文件夹版KB": 301,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\in-search-of-the-castaways.txt",
+  "文件夹版": "法国\\jules-verne\\in-search-of-the-castaways\\in-search-of-the-castaways.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 791,
+  "文件夹版KB": 799,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\journey-to-the-center-of-the-earth.txt",
+  "文件夹版": "法国\\jules-verne\\journey-to-the-center-of-the-earth\\journey-to-the-center-of-the-earth.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 408,
+  "文件夹版KB": 413,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\michael-strogoff.txt",
+  "文件夹版": "法国\\jules-verne\\michael-strogoff\\michael-strogoff.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 569,
+  "文件夹版KB": 575,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\robur-the-conqueror.txt",
+  "文件夹版": "法国\\jules-verne\\robur-the-conqueror\\robur-the-conqueror.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 301,
+  "文件夹版KB": 304,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\round-the-moon.txt",
+  "文件夹版": "法国\\jules-verne\\round-the-moon\\round-the-moon.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 329,
+  "文件夹版KB": 332,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-adventures-of-captain-hatteras.txt",
+  "文件夹版": "法国\\jules-verne\\the-adventures-of-captain-hatteras\\the-adventures-of-captain-hatteras.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 730,
+  "文件夹版KB": 738,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-child-of-the-cavern.txt",
+  "文件夹版": "法国\\jules-verne\\the-child-of-the-cavern\\the-child-of-the-cavern.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 246,
+  "文件夹版KB": 248,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-fur-country.txt",
+  "文件夹版": "法国\\jules-verne\\the-fur-country\\the-fur-country.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 704,
+  "文件夹版KB": 709,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-giant-raft.txt",
+  "文件夹版": "法国\\jules-verne\\the-giant-raft\\the-giant-raft.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 529,
+  "文件夹版KB": 535,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-mysterious-island.txt",
+  "文件夹版": "法国\\jules-verne\\the-mysterious-island\\the-mysterious-island.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 921,
+  "文件夹版KB": 930,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-special-correspondent.txt",
+  "文件夹版": "法国\\jules-verne\\the-special-correspondent\\the-special-correspondent.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 401,
+  "文件夹版KB": 405,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\the-survivors-of-the-chancellor.txt",
+  "文件夹版": "法国\\jules-verne\\the-survivors-of-the-chancellor\\the-survivors-of-the-chancellor.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 292,
+  "文件夹版KB": 293,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\ticket-no-9672.txt",
+  "文件夹版": "法国\\jules-verne\\ticket-no-9672\\ticket-no-9672.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 276,
+  "文件夹版KB": 279,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\jules-verne\\topsy-turvy.txt",
+  "文件夹版": "法国\\jules-verne\\topsy-turvy\\topsy-turvy.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 239,
+  "文件夹版KB": 240,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\marcel-proust\\in-search-of-lost-time.txt",
+  "文件夹版": "法国\\marcel-proust\\in-search-of-lost-time\\in-search-of-lost-time.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 6644,
+  "文件夹版KB": 6652,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\813.txt",
+  "文件夹版": "法国\\maurice-leblanc\\813\\813.txt",
+  "关系": "内容不同",
+  "散落版KB": 639,
+  "文件夹版KB": 669,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记20个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\arsene-lupin-versus-herlock-sholmes.txt",
+  "文件夹版": "法国\\maurice-leblanc\\arsene-lupin-versus-herlock-sholmes\\arsene-lupin-versus-herlock-sholmes.txt",
+  "关系": "内容不同",
+  "散落版KB": 356,
+  "文件夹版KB": 353,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记9个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-confessions-of-arsene-lupin.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-confessions-of-arsene-lupin\\the-confessions-of-arsene-lupin.txt",
+  "关系": "内容不同",
+  "散落版KB": 383,
+  "文件夹版KB": 383,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记12个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-crystal-stopper.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-crystal-stopper\\the-crystal-stopper.txt",
+  "关系": "内容不同",
+  "散落版KB": 429,
+  "文件夹版KB": 435,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记15个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-eight-strokes-of-the-clock.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-eight-strokes-of-the-clock\\the-eight-strokes-of-the-clock.txt",
+  "关系": "内容不同",
+  "散落版KB": 361,
+  "文件夹版KB": 354,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar\\the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar.txt",
+  "关系": "内容不同",
+  "散落版KB": 312,
+  "文件夹版KB": 312,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-golden-triangle.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-golden-triangle\\the-golden-triangle.txt",
+  "关系": "内容不同",
+  "散落版KB": 499,
+  "文件夹版KB": 523,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记21个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-hollow-needle.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-hollow-needle\\the-hollow-needle.txt",
+  "关系": "内容不同",
+  "散落版KB": 377,
+  "文件夹版KB": 388,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记13个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-secret-of-sarek.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-secret-of-sarek\\the-secret-of-sarek.txt",
+  "关系": "内容不同",
+  "散落版KB": 524,
+  "文件夹版KB": 563,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记21个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-secret-tomb.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-secret-tomb\\the-secret-tomb.txt",
+  "关系": "内容不同",
+  "散落版KB": 412,
+  "文件夹版KB": 494,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记19个 vs 文件夹:有章节标记+疑似OCR乱码）"
+ },
+ {
+  "散落版": "法国\\maurice-leblanc\\the-teeth-of-the-tiger.txt",
+  "文件夹版": "法国\\maurice-leblanc\\the-teeth-of-the-tiger\\the-teeth-of-the-tiger.txt",
+  "关系": "内容不同",
+  "散落版KB": 718,
+  "文件夹版KB": 744,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记22个 vs 文件夹:章节标记3个），大小: 散落713KB vs 文件夹743KB"
+ },
+ {
+  "散落版": "法国\\victor-hugo\\les-miserables.txt",
+  "文件夹版": "法国\\victor-hugo\\les-miserables\\les-miserables.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 3165,
+  "文件夹版KB": 3193,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\victor-hugo\\notre-dame-de-paris.txt",
+  "文件夹版": "法国\\victor-hugo\\notre-dame-de-paris\\notre-dame-de-paris.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1050,
+  "文件夹版KB": 1058,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "法国\\victor-hugo\\toilers-of-the-sea.txt",
+  "文件夹版": "法国\\victor-hugo\\toilers-of-the-sea\\toilers-of-the-sea.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 815,
+  "文件夹版KB": 822,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "波兰\\henryk-sienkiewicz\\pan-michael.txt",
+  "文件夹版": "波兰\\henryk-sienkiewicz\\pan-michael\\pan-michael.txt",
+  "关系": "内容不同",
+  "散落版KB": 1125,
+  "文件夹版KB": 1355,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记61个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "波兰\\henryk-sienkiewicz\\quo-vadis.txt",
+  "文件夹版": "波兰\\henryk-sienkiewicz\\quo-vadis\\quo-vadis.txt",
+  "关系": "内容不同",
+  "散落版KB": 1153,
+  "文件夹版KB": 1179,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记77个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "波兰\\henryk-sienkiewicz\\the-deluge.txt",
+  "文件夹版": "波兰\\henryk-sienkiewicz\\the-deluge\\the-deluge.txt",
+  "关系": "内容不同",
+  "散落版KB": 2705,
+  "文件夹版KB": 1529,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记105个 vs 文件夹:章节标记2个），大小: 散落2713KB vs 文件夹1534KB"
+ },
+ {
+  "散落版": "波兰\\henryk-sienkiewicz\\with-fire-and-sword.txt",
+  "文件夹版": "波兰\\henryk-sienkiewicz\\with-fire-and-sword\\with-fire-and-sword.txt",
+  "关系": "内容不同",
+  "散落版KB": 1683,
+  "文件夹版KB": 1484,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记70个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\arms-and-the-man.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\arms-and-the-man\\arms-and-the-man.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 138,
+  "文件夹版KB": 139,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\back-to-methuselah.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\back-to-methuselah\\back-to-methuselah.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 617,
+  "文件夹版KB": 623,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\candida.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\candida\\candida.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 129,
+  "文件夹版KB": 131,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\fannys-first-play.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\fannys-first-play\\fannys-first-play.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 143,
+  "文件夹版KB": 145,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\getting-married.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\getting-married\\getting-married.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 341,
+  "文件夹版KB": 344,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\heartbreak-house.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\heartbreak-house\\heartbreak-house.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 264,
+  "文件夹版KB": 267,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\major-barbara.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\major-barbara\\major-barbara.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 266,
+  "文件夹版KB": 268,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\man-and-superman.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\man-and-superman\\man-and-superman.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 407,
+  "文件夹版KB": 412,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\misalliance.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\misalliance\\misalliance.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 176,
+  "文件夹版KB": 178,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\mrs-warrens-profession.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\mrs-warrens-profession\\mrs-warrens-profession.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 193,
+  "文件夹版KB": 195,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\pygmalion.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\pygmalion\\pygmalion.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 187,
+  "文件夹版KB": 189,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\saint-joan.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\saint-joan\\saint-joan.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 306,
+  "文件夹版KB": 309,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\short-plays.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\short-plays\\short-plays.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 928,
+  "文件夹版KB": 940,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\the-apple-cart.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\the-apple-cart\\the-apple-cart.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 196,
+  "文件夹版KB": 199,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\the-doctors-dilemma.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\the-doctors-dilemma\\the-doctors-dilemma.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 341,
+  "文件夹版KB": 344,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\the-man-of-destiny.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\the-man-of-destiny\\the-man-of-destiny.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 90,
+  "文件夹版KB": 91,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\george-bernard-shaw\\you-never-can-tell.txt",
+  "文件夹版": "爱尔兰\\george-bernard-shaw\\you-never-can-tell\\you-never-can-tell.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 198,
+  "文件夹版KB": 201,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\james-joyce\\a-portrait-of-the-artist-as-a-young-man.txt",
+  "文件夹版": "爱尔兰\\james-joyce\\a-portrait-of-the-artist-as-a-young-man\\a-portrait-of-the-artist-as-a-young-man.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 457,
+  "文件夹版KB": 461,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\james-joyce\\dubliners.txt",
+  "文件夹版": "爱尔兰\\james-joyce\\dubliners\\dubliners.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 373,
+  "文件夹版KB": 376,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\james-joyce\\exiles.txt",
+  "文件夹版": "爱尔兰\\james-joyce\\exiles\\exiles.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 141,
+  "文件夹版KB": 144,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\james-joyce\\poetry.txt",
+  "文件夹版": "爱尔兰\\james-joyce\\poetry\\poetry.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 25,
+  "文件夹版KB": 27,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "爱尔兰\\james-joyce\\ulysses.txt",
+  "文件夹版": "爱尔兰\\james-joyce\\ulysses\\ulysses.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1488,
+  "文件夹版KB": 1503,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "瑞典\\selma-lagerlof\\the-emperor-of-portugallia.txt",
+  "文件夹版": "瑞典\\selma-lagerlof\\the-emperor-of-portugallia\\the-emperor-of-portugallia.txt",
+  "关系": "内容不同",
+  "散落版KB": 329,
+  "文件夹版KB": 347,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记48个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "瑞典\\selma-lagerlof\\the-story-of-gosta-berling.txt",
+  "文件夹版": "瑞典\\selma-lagerlof\\the-story-of-gosta-berling\\the-story-of-gosta-berling.txt",
+  "关系": "内容不同",
+  "散落版KB": 683,
+  "文件夹版KB": 829,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记41个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "瑞典\\selma-lagerlof\\the-wonderful-adventures-of-nils.txt",
+  "文件夹版": "瑞典\\selma-lagerlof\\the-wonderful-adventures-of-nils\\the-wonderful-adventures-of-nils.txt",
+  "关系": "内容不同",
+  "散落版KB": 804,
+  "文件夹版KB": 452,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记98个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\ambrose-bierce\\can-such-things-be.txt",
+  "文件夹版": "美国\\ambrose-bierce\\can-such-things-be\\can-such-things-be.txt",
+  "关系": "内容不同",
+  "散落版KB": 450,
+  "文件夹版KB": 459,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记76个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\ambrose-bierce\\in-the-midst-of-life.txt",
+  "文件夹版": "美国\\ambrose-bierce\\in-the-midst-of-life\\in-the-midst-of-life.txt",
+  "关系": "内容不同",
+  "散落版KB": 431,
+  "文件夹版KB": 451,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记69个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\ambrose-bierce\\the-devils-dictionary.txt",
+  "文件夹版": "美国\\ambrose-bierce\\the-devils-dictionary\\the-devils-dictionary.txt",
+  "关系": "内容不同",
+  "散落版KB": 358,
+  "文件夹版KB": 379,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记28个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\dashiell-hammett\\continental-op-stories.txt",
+  "文件夹版": "美国\\dashiell-hammett\\continental-op-stories\\continental-op-stories.txt",
+  "关系": "内容不同",
+  "散落版KB": 1692,
+  "文件夹版KB": 514,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记218个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\dashiell-hammett\\red-harvest.txt",
+  "文件夹版": "美国\\dashiell-hammett\\red-harvest\\red-harvest.txt",
+  "关系": "内容不同",
+  "散落版KB": 331,
+  "文件夹版KB": 346,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记28个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\dashiell-hammett\\the-dain-curse.txt",
+  "文件夹版": "美国\\dashiell-hammett\\the-dain-curse\\the-dain-curse.txt",
+  "关系": "内容不同",
+  "散落版KB": 382,
+  "文件夹版KB": 400,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记24个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\edgar-allan-poe\\poetry.txt",
+  "文件夹版": "美国\\edgar-allan-poe\\poetry\\poetry.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 109,
+  "文件夹版KB": 114,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-allan-poe\\short-fiction.txt",
+  "文件夹版": "美国\\edgar-allan-poe\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1826,
+  "文件夹版KB": 1834,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-allan-poe\\the-narrative-of-arthur-gordon-pym-of-nantucket.txt",
+  "文件夹版": "美国\\edgar-allan-poe\\the-narrative-of-arthur-gordon-pym-of-nantucket\\the-narrative-of-arthur-gordon-pym-of-nantucket.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 395,
+  "文件夹版KB": 396,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\a-fighting-man-of-mars.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\a-fighting-man-of-mars\\a-fighting-man-of-mars.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 458,
+  "文件夹版KB": 461,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\at-the-earths-core.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\at-the-earths-core\\at-the-earths-core.txt",
+  "关系": "内容不同",
+  "散落版KB": 267,
+  "文件夹版KB": 272,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记17个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\jungle-tales-of-tarzan.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\jungle-tales-of-tarzan\\jungle-tales-of-tarzan.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 408,
+  "文件夹版KB": 410,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\pirates-of-venus.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\pirates-of-venus\\pirates-of-venus.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 330,
+  "文件夹版KB": 332,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\tarzan-and-the-ant-men.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\tarzan-and-the-ant-men\\tarzan-and-the-ant-men.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 439,
+  "文件夹版KB": 442,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\tarzan-lord-of-the-jungle.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\tarzan-lord-of-the-jungle\\tarzan-lord-of-the-jungle.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 387,
+  "文件夹版KB": 391,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-cave-girl.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-cave-girl\\the-cave-girl.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 380,
+  "文件夹版KB": 384,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-chessmen-of-mars.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-chessmen-of-mars\\the-chessmen-of-mars.txt",
+  "关系": "内容不同",
+  "散落版KB": 483,
+  "文件夹版KB": 510,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记26个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-gods-of-mars.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-gods-of-mars\\the-gods-of-mars.txt",
+  "关系": "内容不同",
+  "散落版KB": 445,
+  "文件夹版KB": 459,
+  "散落分": 2,
+  "文件夹分": 0,
+  "判定": "散落版质量更好（散落:章节标记25个 vs 文件夹:Gutenberg声明未清洗+章节标记54个）"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-land-that-time-forgot.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-land-that-time-forgot\\the-land-that-time-forgot.txt",
+  "关系": "内容不同",
+  "散落版KB": 601,
+  "文件夹版KB": 200,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记27个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-master-mind-of-mars.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-master-mind-of-mars\\the-master-mind-of-mars.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 293,
+  "文件夹版KB": 295,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-outlaw-of-torn.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-outlaw-of-torn\\the-outlaw-of-torn.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 354,
+  "文件夹版KB": 357,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\the-return-of-tarzan.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\the-return-of-tarzan\\the-return-of-tarzan.txt",
+  "关系": "内容不同",
+  "散落版KB": 490,
+  "文件夹版KB": 568,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记27个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\edgar-rice-burroughs\\thuvia-maid-of-mars.txt",
+  "文件夹版": "美国\\edgar-rice-burroughs\\thuvia-maid-of-mars\\thuvia-maid-of-mars.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 255,
+  "文件夹版KB": 258,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\f-scott-fitzgerald\\the-beautiful-and-damned.txt",
+  "文件夹版": "美国\\f-scott-fitzgerald\\the-beautiful-and-damned\\the-beautiful-and-damned.txt",
+  "关系": "内容不同",
+  "散落版KB": 726,
+  "文件夹版KB": 765,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\f-scott-fitzgerald\\the-great-gatsby.txt",
+  "文件夹版": "美国\\f-scott-fitzgerald\\the-great-gatsby\\the-great-gatsby.txt",
+  "关系": "内容不同",
+  "散落版KB": 274,
+  "文件夹版KB": 276,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\f-scott-fitzgerald\\this-side-of-paradise.txt",
+  "文件夹版": "美国\\f-scott-fitzgerald\\this-side-of-paradise\\this-side-of-paradise.txt",
+  "关系": "内容不同",
+  "散落版KB": 476,
+  "文件夹版KB": 487,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记11个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\herman-melville\\moby-dick.txt",
+  "文件夹版": "美国\\herman-melville\\moby-dick\\moby-dick.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1204,
+  "文件夹版KB": 1210,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\herman-melville\\short-fiction.txt",
+  "文件夹版": "美国\\herman-melville\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 984,
+  "文件夹版KB": 990,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\herman-melville\\typee.txt",
+  "文件夹版": "美国\\herman-melville\\typee\\typee.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 646,
+  "文件夹版KB": 648,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\before-adam.txt",
+  "文件夹版": "美国\\jack-london\\before-adam\\before-adam.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 208,
+  "文件夹版KB": 208,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\lost-face.txt",
+  "文件夹版": "美国\\jack-london\\lost-face\\lost-face.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 222,
+  "文件夹版KB": 223,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\martin-eden.txt",
+  "文件夹版": "美国\\jack-london\\martin-eden\\martin-eden.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 769,
+  "文件夹版KB": 773,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\the-call-of-the-wild.txt",
+  "文件夹版": "美国\\jack-london\\the-call-of-the-wild\\the-call-of-the-wild.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 174,
+  "文件夹版KB": 175,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\the-iron-heel.txt",
+  "文件夹版": "美国\\jack-london\\the-iron-heel\\the-iron-heel.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 495,
+  "文件夹版KB": 498,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\the-sea-wolf.txt",
+  "文件夹版": "美国\\jack-london\\the-sea-wolf\\the-sea-wolf.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 573,
+  "文件夹版KB": 577,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\the-son-of-the-wolf.txt",
+  "文件夹版": "美国\\jack-london\\the-son-of-the-wolf\\the-son-of-the-wolf.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 267,
+  "文件夹版KB": 268,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\when-god-laughs.txt",
+  "文件夹版": "美国\\jack-london\\when-god-laughs\\when-god-laughs.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 284,
+  "文件夹版KB": 286,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\jack-london\\white-fang.txt",
+  "文件夹版": "美国\\jack-london\\white-fang\\white-fang.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 393,
+  "文件夹版KB": 395,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\a-connecticut-yankee-in-king-arthurs-court.txt",
+  "文件夹版": "美国\\mark-twain\\a-connecticut-yankee-in-king-arthurs-court\\a-connecticut-yankee-in-king-arthurs-court.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 635,
+  "文件夹版KB": 639,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\personal-recollections-of-joan-of-arc.txt",
+  "文件夹版": "美国\\mark-twain\\personal-recollections-of-joan-of-arc\\personal-recollections-of-joan-of-arc.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 812,
+  "文件夹版KB": 818,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\puddnhead-wilson.txt",
+  "文件夹版": "美国\\mark-twain\\puddnhead-wilson\\puddnhead-wilson.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 289,
+  "文件夹版KB": 291,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\roughing-it.txt",
+  "文件夹版": "美国\\mark-twain\\roughing-it\\roughing-it.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 912,
+  "文件夹版KB": 916,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\the-adventures-of-huckleberry-finn.txt",
+  "文件夹版": "美国\\mark-twain\\the-adventures-of-huckleberry-finn\\the-adventures-of-huckleberry-finn.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 571,
+  "文件夹版KB": 575,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\the-adventures-of-tom-sawyer.txt",
+  "文件夹版": "美国\\mark-twain\\the-adventures-of-tom-sawyer\\the-adventures-of-tom-sawyer.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 394,
+  "文件夹版KB": 398,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\the-autobiography-of-mark-twain.txt",
+  "文件夹版": "美国\\mark-twain\\the-autobiography-of-mark-twain\\the-autobiography-of-mark-twain.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1064,
+  "文件夹版KB": 1068,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\the-innocents-abroad.txt",
+  "文件夹版": "美国\\mark-twain\\the-innocents-abroad\\the-innocents-abroad.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1082,
+  "文件夹版KB": 1086,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\mark-twain\\the-prince-and-the-pauper.txt",
+  "文件夹版": "美国\\mark-twain\\the-prince-and-the-pauper\\the-prince-and-the-pauper.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 389,
+  "文件夹版KB": 392,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\nathaniel-hawthorne\\the-blithedale-romance.txt",
+  "文件夹版": "美国\\nathaniel-hawthorne\\the-blithedale-romance\\the-blithedale-romance.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 436,
+  "文件夹版KB": 437,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\nathaniel-hawthorne\\the-house-of-the-seven-gables.txt",
+  "文件夹版": "美国\\nathaniel-hawthorne\\the-house-of-the-seven-gables\\the-house-of-the-seven-gables.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 598,
+  "文件夹版KB": 600,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\nathaniel-hawthorne\\the-scarlet-letter.txt",
+  "文件夹版": "美国\\nathaniel-hawthorne\\the-scarlet-letter\\the-scarlet-letter.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 480,
+  "文件夹版KB": 482,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\sinclair-lewis\\arrowsmith.txt",
+  "文件夹版": "美国\\sinclair-lewis\\arrowsmith\\arrowsmith.txt",
+  "关系": "内容不同",
+  "散落版KB": 942,
+  "文件夹版KB": 1115,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记234个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "美国\\sinclair-lewis\\main-street.txt",
+  "文件夹版": "美国\\sinclair-lewis\\main-street\\main-street.txt",
+  "关系": "内容不同",
+  "散落版KB": 953,
+  "文件夹版KB": 982,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记230个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\theodore-dreiser\\an-american-tragedy.txt",
+  "文件夹版": "美国\\theodore-dreiser\\an-american-tragedy\\an-american-tragedy.txt",
+  "关系": "内容不同",
+  "散落版KB": 1960,
+  "文件夹版KB": 2351,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记102个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\theodore-dreiser\\sister-carrie.txt",
+  "文件夹版": "美国\\theodore-dreiser\\sister-carrie\\sister-carrie.txt",
+  "关系": "内容不同",
+  "散落版KB": 881,
+  "文件夹版KB": 933,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记48个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\theodore-dreiser\\the-financier.txt",
+  "文件夹版": "美国\\theodore-dreiser\\the-financier\\the-financier.txt",
+  "关系": "内容不同",
+  "散落版KB": 1092,
+  "文件夹版KB": 1458,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记62个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\theodore-dreiser\\the-titan.txt",
+  "文件夹版": "美国\\theodore-dreiser\\the-titan\\the-titan.txt",
+  "关系": "内容不同",
+  "散落版KB": 1111,
+  "文件夹版KB": 1146,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记64个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\willa-cather\\death-comes-for-the-archbishop.txt",
+  "文件夹版": "美国\\willa-cather\\death-comes-for-the-archbishop\\death-comes-for-the-archbishop.txt",
+  "关系": "内容不同",
+  "散落版KB": 385,
+  "文件夹版KB": 408,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记43个 vs 文件夹:章节标记2个），大小: 散落390KB vs 文件夹413KB"
+ },
+ {
+  "散落版": "美国\\willa-cather\\o-pioneers.txt",
+  "文件夹版": "美国\\willa-cather\\o-pioneers\\o-pioneers.txt",
+  "关系": "内容不同",
+  "散落版KB": 299,
+  "文件夹版KB": 306,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记31个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "美国\\willa-cather\\the-professors-house.txt",
+  "文件夹版": "美国\\willa-cather\\the-professors-house\\the-professors-house.txt",
+  "关系": "内容不同",
+  "散落版KB": 330,
+  "文件夹版KB": 349,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记30个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\partners-in-crime.txt",
+  "文件夹版": "英国\\agatha-christie\\partners-in-crime\\partners-in-crime.txt",
+  "关系": "内容不同",
+  "散落版KB": 396,
+  "文件夹版KB": 390,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记30个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-man-in-the-brown-suit.txt",
+  "文件夹版": "英国\\agatha-christie\\the-man-in-the-brown-suit\\the-man-in-the-brown-suit.txt",
+  "关系": "内容不同",
+  "散落版KB": 417,
+  "文件夹版KB": 433,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记39个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-murder-at-the-vicarage.txt",
+  "文件夹版": "英国\\agatha-christie\\the-murder-at-the-vicarage\\the-murder-at-the-vicarage.txt",
+  "关系": "内容不同",
+  "散落版KB": 400,
+  "文件夹版KB": 423,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记34个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-murder-of-roger-ackroyd.txt",
+  "文件夹版": "英国\\agatha-christie\\the-murder-of-roger-ackroyd\\the-murder-of-roger-ackroyd.txt",
+  "关系": "内容不同",
+  "散落版KB": 399,
+  "文件夹版KB": 421,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记29个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-murder-on-the-links.txt",
+  "文件夹版": "英国\\agatha-christie\\the-murder-on-the-links\\the-murder-on-the-links.txt",
+  "关系": "内容不同",
+  "散落版KB": 368,
+  "文件夹版KB": 382,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记29个 vs 文件夹:章节标记2个），大小: 散落363KB vs 文件夹379KB"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-mystery-of-the-blue-train.txt",
+  "文件夹版": "英国\\agatha-christie\\the-mystery-of-the-blue-train\\the-mystery-of-the-blue-train.txt",
+  "关系": "内容不同",
+  "散落版KB": 403,
+  "文件夹版KB": 212,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记37个 vs 文件夹:章节标记5个），大小: 散落395KB vs 文件夹214KB"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-secret-adversary.txt",
+  "文件夹版": "英国\\agatha-christie\\the-secret-adversary\\the-secret-adversary.txt",
+  "关系": "内容不同",
+  "散落版KB": 436,
+  "文件夹版KB": 523,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记30个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-secret-of-chimneys.txt",
+  "文件夹版": "英国\\agatha-christie\\the-secret-of-chimneys\\the-secret-of-chimneys.txt",
+  "关系": "内容不同",
+  "散落版KB": 437,
+  "文件夹版KB": 461,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记32个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\agatha-christie\\the-seven-dials-mystery.txt",
+  "文件夹版": "英国\\agatha-christie\\the-seven-dials-mystery\\the-seven-dials-mystery.txt",
+  "关系": "内容不同",
+  "散落版KB": 386,
+  "文件夹版KB": 399,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记35个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anne-bronte\\agnes-grey.txt",
+  "文件夹版": "英国\\anne-bronte\\agnes-grey\\agnes-grey.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 375,
+  "文件夹版KB": 377,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\anne-bronte\\the-tenant-of-wildfell-hall.txt",
+  "文件夹版": "英国\\anne-bronte\\the-tenant-of-wildfell-hall\\the-tenant-of-wildfell-hall.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 921,
+  "文件夹版KB": 927,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\barchester-towers.txt",
+  "文件夹版": "英国\\anthony-trollope\\barchester-towers\\barchester-towers.txt",
+  "关系": "内容不同",
+  "散落版KB": 1085,
+  "文件夹版KB": 1104,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记54个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\can-you-forgive-her.txt",
+  "文件夹版": "英国\\anthony-trollope\\can-you-forgive-her\\can-you-forgive-her.txt",
+  "关系": "内容不同",
+  "散落版KB": 1693,
+  "文件夹版KB": 603,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记82个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\cousin-henry.txt",
+  "文件夹版": "英国\\anthony-trollope\\cousin-henry\\cousin-henry.txt",
+  "关系": "内容不同",
+  "散落版KB": 375,
+  "文件夹版KB": 237,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记25个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\doctor-thorne.txt",
+  "文件夹版": "英国\\anthony-trollope\\doctor-thorne\\doctor-thorne.txt",
+  "关系": "内容不同",
+  "散落版KB": 1180,
+  "文件夹版KB": 1223,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记49个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\dr-wortles-school.txt",
+  "文件夹版": "英国\\anthony-trollope\\dr-wortles-school\\dr-wortles-school.txt",
+  "关系": "内容不同",
+  "散落版KB": 411,
+  "文件夹版KB": 428,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记25个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\framley-parsonage.txt",
+  "文件夹版": "英国\\anthony-trollope\\framley-parsonage\\framley-parsonage.txt",
+  "关系": "内容不同",
+  "散落版KB": 1131,
+  "文件夹版KB": 558,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记49个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\harry-heathcote-of-gangoil.txt",
+  "文件夹版": "英国\\anthony-trollope\\harry-heathcote-of-gangoil\\harry-heathcote-of-gangoil.txt",
+  "关系": "内容不同",
+  "散落版KB": 221,
+  "文件夹版KB": 268,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记13个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\he-knew-he-was-right.txt",
+  "文件夹版": "英国\\anthony-trollope\\he-knew-he-was-right\\he-knew-he-was-right.txt",
+  "关系": "内容不同",
+  "散落版KB": 1844,
+  "文件夹版KB": 672,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记100个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\orley-farm.txt",
+  "文件夹版": "英国\\anthony-trollope\\orley-farm\\orley-farm.txt",
+  "关系": "内容不同",
+  "散落版KB": 1659,
+  "文件夹版KB": 558,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记81个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\phineas-finn.txt",
+  "文件夹版": "英国\\anthony-trollope\\phineas-finn\\phineas-finn.txt",
+  "关系": "内容不同",
+  "散落版KB": 1409,
+  "文件夹版KB": 1696,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记77个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\phineas-redux.txt",
+  "文件夹版": "英国\\anthony-trollope\\phineas-redux\\phineas-redux.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1417,
+  "文件夹版KB": 1425,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\rachel-ray.txt",
+  "文件夹版": "英国\\anthony-trollope\\rachel-ray\\rachel-ray.txt",
+  "关系": "内容不同",
+  "散落版KB": 772,
+  "文件夹版KB": 395,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记31个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-claverings.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-claverings\\the-claverings.txt",
+  "关系": "内容不同",
+  "散落版KB": 1098,
+  "文件夹版KB": 1166,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记49个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-dukes-children.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-dukes-children\\the-dukes-children.txt",
+  "关系": "内容不同",
+  "散落版KB": 1198,
+  "文件夹版KB": 422,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记81个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-eustace-diamonds.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-eustace-diamonds\\the-eustace-diamonds.txt",
+  "关系": "内容不同",
+  "散落版KB": 1466,
+  "文件夹版KB": 1575,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记81个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-last-chronicle-of-barset.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-last-chronicle-of-barset\\the-last-chronicle-of-barset.txt",
+  "关系": "内容不同",
+  "散落版KB": 1852,
+  "文件夹版KB": 65,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记86个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-prime-minister.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-prime-minister\\the-prime-minister.txt",
+  "关系": "内容不同",
+  "散落版KB": 1515,
+  "文件夹版KB": 532,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记81个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-small-house-at-allington.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-small-house-at-allington\\the-small-house-at-allington.txt",
+  "关系": "内容不同",
+  "散落版KB": 1380,
+  "文件夹版KB": 471,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记61个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-vicar-of-bullhampton.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-vicar-of-bullhampton\\the-vicar-of-bullhampton.txt",
+  "关系": "内容不同",
+  "散落版KB": 1108,
+  "文件夹版KB": 581,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记75个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-warden.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-warden\\the-warden.txt",
+  "关系": "内容不同",
+  "散落版KB": 396,
+  "文件夹版KB": 483,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记22个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\anthony-trollope\\the-way-we-live-now.txt",
+  "文件夹版": "英国\\anthony-trollope\\the-way-we-live-now\\the-way-we-live-now.txt",
+  "关系": "内容不同",
+  "散落版KB": 1900,
+  "文件夹版KB": 498,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记101个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\a-study-in-scarlet.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\a-study-in-scarlet\\a-study-in-scarlet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 239,
+  "文件夹版KB": 241,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\brigadier-gerard-stories.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\brigadier-gerard-stories\\brigadier-gerard-stories.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 753,
+  "文件夹版KB": 757,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\his-last-bow.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\his-last-bow\\his-last-bow.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 325,
+  "文件夹版KB": 328,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\sir-nigel.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\sir-nigel\\sir-nigel.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 694,
+  "文件夹版KB": 698,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-adventures-of-sherlock-holmes.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-adventures-of-sherlock-holmes\\the-adventures-of-sherlock-holmes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 564,
+  "文件夹版KB": 569,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-casebook-of-sherlock-holmes.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-casebook-of-sherlock-holmes\\the-casebook-of-sherlock-holmes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 450,
+  "文件夹版KB": 454,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-hound-of-the-baskervilles.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-hound-of-the-baskervilles\\the-hound-of-the-baskervilles.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 319,
+  "文件夹版KB": 322,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-lost-world.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-lost-world\\the-lost-world.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 418,
+  "文件夹版KB": 420,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-maracot-deep.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-maracot-deep\\the-maracot-deep.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 222,
+  "文件夹版KB": 223,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-memoirs-of-sherlock-holmes.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-memoirs-of-sherlock-holmes\\the-memoirs-of-sherlock-holmes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 480,
+  "文件夹版KB": 484,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-return-of-sherlock-holmes.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-return-of-sherlock-holmes\\the-return-of-sherlock-holmes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 610,
+  "文件夹版KB": 615,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-sign-of-the-four.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-sign-of-the-four\\the-sign-of-the-four.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 232,
+  "文件夹版KB": 234,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-valley-of-fear.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-valley-of-fear\\the-valley-of-fear.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 315,
+  "文件夹版KB": 319,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-conan-doyle\\the-white-company.txt",
+  "文件夹版": "英国\\arthur-conan-doyle\\the-white-company\\the-white-company.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 807,
+  "文件夹版KB": 812,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-machen\\short-fiction.txt",
+  "文件夹版": "英国\\arthur-machen\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 748,
+  "文件夹版KB": 748,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-machen\\the-hill-of-dreams.txt",
+  "文件夹版": "英国\\arthur-machen\\the-hill-of-dreams\\the-hill-of-dreams.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 373,
+  "文件夹版KB": 373,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-machen\\the-secret-glory.txt",
+  "文件夹版": "英国\\arthur-machen\\the-secret-glory\\the-secret-glory.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 360,
+  "文件夹版KB": 360,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\arthur-machen\\the-three-impostors.txt",
+  "文件夹版": "英国\\arthur-machen\\the-three-impostors\\the-three-impostors.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 315,
+  "文件夹版KB": 315,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\a-christmas-carol.txt",
+  "文件夹版": "英国\\charles-dickens\\a-christmas-carol\\a-christmas-carol.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 160,
+  "文件夹版KB": 161,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\a-tale-of-two-cities.txt",
+  "文件夹版": "英国\\charles-dickens\\a-tale-of-two-cities\\a-tale-of-two-cities.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 757,
+  "文件夹版KB": 763,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\barnaby-rudge.txt",
+  "文件夹版": "英国\\charles-dickens\\barnaby-rudge\\barnaby-rudge.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1424,
+  "文件夹版KB": 1433,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\bleak-house.txt",
+  "文件夹版": "英国\\charles-dickens\\bleak-house\\bleak-house.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1946,
+  "文件夹版KB": 1961,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\david-copperfield.txt",
+  "文件夹版": "英国\\charles-dickens\\david-copperfield\\david-copperfield.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1939,
+  "文件夹版KB": 1953,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\dombey-and-son.txt",
+  "文件夹版": "英国\\charles-dickens\\dombey-and-son\\dombey-and-son.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1972,
+  "文件夹版KB": 1987,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\great-expectations.txt",
+  "文件夹版": "英国\\charles-dickens\\great-expectations\\great-expectations.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 997,
+  "文件夹版KB": 1004,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\hard-times.txt",
+  "文件夹版": "英国\\charles-dickens\\hard-times\\hard-times.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 577,
+  "文件夹版KB": 581,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\little-dorrit.txt",
+  "文件夹版": "英国\\charles-dickens\\little-dorrit\\little-dorrit.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1884,
+  "文件夹版KB": 1897,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\martin-chuzzlewit.txt",
+  "文件夹版": "英国\\charles-dickens\\martin-chuzzlewit\\martin-chuzzlewit.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1893,
+  "文件夹版KB": 1907,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\nicholas-nickleby.txt",
+  "文件夹版": "英国\\charles-dickens\\nicholas-nickleby\\nicholas-nickleby.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1868,
+  "文件夹版KB": 1883,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\oliver-twist.txt",
+  "文件夹版": "英国\\charles-dickens\\oliver-twist\\oliver-twist.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 894,
+  "文件夹版KB": 902,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\our-mutual-friend.txt",
+  "文件夹版": "英国\\charles-dickens\\our-mutual-friend\\our-mutual-friend.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1832,
+  "文件夹版KB": 1848,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\the-mystery-of-edwin-drood.txt",
+  "文件夹版": "英国\\charles-dickens\\the-mystery-of-edwin-drood\\the-mystery-of-edwin-drood.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 543,
+  "文件夹版KB": 548,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\the-old-curiosity-shop.txt",
+  "文件夹版": "英国\\charles-dickens\\the-old-curiosity-shop\\the-old-curiosity-shop.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1221,
+  "文件夹版KB": 1229,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charles-dickens\\the-pickwick-papers.txt",
+  "文件夹版": "英国\\charles-dickens\\the-pickwick-papers\\the-pickwick-papers.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1773,
+  "文件夹版KB": 1789,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charlotte-bronte\\jane-eyre.txt",
+  "文件夹版": "英国\\charlotte-bronte\\jane-eyre\\jane-eyre.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1028,
+  "文件夹版KB": 1037,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charlotte-bronte\\shirley.txt",
+  "文件夹版": "英国\\charlotte-bronte\\shirley\\shirley.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1220,
+  "文件夹版KB": 1230,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\charlotte-bronte\\villette.txt",
+  "文件夹版": "英国\\charlotte-bronte\\villette\\villette.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1106,
+  "文件夹版KB": 1114,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\d-h-lawrence\\lady-chatterleys-lover.txt",
+  "文件夹版": "英国\\d-h-lawrence\\lady-chatterleys-lover\\lady-chatterleys-lover.txt",
+  "关系": "内容不同",
+  "散落版KB": 649,
+  "文件夹版KB": 592,
+  "散落分": 2,
+  "文件夹分": 2,
+  "判定": "质量相当（散落:章节标记20个 vs 文件夹:章节标记2个），大小: 散落645KB vs 文件夹592KB"
+ },
+ {
+  "散落版": "英国\\d-h-lawrence\\sons-and-lovers.txt",
+  "文件夹版": "英国\\d-h-lawrence\\sons-and-lovers\\sons-and-lovers.txt",
+  "关系": "内容不同",
+  "散落版KB": 894,
+  "文件夹版KB": 920,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记18个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\d-h-lawrence\\the-lost-girl.txt",
+  "文件夹版": "英国\\d-h-lawrence\\the-lost-girl\\the-lost-girl.txt",
+  "关系": "内容不同",
+  "散落版KB": 776,
+  "文件夹版KB": 798,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记17个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\d-h-lawrence\\the-rainbow.txt",
+  "文件夹版": "英国\\d-h-lawrence\\the-rainbow\\the-rainbow.txt",
+  "关系": "内容不同",
+  "散落版KB": 1021,
+  "文件夹版KB": 1054,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记19个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\d-h-lawrence\\women-in-love.txt",
+  "文件夹版": "英国\\d-h-lawrence\\women-in-love\\women-in-love.txt",
+  "关系": "内容不同",
+  "散落版KB": 1032,
+  "文件夹版KB": 1063,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记32个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\e-m-forster\\a-passage-to-india.txt",
+  "文件夹版": "英国\\e-m-forster\\a-passage-to-india\\a-passage-to-india.txt",
+  "关系": "内容不同",
+  "散落版KB": 573,
+  "文件夹版KB": 599,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记38个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\e-m-forster\\aspects-of-the-novel.txt",
+  "文件夹版": "英国\\e-m-forster\\aspects-of-the-novel\\aspects-of-the-novel.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 253,
+  "文件夹版KB": 254,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\e-m-forster\\howards-end.txt",
+  "文件夹版": "英国\\e-m-forster\\howards-end\\howards-end.txt",
+  "关系": "内容不同",
+  "散落版KB": 622,
+  "文件夹版KB": 648,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记45个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\e-m-forster\\where-angels-fear-to-tread.txt",
+  "文件夹版": "英国\\e-m-forster\\where-angels-fear-to-tread\\where-angels-fear-to-tread.txt",
+  "关系": "内容不同",
+  "散落版KB": 279,
+  "文件夹版KB": 329,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记11个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\emily-bronte\\wuthering-heights.txt",
+  "文件夹版": "英国\\emily-bronte\\wuthering-heights\\wuthering-heights.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 649,
+  "文件夹版KB": 653,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\heretics.txt",
+  "文件夹版": "英国\\g-k-chesterton\\heretics\\heretics.txt",
+  "关系": "内容不同",
+  "散落版KB": 353,
+  "文件夹版KB": 354,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记21个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\manalive.txt",
+  "文件夹版": "英国\\g-k-chesterton\\manalive\\manalive.txt",
+  "关系": "内容不同",
+  "散落版KB": 326,
+  "文件夹版KB": 399,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记11个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\orthodoxy.txt",
+  "文件夹版": "英国\\g-k-chesterton\\orthodoxy\\orthodoxy.txt",
+  "关系": "内容不同",
+  "散落版KB": 348,
+  "文件夹版KB": 389,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-club-of-queer-trades.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-club-of-queer-trades\\the-club-of-queer-trades.txt",
+  "关系": "内容不同",
+  "散落版KB": 248,
+  "文件夹版KB": 268,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记7个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-everlasting-man.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-everlasting-man\\the-everlasting-man.txt",
+  "关系": "内容不同",
+  "散落版KB": 581,
+  "文件夹版KB": 606,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记20个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-incredulity-of-father-brown.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-incredulity-of-father-brown\\the-incredulity-of-father-brown.txt",
+  "关系": "内容不同",
+  "散落版KB": 393,
+  "文件夹版KB": 413,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记9个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-innocence-of-father-brown.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-innocence-of-father-brown\\the-innocence-of-father-brown.txt",
+  "关系": "内容不同",
+  "散落版KB": 440,
+  "文件夹版KB": 478,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记13个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-man-who-was-thursday.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-man-who-was-thursday\\the-man-who-was-thursday.txt",
+  "关系": "内容不同",
+  "散落版KB": 319,
+  "文件夹版KB": 394,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记16个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-napoleon-of-notting-hill.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-napoleon-of-notting-hill\\the-napoleon-of-notting-hill.txt",
+  "关系": "内容不同",
+  "散落版KB": 306,
+  "文件夹版KB": 331,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记22个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-secret-of-father-brown.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-secret-of-father-brown\\the-secret-of-father-brown.txt",
+  "关系": "内容不同",
+  "散落版KB": 351,
+  "文件夹版KB": 369,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记11个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\the-wisdom-of-father-brown.txt",
+  "文件夹版": "英国\\g-k-chesterton\\the-wisdom-of-father-brown\\the-wisdom-of-father-brown.txt",
+  "关系": "内容不同",
+  "散落版KB": 401,
+  "文件夹版KB": 428,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记13个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\g-k-chesterton\\whats-wrong-with-the-world.txt",
+  "文件夹版": "英国\\g-k-chesterton\\whats-wrong-with-the-world\\whats-wrong-with-the-world.txt",
+  "关系": "内容不同",
+  "散落版KB": 328,
+  "文件夹版KB": 348,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记51个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\george-eliot\\daniel-deronda.txt",
+  "文件夹版": "英国\\george-eliot\\daniel-deronda\\daniel-deronda.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1733,
+  "文件夹版KB": 1742,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\george-eliot\\middlemarch.txt",
+  "文件夹版": "英国\\george-eliot\\middlemarch\\middlemarch.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1777,
+  "文件夹版KB": 1787,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\george-eliot\\romola.txt",
+  "文件夹版": "英国\\george-eliot\\romola\\romola.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1257,
+  "文件夹版KB": 1262,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\george-eliot\\silas-marner.txt",
+  "文件夹版": "英国\\george-eliot\\silas-marner\\silas-marner.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 395,
+  "文件夹版KB": 397,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\george-eliot\\the-mill-on-the-floss.txt",
+  "文件夹版": "英国\\george-eliot\\the-mill-on-the-floss\\the-mill-on-the-floss.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1147,
+  "文件夹版KB": 1153,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\in-the-days-of-the-comet.txt",
+  "文件夹版": "英国\\h-g-wells\\in-the-days-of-the-comet\\in-the-days-of-the-comet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 454,
+  "文件夹版KB": 457,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\kipps.txt",
+  "文件夹版": "英国\\h-g-wells\\kipps\\kipps.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 634,
+  "文件夹版KB": 640,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\mr-britling-sees-it-through.txt",
+  "文件夹版": "英国\\h-g-wells\\mr-britling-sees-it-through\\mr-britling-sees-it-through.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 804,
+  "文件夹版KB": 809,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\short-fiction.txt",
+  "文件夹版": "英国\\h-g-wells\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1691,
+  "文件夹版KB": 1701,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-first-men-in-the-moon.txt",
+  "文件夹版": "英国\\h-g-wells\\the-first-men-in-the-moon\\the-first-men-in-the-moon.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 381,
+  "文件夹版KB": 384,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-food-of-the-gods.txt",
+  "文件夹版": "英国\\h-g-wells\\the-food-of-the-gods\\the-food-of-the-gods.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 430,
+  "文件夹版KB": 434,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-history-of-mr-polly.txt",
+  "文件夹版": "英国\\h-g-wells\\the-history-of-mr-polly\\the-history-of-mr-polly.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 398,
+  "文件夹版KB": 402,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-invisible-man.txt",
+  "文件夹版": "英国\\h-g-wells\\the-invisible-man\\the-invisible-man.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 276,
+  "文件夹版KB": 278,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-island-of-doctor-moreau.txt",
+  "文件夹版": "英国\\h-g-wells\\the-island-of-doctor-moreau\\the-island-of-doctor-moreau.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 240,
+  "文件夹版KB": 242,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-time-machine.txt",
+  "文件夹版": "英国\\h-g-wells\\the-time-machine\\the-time-machine.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 178,
+  "文件夹版KB": 179,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-war-of-the-worlds.txt",
+  "文件夹版": "英国\\h-g-wells\\the-war-of-the-worlds\\the-war-of-the-worlds.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 334,
+  "文件夹版KB": 335,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-wheels-of-chance.txt",
+  "文件夹版": "英国\\h-g-wells\\the-wheels-of-chance\\the-wheels-of-chance.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 323,
+  "文件夹版KB": 325,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-wonderful-visit.txt",
+  "文件夹版": "英国\\h-g-wells\\the-wonderful-visit\\the-wonderful-visit.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 224,
+  "文件夹版KB": 226,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\the-world-set-free.txt",
+  "文件夹版": "英国\\h-g-wells\\the-world-set-free\\the-world-set-free.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 375,
+  "文件夹版KB": 377,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-g-wells\\tono-bungay.txt",
+  "文件夹版": "英国\\h-g-wells\\tono-bungay\\tono-bungay.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 760,
+  "文件夹版KB": 766,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\allan-quatermain.txt",
+  "文件夹版": "英国\\h-rider-haggard\\allan-quatermain\\allan-quatermain.txt",
+  "关系": "内容不同",
+  "散落版KB": 568,
+  "文件夹版KB": 674,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记28个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\cleopatra.txt",
+  "文件夹版": "英国\\h-rider-haggard\\cleopatra\\cleopatra.txt",
+  "关系": "内容不同",
+  "散落版KB": 541,
+  "文件夹版KB": 547,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记37个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\king-solomons-mines.txt",
+  "文件夹版": "英国\\h-rider-haggard\\king-solomons-mines\\king-solomons-mines.txt",
+  "关系": "内容不同",
+  "散落版KB": 441,
+  "文件夹版KB": 464,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记25个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\maiwas-revenge.txt",
+  "文件夹版": "英国\\h-rider-haggard\\maiwas-revenge\\maiwas-revenge.txt",
+  "关系": "内容不同",
+  "散落版KB": 184,
+  "文件夹版KB": 192,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记10个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\she.txt",
+  "文件夹版": "英国\\h-rider-haggard\\she\\she.txt",
+  "关系": "内容不同",
+  "散落版KB": 606,
+  "文件夹版KB": 620,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记32个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\h-rider-haggard\\when-the-world-shook.txt",
+  "文件夹版": "英国\\h-rider-haggard\\when-the-world-shook\\when-the-world-shook.txt",
+  "关系": "内容不同",
+  "散落版KB": 644,
+  "文件夹版KB": 659,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记31个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\jane-austen\\emma.txt",
+  "文件夹版": "英国\\jane-austen\\emma\\emma.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 886,
+  "文件夹版KB": 891,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\jane-austen\\mansfield-park.txt",
+  "文件夹版": "英国\\jane-austen\\mansfield-park\\mansfield-park.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 874,
+  "文件夹版KB": 877,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\jane-austen\\northanger-abbey.txt",
+  "文件夹版": "英国\\jane-austen\\northanger-abbey\\northanger-abbey.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 431,
+  "文件夹版KB": 433,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\jane-austen\\persuasion.txt",
+  "文件夹版": "英国\\jane-austen\\persuasion\\persuasion.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 461,
+  "文件夹版KB": 463,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\jane-austen\\pride-and-prejudice.txt",
+  "文件夹版": "英国\\jane-austen\\pride-and-prejudice\\pride-and-prejudice.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 681,
+  "文件夹版KB": 685,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\jane-austen\\sense-and-sensibility.txt",
+  "文件夹版": "英国\\jane-austen\\sense-and-sensibility\\sense-and-sensibility.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 666,
+  "文件夹版KB": 669,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\a-personal-record.txt",
+  "文件夹版": "英国\\joseph-conrad\\a-personal-record\\a-personal-record.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 265,
+  "文件夹版KB": 266,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\almayers-folly.txt",
+  "文件夹版": "英国\\joseph-conrad\\almayers-folly\\almayers-folly.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 353,
+  "文件夹版KB": 355,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\an-outcast-of-the-islands.txt",
+  "文件夹版": "英国\\joseph-conrad\\an-outcast-of-the-islands\\an-outcast-of-the-islands.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 592,
+  "文件夹版KB": 596,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\chance.txt",
+  "文件夹版": "英国\\joseph-conrad\\chance\\chance.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 771,
+  "文件夹版KB": 774,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\lord-jim.txt",
+  "文件夹版": "英国\\joseph-conrad\\lord-jim\\lord-jim.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 713,
+  "文件夹版KB": 715,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\nostromo.txt",
+  "文件夹版": "英国\\joseph-conrad\\nostromo\\nostromo.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 960,
+  "文件夹版KB": 965,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\short-fiction.txt",
+  "文件夹版": "英国\\joseph-conrad\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2520,
+  "文件夹版KB": 2533,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\suspense.txt",
+  "文件夹版": "英国\\joseph-conrad\\suspense\\suspense.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 447,
+  "文件夹版KB": 450,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-arrow-of-gold.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-arrow-of-gold\\the-arrow-of-gold.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 589,
+  "文件夹版KB": 592,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-end-of-the-tether.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-end-of-the-tether\\the-end-of-the-tether.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 290,
+  "文件夹版KB": 291,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-mirror-of-the-sea.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-mirror-of-the-sea\\the-mirror-of-the-sea.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 339,
+  "文件夹版KB": 341,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-nigger-of-the-narcissus.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-nigger-of-the-narcissus\\the-nigger-of-the-narcissus.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 317,
+  "文件夹版KB": 318,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-rescue.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-rescue\\the-rescue.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 745,
+  "文件夹版KB": 750,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-rover.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-rover\\the-rover.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 478,
+  "文件夹版KB": 481,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-secret-agent.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-secret-agent\\the-secret-agent.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 532,
+  "文件夹版KB": 535,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\the-shadow-line.txt",
+  "文件夹版": "英国\\joseph-conrad\\the-shadow-line\\the-shadow-line.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 223,
+  "文件夹版KB": 225,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\under-western-eyes.txt",
+  "文件夹版": "英国\\joseph-conrad\\under-western-eyes\\under-western-eyes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 645,
+  "文件夹版KB": 650,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\joseph-conrad\\victory.txt",
+  "文件夹版": "英国\\joseph-conrad\\victory\\victory.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 660,
+  "文件夹版KB": 665,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\lewis-carroll\\a-tangled-tale.txt",
+  "文件夹版": "英国\\lewis-carroll\\a-tangled-tale\\a-tangled-tale.txt",
+  "关系": "内容不同",
+  "散落版KB": 154,
+  "文件夹版KB": 185,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记36个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\lewis-carroll\\alices-adventures-in-wonderland.txt",
+  "文件夹版": "英国\\lewis-carroll\\alices-adventures-in-wonderland\\alices-adventures-in-wonderland.txt",
+  "关系": "内容不同",
+  "散落版KB": 152,
+  "文件夹版KB": 182,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记14个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\lewis-carroll\\sylvie-and-bruno.txt",
+  "文件夹版": "英国\\lewis-carroll\\sylvie-and-bruno\\sylvie-and-bruno.txt",
+  "关系": "内容不同",
+  "散落版KB": 765,
+  "文件夹版KB": 511,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记56个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\a-woman-of-no-importance.txt",
+  "文件夹版": "英国\\oscar-wilde\\a-woman-of-no-importance\\a-woman-of-no-importance.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 123,
+  "文件夹版KB": 125,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\an-ideal-husband.txt",
+  "文件夹版": "英国\\oscar-wilde\\an-ideal-husband\\an-ideal-husband.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 169,
+  "文件夹版KB": 171,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\childrens-stories.txt",
+  "文件夹版": "英国\\oscar-wilde\\childrens-stories\\childrens-stories.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 259,
+  "文件夹版KB": 260,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\lady-windermeres-fan.txt",
+  "文件夹版": "英国\\oscar-wilde\\lady-windermeres-fan\\lady-windermeres-fan.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 109,
+  "文件夹版KB": 111,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\lord-arthur-saviles-crime-and-other-stories.txt",
+  "文件夹版": "英国\\oscar-wilde\\lord-arthur-saviles-crime-and-other-stories\\lord-arthur-saviles-crime-and-other-stories.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 218,
+  "文件夹版KB": 219,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\poetry.txt",
+  "文件夹版": "英国\\oscar-wilde\\poetry\\poetry.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 240,
+  "文件夹版KB": 250,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\the-importance-of-being-earnest.txt",
+  "文件夹版": "英国\\oscar-wilde\\the-importance-of-being-earnest\\the-importance-of-being-earnest.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 115,
+  "文件夹版KB": 117,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\oscar-wilde\\the-picture-of-dorian-gray.txt",
+  "文件夹版": "英国\\oscar-wilde\\the-picture-of-dorian-gray\\the-picture-of-dorian-gray.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 429,
+  "文件夹版KB": 432,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\a-damsel-in-distress.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\a-damsel-in-distress\\a-damsel-in-distress.txt",
+  "关系": "内容不同",
+  "散落版KB": 434,
+  "文件夹版KB": 440,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记28个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\indiscretions-of-archie.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\indiscretions-of-archie\\indiscretions-of-archie.txt",
+  "关系": "内容不同",
+  "散落版KB": 418,
+  "文件夹版KB": 436,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记27个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\leave-it-to-psmith.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\leave-it-to-psmith\\leave-it-to-psmith.txt",
+  "关系": "内容不同",
+  "散落版KB": 504,
+  "文件夹版KB": 524,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记59个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\love-among-the-chickens.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\love-among-the-chickens\\love-among-the-chickens.txt",
+  "关系": "内容不同",
+  "散落版KB": 279,
+  "文件夹版KB": 292,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记24个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\mike.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\mike\\mike.txt",
+  "关系": "内容不同",
+  "散落版KB": 596,
+  "文件夹版KB": 597,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记60个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\psmith-in-the-city.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\psmith-in-the-city\\psmith-in-the-city.txt",
+  "关系": "内容不同",
+  "散落版KB": 297,
+  "文件夹版KB": 295,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记31个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\psmith-journalist.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\psmith-journalist\\psmith-journalist.txt",
+  "关系": "内容不同",
+  "散落版KB": 326,
+  "文件夹版KB": 333,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记32个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\right-ho-jeeves.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\right-ho-jeeves\\right-ho-jeeves.txt",
+  "关系": "内容不同",
+  "散落版KB": 412,
+  "文件夹版KB": 436,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记24个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\school-stories.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\school-stories\\school-stories.txt",
+  "关系": "内容不同",
+  "散落版KB": 417,
+  "文件夹版KB": 131,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记45个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\something-new.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\something-new\\something-new.txt",
+  "关系": "内容不同",
+  "散落版KB": 422,
+  "文件夹版KB": 507,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记13个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-adventures-of-sally.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-adventures-of-sally\\the-adventures-of-sally.txt",
+  "关系": "内容不同",
+  "散落版KB": 441,
+  "文件夹版KB": 434,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记56个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-coming-of-bill.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-coming-of-bill\\the-coming-of-bill.txt",
+  "关系": "内容不同",
+  "散落版KB": 469,
+  "文件夹版KB": 551,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记29个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-gold-bat.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-gold-bat\\the-gold-bat.txt",
+  "关系": "内容不同",
+  "散落版KB": 244,
+  "文件夹版KB": 240,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记25个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-little-nugget.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-little-nugget\\the-little-nugget.txt",
+  "关系": "内容不同",
+  "散落版KB": 393,
+  "文件夹版KB": 389,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记41个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-pothunters.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-pothunters\\the-pothunters.txt",
+  "关系": "内容不同",
+  "散落版KB": 232,
+  "文件夹版KB": 243,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记19个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-small-bachelor.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-small-bachelor\\the-small-bachelor.txt",
+  "关系": "内容不同",
+  "散落版KB": 419,
+  "文件夹版KB": 408,
+  "散落分": 2,
+  "文件夹分": -3,
+  "判定": "散落版质量更好（散落:章节标记57个 vs 文件夹:无章节标记+疑似OCR乱码）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\the-white-feather.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\the-white-feather\\the-white-feather.txt",
+  "关系": "内容不同",
+  "散落版KB": 251,
+  "文件夹版KB": 303,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记26个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\p-g-wodehouse\\uneasy-money.txt",
+  "文件夹版": "英国\\p-g-wodehouse\\uneasy-money\\uneasy-money.txt",
+  "关系": "内容不同",
+  "散落版KB": 388,
+  "文件夹版KB": 364,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记26个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\catriona.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\catriona\\catriona.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 525,
+  "文件夹版KB": 529,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\kidnapped.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\kidnapped\\kidnapped.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 413,
+  "文件夹版KB": 416,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\poetry.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\poetry\\poetry.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 378,
+  "文件夹版KB": 397,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\prince-otto.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\prince-otto\\prince-otto.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 346,
+  "文件夹版KB": 348,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\the-black-arrow.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\the-black-arrow\\the-black-arrow.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 434,
+  "文件夹版KB": 438,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\the-master-of-ballantrae.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\the-master-of-ballantrae\\the-master-of-ballantrae.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 462,
+  "文件夹版KB": 465,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\the-strange-case-of-dr-jekyll-and-mr-hyde.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\the-strange-case-of-dr-jekyll-and-mr-hyde\\the-strange-case-of-dr-jekyll-and-mr-hyde.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 139,
+  "文件夹版KB": 140,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\travel-essays.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\travel-essays\\travel-essays.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1259,
+  "文件夹版KB": 1262,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\robert-louis-stevenson\\treasure-island.txt",
+  "文件夹版": "英国\\robert-louis-stevenson\\treasure-island\\treasure-island.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 363,
+  "文件夹版KB": 366,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\rudyard-kipling\\captains-courageous.txt",
+  "文件夹版": "英国\\rudyard-kipling\\captains-courageous\\captains-courageous.txt",
+  "关系": "内容不同",
+  "散落版KB": 303,
+  "文件夹版KB": 320,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记11个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\rudyard-kipling\\just-so-stories.txt",
+  "文件夹版": "英国\\rudyard-kipling\\just-so-stories\\just-so-stories.txt",
+  "关系": "内容不同",
+  "散落版KB": 186,
+  "文件夹版KB": 193,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记14个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\rudyard-kipling\\the-jungle-book.txt",
+  "文件夹版": "英国\\rudyard-kipling\\the-jungle-book\\the-jungle-book.txt",
+  "关系": "内容不同",
+  "散落版KB": 273,
+  "文件夹版KB": 294,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记8个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\a-pair-of-blue-eyes.txt",
+  "文件夹版": "英国\\thomas-hardy\\a-pair-of-blue-eyes\\a-pair-of-blue-eyes.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 739,
+  "文件夹版KB": 747,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\far-from-the-madding-crowd.txt",
+  "文件夹版": "英国\\thomas-hardy\\far-from-the-madding-crowd\\far-from-the-madding-crowd.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 777,
+  "文件夹版KB": 784,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\jude-the-obscure.txt",
+  "文件夹版": "英国\\thomas-hardy\\jude-the-obscure\\jude-the-obscure.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 815,
+  "文件夹版KB": 822,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\short-fiction.txt",
+  "文件夹版": "英国\\thomas-hardy\\short-fiction\\short-fiction.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2108,
+  "文件夹版KB": 2123,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\tess-of-the-durbervilles.txt",
+  "文件夹版": "英国\\thomas-hardy\\tess-of-the-durbervilles\\tess-of-the-durbervilles.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 835,
+  "文件夹版KB": 841,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\the-mayor-of-casterbridge.txt",
+  "文件夹版": "英国\\thomas-hardy\\the-mayor-of-casterbridge\\the-mayor-of-casterbridge.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 656,
+  "文件夹版KB": 661,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\the-return-of-the-native.txt",
+  "文件夹版": "英国\\thomas-hardy\\the-return-of-the-native\\the-return-of-the-native.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 786,
+  "文件夹版KB": 793,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\thomas-hardy\\the-woodlanders.txt",
+  "文件夹版": "英国\\thomas-hardy\\the-woodlanders\\the-woodlanders.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 759,
+  "文件夹版KB": 764,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\jacobs-room.txt",
+  "文件夹版": "英国\\virginia-woolf\\jacobs-room\\jacobs-room.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 316,
+  "文件夹版KB": 318,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\mrs-dalloway.txt",
+  "文件夹版": "英国\\virginia-woolf\\mrs-dalloway\\mrs-dalloway.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 358,
+  "文件夹版KB": 359,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\night-and-day.txt",
+  "文件夹版": "英国\\virginia-woolf\\night-and-day\\night-and-day.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 946,
+  "文件夹版KB": 952,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\orlando.txt",
+  "文件夹版": "英国\\virginia-woolf\\orlando\\orlando.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 436,
+  "文件夹版KB": 437,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\the-voyage-out.txt",
+  "文件夹版": "英国\\virginia-woolf\\the-voyage-out\\the-voyage-out.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 768,
+  "文件夹版KB": 774,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\virginia-woolf\\to-the-lighthouse.txt",
+  "文件夹版": "英国\\virginia-woolf\\to-the-lighthouse\\to-the-lighthouse.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 380,
+  "文件夹版KB": 381,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\ashenden.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\ashenden\\ashenden.txt",
+  "关系": "内容不同",
+  "散落版KB": 474,
+  "文件夹版KB": 540,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记18个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\cakes-and-ale.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\cakes-and-ale\\cakes-and-ale.txt",
+  "关系": "内容不同",
+  "散落版KB": 371,
+  "文件夹版KB": 393,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记27个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\on-a-chinese-screen.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\on-a-chinese-screen\\on-a-chinese-screen.txt",
+  "关系": "内容不同",
+  "散落版KB": 273,
+  "文件夹版KB": 288,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记62个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\the-magician.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\the-magician\\the-magician.txt",
+  "关系": "内容不同",
+  "散落版KB": 394,
+  "文件夹版KB": 407,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记17个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\the-moon-and-sixpence.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\the-moon-and-sixpence\\the-moon-and-sixpence.txt",
+  "关系": "内容不同",
+  "散落版KB": 404,
+  "文件夹版KB": 442,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记60个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\w-somerset-maugham\\the-painted-veil.txt",
+  "文件夹版": "英国\\w-somerset-maugham\\the-painted-veil\\the-painted-veil.txt",
+  "关系": "内容不同",
+  "散落版KB": 389,
+  "文件夹版KB": 465,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记83个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\basil.txt",
+  "文件夹版": "英国\\wilkie-collins\\basil\\basil.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 630,
+  "文件夹版KB": 630,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\man-and-wife.txt",
+  "文件夹版": "英国\\wilkie-collins\\man-and-wife\\man-and-wife.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1286,
+  "文件夹版KB": 1286,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\no-name.txt",
+  "文件夹版": "英国\\wilkie-collins\\no-name\\no-name.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1491,
+  "文件夹版KB": 1491,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\the-dead-secret.txt",
+  "文件夹版": "英国\\wilkie-collins\\the-dead-secret\\the-dead-secret.txt",
+  "关系": "内容不同",
+  "散落版KB": 773,
+  "文件夹版KB": 808,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记30个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\the-haunted-hotel.txt",
+  "文件夹版": "英国\\wilkie-collins\\the-haunted-hotel\\the-haunted-hotel.txt",
+  "关系": "内容不同",
+  "散落版KB": 352,
+  "文件夹版KB": 402,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记30个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\the-law-and-the-lady.txt",
+  "文件夹版": "英国\\wilkie-collins\\the-law-and-the-lady\\the-law-and-the-lady.txt",
+  "关系": "内容不同",
+  "散落版KB": 769,
+  "文件夹版KB": 1051,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记53个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\wilkie-collins\\the-moonstone.txt",
+  "文件夹版": "英国\\wilkie-collins\\the-moonstone\\the-moonstone.txt",
+  "关系": "内容不同",
+  "散落版KB": 1075,
+  "文件夹版KB": 567,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记69个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\news-from-nowhere.txt",
+  "文件夹版": "英国\\william-morris\\news-from-nowhere\\news-from-nowhere.txt",
+  "关系": "内容不同",
+  "散落版KB": 419,
+  "文件夹版KB": 415,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记34个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\the-house-of-the-wolfings.txt",
+  "文件夹版": "英国\\william-morris\\the-house-of-the-wolfings\\the-house-of-the-wolfings.txt",
+  "关系": "内容不同",
+  "散落版KB": 438,
+  "文件夹版KB": 466,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记33个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\the-roots-of-the-mountains.txt",
+  "文件夹版": "英国\\william-morris\\the-roots-of-the-mountains\\the-roots-of-the-mountains.txt",
+  "关系": "内容不同",
+  "散落版KB": 797,
+  "文件夹版KB": 974,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记60个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\the-sundering-flood.txt",
+  "文件夹版": "英国\\william-morris\\the-sundering-flood\\the-sundering-flood.txt",
+  "关系": "内容不同",
+  "散落版KB": 486,
+  "文件夹版KB": 504,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记70个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\the-water-of-the-wondrous-isles.txt",
+  "文件夹版": "英国\\william-morris\\the-water-of-the-wondrous-isles\\the-water-of-the-wondrous-isles.txt",
+  "关系": "内容不同",
+  "散落版KB": 742,
+  "文件夹版KB": 902,
+  "散落分": 2,
+  "文件夹分": 1,
+  "判定": "散落版质量更好（散落:章节标记110个 vs 文件夹:有章节标记）"
+ },
+ {
+  "散落版": "英国\\william-morris\\the-wood-beyond-the-world.txt",
+  "文件夹版": "英国\\william-morris\\the-wood-beyond-the-world\\the-wood-beyond-the-world.txt",
+  "关系": "内容不同",
+  "散落版KB": 254,
+  "文件夹版KB": 268,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记37个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\a-midsummer-nights-dream.txt",
+  "文件夹版": "英国\\william-shakespeare\\a-midsummer-nights-dream\\a-midsummer-nights-dream.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 96,
+  "文件夹版KB": 100,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\alls-well-that-ends-well.txt",
+  "文件夹版": "英国\\william-shakespeare\\alls-well-that-ends-well\\alls-well-that-ends-well.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 133,
+  "文件夹版KB": 138,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\antony-and-cleopatra.txt",
+  "文件夹版": "英国\\william-shakespeare\\antony-and-cleopatra\\antony-and-cleopatra.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 152,
+  "文件夹版KB": 160,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\as-you-like-it.txt",
+  "文件夹版": "英国\\william-shakespeare\\as-you-like-it\\as-you-like-it.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 123,
+  "文件夹版KB": 127,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\coriolanus.txt",
+  "文件夹版": "英国\\william-shakespeare\\coriolanus\\coriolanus.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 166,
+  "文件夹版KB": 174,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\cymbeline.txt",
+  "文件夹版": "英国\\william-shakespeare\\cymbeline\\cymbeline.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 162,
+  "文件夹版KB": 170,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\edward-iii.txt",
+  "文件夹版": "英国\\william-shakespeare\\edward-iii\\edward-iii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 121,
+  "文件夹版KB": 127,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\hamlet.txt",
+  "文件夹版": "英国\\william-shakespeare\\hamlet\\hamlet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 179,
+  "文件夹版KB": 186,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-iv-part-i.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-iv-part-i\\henry-iv-part-i.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 140,
+  "文件夹版KB": 145,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-iv-part-ii.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-iv-part-ii\\henry-iv-part-ii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 152,
+  "文件夹版KB": 157,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-v.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-v\\henry-v.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 152,
+  "文件夹版KB": 157,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-vi-part-i.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-vi-part-i\\henry-vi-part-i.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 131,
+  "文件夹版KB": 137,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-vi-part-ii.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-vi-part-ii\\henry-vi-part-ii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 149,
+  "文件夹版KB": 156,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-vi-part-iii.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-vi-part-iii\\henry-vi-part-iii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 146,
+  "文件夹版KB": 153,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\henry-viii.txt",
+  "文件夹版": "英国\\william-shakespeare\\henry-viii\\henry-viii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 145,
+  "文件夹版KB": 153,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\julius-caesar.txt",
+  "文件夹版": "英国\\william-shakespeare\\julius-caesar\\julius-caesar.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 116,
+  "文件夹版KB": 122,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\king-john.txt",
+  "文件夹版": "英国\\william-shakespeare\\king-john\\king-john.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 121,
+  "文件夹版KB": 127,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\king-lear.txt",
+  "文件夹版": "英国\\william-shakespeare\\king-lear\\king-lear.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 155,
+  "文件夹版KB": 162,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\loves-labours-lost.txt",
+  "文件夹版": "英国\\william-shakespeare\\loves-labours-lost\\loves-labours-lost.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 127,
+  "文件夹版KB": 133,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\macbeth.txt",
+  "文件夹版": "英国\\william-shakespeare\\macbeth\\macbeth.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 104,
+  "文件夹版KB": 110,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\measure-for-measure.txt",
+  "文件夹版": "英国\\william-shakespeare\\measure-for-measure\\measure-for-measure.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 126,
+  "文件夹版KB": 131,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\much-ado-about-nothing.txt",
+  "文件夹版": "英国\\william-shakespeare\\much-ado-about-nothing\\much-ado-about-nothing.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 121,
+  "文件夹版KB": 124,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\othello.txt",
+  "文件夹版": "英国\\william-shakespeare\\othello\\othello.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 154,
+  "文件夹版KB": 162,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\pericles.txt",
+  "文件夹版": "英国\\william-shakespeare\\pericles\\pericles.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 110,
+  "文件夹版KB": 115,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\poetry.txt",
+  "文件夹版": "英国\\william-shakespeare\\poetry\\poetry.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 273,
+  "文件夹版KB": 285,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\richard-ii.txt",
+  "文件夹版": "英国\\william-shakespeare\\richard-ii\\richard-ii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 131,
+  "文件夹版KB": 137,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\richard-iii.txt",
+  "文件夹版": "英国\\william-shakespeare\\richard-iii\\richard-iii.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 176,
+  "文件夹版KB": 184,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\romeo-and-juliet.txt",
+  "文件夹版": "英国\\william-shakespeare\\romeo-and-juliet\\romeo-and-juliet.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 143,
+  "文件夹版KB": 150,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-comedy-of-errors.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-comedy-of-errors\\the-comedy-of-errors.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 89,
+  "文件夹版KB": 93,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-merchant-of-venice.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-merchant-of-venice\\the-merchant-of-venice.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 121,
+  "文件夹版KB": 126,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-merry-wives-of-windsor.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-merry-wives-of-windsor\\the-merry-wives-of-windsor.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 135,
+  "文件夹版KB": 138,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-taming-of-the-shrew.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-taming-of-the-shrew\\the-taming-of-the-shrew.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 123,
+  "文件夹版KB": 128,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-tempest.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-tempest\\the-tempest.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 99,
+  "文件夹版KB": 104,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-two-gentlemen-of-verona.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-two-gentlemen-of-verona\\the-two-gentlemen-of-verona.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 101,
+  "文件夹版KB": 106,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\the-winters-tale.txt",
+  "文件夹版": "英国\\william-shakespeare\\the-winters-tale\\the-winters-tale.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 144,
+  "文件夹版KB": 150,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\timon-of-athens.txt",
+  "文件夹版": "英国\\william-shakespeare\\timon-of-athens\\timon-of-athens.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 112,
+  "文件夹版KB": 117,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\titus-andronicus.txt",
+  "文件夹版": "英国\\william-shakespeare\\titus-andronicus\\titus-andronicus.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 121,
+  "文件夹版KB": 127,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\troilus-and-cressida.txt",
+  "文件夹版": "英国\\william-shakespeare\\troilus-and-cressida\\troilus-and-cressida.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 157,
+  "文件夹版KB": 164,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\william-shakespeare\\twelfth-night.txt",
+  "文件夹版": "英国\\william-shakespeare\\twelfth-night\\twelfth-night.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 114,
+  "文件夹版KB": 118,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "黎巴嫩\\kahlil-gibran\\jesus-the-son-of-man.txt",
+  "文件夹版": "黎巴嫩\\kahlil-gibran\\jesus-the-son-of-man\\jesus-the-son-of-man.txt",
+  "关系": "内容不同",
+  "散落版KB": 203,
+  "文件夹版KB": 217,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记80个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "黎巴嫩\\kahlil-gibran\\the-forerunner.txt",
+  "文件夹版": "黎巴嫩\\kahlil-gibran\\the-forerunner\\the-forerunner.txt",
+  "关系": "内容不同",
+  "散落版KB": 37,
+  "文件夹版KB": 45,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记24个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "黎巴嫩\\kahlil-gibran\\the-madman.txt",
+  "文件夹版": "黎巴嫩\\kahlil-gibran\\the-madman\\the-madman.txt",
+  "关系": "内容不同",
+  "散落版KB": 38,
+  "文件夹版KB": 42,
+  "散落分": 2,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:章节标记35个 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "黎巴嫩\\kahlil-gibran\\the-prophet.txt",
+  "文件夹版": "黎巴嫩\\kahlil-gibran\\the-prophet\\the-prophet.txt",
+  "关系": "内容不同",
+  "散落版KB": 65,
+  "文件夹版KB": 69,
+  "散落分": 1,
+  "文件夹分": -1,
+  "判定": "散落版质量更好（散落:有章节标记 vs 文件夹:无章节标记）"
+ },
+ {
+  "散落版": "中国\\三国演义.txt",
+  "文件夹版": "中国\\luo-guanzhong\\三国演义\\三国演义.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1800,
+  "文件夹版KB": 1807,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\世说新语.txt",
+  "文件夹版": "中国\\liu-yiqing\\世说新语\\世说新语.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 614,
+  "文件夹版KB": 615,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\人间词话.txt",
+  "文件夹版": "中国\\wang-guo-wei\\人间词话\\人间词话.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 96,
+  "文件夹版KB": 97,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\儒林外史.txt",
+  "文件夹版": "中国\\wu-jingzi\\儒林外史\\儒林外史.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 969,
+  "文件夹版KB": 970,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\千字文.txt",
+  "文件夹版": "中国\\zhou-xing-si\\千字文\\千字文.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 6,
+  "文件夹版KB": 6,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\古诗十九首.txt",
+  "文件夹版": "中国\\yi-ming\\古诗十九首\\古诗十九首.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 6,
+  "文件夹版KB": 6,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\古诗源.txt",
+  "文件夹版": "中国\\shen-deqian\\古诗源\\古诗源.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 33,
+  "文件夹版KB": 34,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\史记（名篇列传）.txt",
+  "文件夹版": "中国\\si-ma-qian\\史记（名篇列传）\\史记（名篇列传）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 158,
+  "文件夹版KB": 158,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\呐喊.txt",
+  "文件夹版": "中国\\lu-xun\\呐喊\\呐喊.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 217,
+  "文件夹版KB": 219,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\呼兰河传.txt",
+  "文件夹版": "中国\\xiao-hong\\呼兰河传\\呼兰河传.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 288,
+  "文件夹版KB": 292,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\唐诗三百首.txt",
+  "文件夹版": "中国\\heng-tang-tu-shi\\唐诗三百首\\唐诗三百首.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 8,
+  "文件夹版KB": 8,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\孙子兵法.txt",
+  "文件夹版": "中国\\sun-wu\\孙子兵法\\孙子兵法.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 30,
+  "文件夹版KB": 30,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\孟子.txt",
+  "文件夹版": "中国\\meng-zi\\孟子\\孟子.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 274,
+  "文件夹版KB": 278,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\宋词三百首.txt",
+  "文件夹版": "中国\\zhu-zu-mou\\宋词三百首\\宋词三百首.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 100,
+  "文件夹版KB": 104,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\庄子.txt",
+  "文件夹版": "中国\\zhuang-zi\\庄子\\庄子.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 249,
+  "文件夹版KB": 249,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\彷徨（鲁迅短篇集）.txt",
+  "文件夹版": "中国\\lu-xun\\彷徨（鲁迅短篇集）\\彷徨（鲁迅短篇集）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 157,
+  "文件夹版KB": 158,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\朝花夕拾.txt",
+  "文件夹版": "中国\\lu-xun\\朝花夕拾\\朝花夕拾.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 95,
+  "文件夹版KB": 96,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\楚辞.txt",
+  "文件夹版": "中国\\qu-yuan\\楚辞\\楚辞.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 6,
+  "文件夹版KB": 6,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\水浒传（70回本）.txt",
+  "文件夹版": "中国\\shi-naian\\水浒传（70回本）\\水浒传（70回本）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2360,
+  "文件夹版KB": 2366,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\浮生六记.txt",
+  "文件夹版": "中国\\shen-fu\\浮生六记\\浮生六记.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 173,
+  "文件夹版KB": 174,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\聊斋志异.txt",
+  "文件夹版": "中国\\pu-songling\\聊斋志异\\聊斋志异.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1438,
+  "文件夹版KB": 1442,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\背影（散文集）.txt",
+  "文件夹版": "中国\\zhu-zi-qing\\背影（散文集）\\背影（散文集）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 67,
+  "文件夹版KB": 67,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\荀子.txt",
+  "文件夹版": "中国\\xun-zi\\荀子\\荀子.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 414,
+  "文件夹版KB": 415,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\西游记.txt",
+  "文件夹版": "中国\\wu-cheng-en\\西游记\\西游记.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2157,
+  "文件夹版KB": 2165,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\论语.txt",
+  "文件夹版": "中国\\kong-zi\\论语\\论语.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 160,
+  "文件夹版KB": 164,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\诗经.txt",
+  "文件夹版": "中国\\yi-ming\\诗经\\诗经.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 238,
+  "文件夹版KB": 245,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\道德经（王弼本）.txt",
+  "文件夹版": "中国\\lao-zi\\道德经（王弼本）\\道德经（王弼本）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 85,
+  "文件夹版KB": 88,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\野草.txt",
+  "文件夹版": "中国\\lu-xun\\野草\\野草.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 58,
+  "文件夹版KB": 59,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\陶庵梦忆.txt",
+  "文件夹版": "中国\\zhang-dai\\陶庵梦忆\\陶庵梦忆.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 129,
+  "文件夹版KB": 130,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\韩非子.txt",
+  "文件夹版": "中国\\han-fei\\韩非子\\韩非子.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 765,
+  "文件夹版KB": 769,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "中国\\骆驼祥子.txt",
+  "文件夹版": "中国\\lao-she\\骆驼祥子\\骆驼祥子.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 401,
+  "文件夹版KB": 404,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "俄国\\叶甫盖尼·奥涅金（Henry Spalding英译）.txt",
+  "文件夹版": "俄国\\alexander-pushkin\\叶甫盖尼·奥涅金（Henry Spalding英译）\\叶甫盖尼·奥涅金（Henry Spalding英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 233,
+  "文件夹版KB": 244,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "印度\\吉檀迦利.txt",
+  "文件夹版": "印度\\rabindranath-tagore\\吉檀迦利\\吉檀迦利.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 76,
+  "文件夹版KB": 77,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "古希腊罗马\\伊利亚特（Bryant英译）.txt",
+  "文件夹版": "古希腊罗马\\homer\\伊利亚特（Bryant英译）\\伊利亚特（Bryant英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 876,
+  "文件夹版KB": 915,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "古希腊罗马\\伊索寓言（V.S. Vernon Jones英译）.txt",
+  "文件夹版": "古希腊罗马\\aesop\\伊索寓言（V.S. Vernon Jones英译）\\伊索寓言（V.S. Vernon Jones英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 205,
+  "文件夹版KB": 206,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "古希腊罗马\\奥德赛（Bryant英译）.txt",
+  "文件夹版": "古希腊罗马\\homer\\奥德赛（Bryant英译）\\奥德赛（Bryant英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 661,
+  "文件夹版KB": 691,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "古希腊罗马\\柏拉图对话录（Jowett英译）.txt",
+  "文件夹版": "古希腊罗马\\plato\\柏拉图对话录（Jowett英译）\\柏拉图对话录（Jowett英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 6598,
+  "文件夹版KB": 6643,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "古希腊罗马\\沉思录（George Long英译）.txt",
+  "文件夹版": "古希腊罗马\\marcus-aurelius\\沉思录（George Long英译）\\沉思录（George Long英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 269,
+  "文件夹版KB": 270,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "德国\\格林童话（Margaret Hunt英译）.txt",
+  "文件夹版": "德国\\grimm-brothers\\格林童话（Margaret Hunt英译）\\格林童话（Margaret Hunt英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1467,
+  "文件夹版KB": 1476,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "意大利\\君主论（W.K. Marriott英译）.txt",
+  "文件夹版": "意大利\\niccolo-machiavelli\\君主论（W.K. Marriott英译）\\君主论（W.K. Marriott英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 201,
+  "文件夹版KB": 202,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "意大利\\神曲（Longfellow英译）.txt",
+  "文件夹版": "意大利\\dante-alighieri\\神曲（Longfellow英译）\\神曲（Longfellow英译）.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1781,
+  "文件夹版KB": 1826,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "日本\\少爷.txt",
+  "文件夹版": "日本\\natsume-soseki\\少爷\\少爷.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 252,
+  "文件夹版KB": 253,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "日本\\心.txt",
+  "文件夹版": "日本\\natsume-soseki\\心\\心.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 654,
+  "文件夹版KB": 656,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "日本\\我是猫.txt",
+  "文件夹版": "日本\\natsume-soseki\\我是猫\\我是猫.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 952,
+  "文件夹版KB": 953,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "日本\\竹林中.txt",
+  "文件夹版": "日本\\ryunosuke-akutagawa\\竹林中\\竹林中.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 15,
+  "文件夹版KB": 15,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "日本\\罗生门.txt",
+  "文件夹版": "日本\\ryunosuke-akutagawa\\罗生门\\罗生门.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 18,
+  "文件夹版KB": 18,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\小妇人.txt",
+  "文件夹版": "美国\\louisa-may-alcott\\小妇人\\小妇人.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 1016,
+  "文件夹版KB": 1024,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "美国\\瓦尔登湖.txt",
+  "文件夹版": "美国\\henry-david-thoreau\\瓦尔登湖\\瓦尔登湖.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 571,
+  "文件夹版KB": 572,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\弗兰肯斯坦.txt",
+  "文件夹版": "英国\\mary-shelley\\弗兰肯斯坦\\弗兰肯斯坦.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 431,
+  "文件夹版KB": 432,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\爱丽丝梦游仙境.txt",
+  "文件夹版": "英国\\lewis-carroll\\爱丽丝梦游仙境\\爱丽丝梦游仙境.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 152,
+  "文件夹版KB": 154,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "英国\\鲁滨逊漂流记.txt",
+  "文件夹版": "英国\\daniel-defoe\\鲁滨逊漂流记\\鲁滨逊漂流记.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 610,
+  "文件夹版KB": 612,
+  "判定": "任选其一保留，建议保留文件夹版"
+ },
+ {
+  "散落版": "西班牙\\堂吉诃德.txt",
+  "文件夹版": "西班牙\\miguel-de-cervantes\\堂吉诃德\\堂吉诃德.txt",
+  "关系": "内容相同(仅换行符差异)",
+  "散落版KB": 2401,
+  "文件夹版KB": 2413,
+  "判定": "任选其一保留，建议保留文件夹版"
+ }
+]
