@@ -1,8 +1,5 @@
 # 李太白全集
 
-#
-
-#
 
 李太白全集
 
@@ -12,7 +9,6 @@
 
 序
 
-目录
 
 卷一　古赋八首
 
@@ -88,11 +84,6 @@
 
 跋　五则
 
-Public domainPublic domainfalsefalse
-
-总目  ◄李太白全集
-
-序►  目录
 
 作者不易笺疏家尤难何也作者以才为主而辅之
 
@@ -356,11 +347,6 @@ Public domainPublic domainfalsefalse
 
 乾隆二十三年岁次戊寅正月望日王琦载庵漫述
 
-Public domainPublic domainfalsefalse
-
-序  ◄李太白全集
-
-目录►  卷一
 
 李太白文集目录
 
@@ -1338,7 +1324,6 @@ Public domainPublic domainfalsefalse
 
 序四篇共十三页
 
-目录二十五页
 
 本集三十卷共九百零一页
 
@@ -1348,9 +1333,6 @@ Public domainPublic domainfalsefalse
 
 共一千一百七十七页
 
-目录  ◄李太白全集
-
-卷一►  卷二
 
 李太白文集卷之一
 
@@ -3534,9 +3516,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷一
 
-卷一  ◄李太白全集
-
-卷二►  卷三
 
 李太白文集卷之二
 
@@ -5326,9 +5305,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二
 
-卷二  ◄李太白全集
-
-卷三►  卷四
 
 李太白文集卷之三
 
@@ -6958,9 +6934,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三
 
-卷三  ◄李太白全集
-
-卷四►  卷五
 
 李太白文集卷之四
 
@@ -8270,9 +8243,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷四
 
-卷四  ◄李太白全集
-
-卷五►  卷六
 
 李太白文集卷之五
 
@@ -9610,9 +9580,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷五
 
-卷五  ◄李太白全集
-
-卷六►  卷七
 
 李太白文集卷之六
 
@@ -10666,9 +10633,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷六
 
-卷六  ◄李太白全集
-
-卷七►  卷八
 
 李太白文集卷之七
 
@@ -11926,9 +11890,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷七
 
-卷七  ◄李太白全集
-
-卷八►  卷九
 
 李太白文集卷之八
 
@@ -13034,9 +12995,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷八
 
-卷八  ◄李太白全集
-
-卷九►  卷十
 
 李太白文集卷之九
 
@@ -14306,9 +14264,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷九
 
-卷九  ◄李太白全集
-
-卷十►  卷十一
 
 李太白文集卷之十
 
@@ -15192,9 +15147,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十
 
-卷十  ◄李太白全集
-
-卷十一►  卷十二
 
 李太白文集卷之十一
 
@@ -16442,9 +16394,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十一
 
-卷十一  ◄李太白全集
-
-卷十二►  卷十三
 
 李太白文集卷之十二
 
@@ -17496,9 +17445,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十二
 
-卷十二  ◄李太白全集
-
-卷十三►  卷十四
 
 李太白文集卷之十三
 
@@ -18220,9 +18166,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十三
 
-卷十三  ◄李太白全集
-
-卷十四►  卷十五
 
 李太白文集卷之十四
 
@@ -18862,9 +18805,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十四
 
-卷十四  ◄李太白全集
-
-卷十五►  卷十六
 
 李太白文集卷之十五
 
@@ -19964,9 +19904,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十五
 
-卷十五  ◄李太白全集
-
-卷十六►  卷十七
 
 李太白文集卷之十六
 
@@ -21098,9 +21035,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十六
 
-卷十六  ◄李太白全集
-
-卷十七►  卷十八
 
 李太白文集卷之十七
 
@@ -22176,9 +22110,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十七
 
-卷十七  ◄李太白全集
-
-卷十八►  卷十九
 
 李太白文集卷之十八
 
@@ -23062,9 +22993,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十八
 
-卷十八  ◄李太白全集
-
-卷十九►  卷二十
 
 李太白文集卷之十九
 
@@ -24186,9 +24114,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷十九
 
-卷十九  ◄李太白全集
-
-卷二十►  卷二十一
 
 李太白文集卷之二十
 
@@ -25382,9 +25307,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十
 
-卷二十  ◄李太白全集
-
-卷二十一►  卷二十二
 
 李太白文集卷之二十一
 
@@ -26362,9 +26284,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十一
 
-卷二十一  ◄李太白全集
-
-卷二十二►  卷二十三
 
 李太白文集卷之二十二
 
@@ -27600,9 +27519,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十二
 
-卷二十二  ◄李太白全集
-
-卷二十三►  卷二十四
 
 李太白文集卷之二十三
 
@@ -28336,9 +28252,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十三
 
-卷二十三  ◄李太白全集
-
-卷二十四►  卷二十五
 
 李太白文集卷之二十四
 
@@ -29698,9 +29611,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十四
 
-卷二十四  ◄李太白全集
-
-卷二十五►  卷二十六
 
 李太白文集卷之二十五
 
@@ -31080,9 +30990,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十五
 
-卷二十五  ◄李太白全集
-
-卷二十六►  卷二十七
 
 李太白文集卷之二十六
 
@@ -32278,9 +32185,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十六
 
-卷二十六  ◄李太白全集
-
-卷二十七►  卷二十八
 
 李太白文集卷之二十七
 
@@ -33336,9 +33240,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十七
 
-卷二十七  ◄李太白全集
-
-卷二十八►  卷二十九
 
 李太白文集卷之二十八
 
@@ -34460,9 +34361,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十八
 
-卷二十八  ◄李太白全集
-
-卷二十九►  卷三十
 
 李太白文集卷之二十九
 
@@ -35882,9 +35780,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷二十九
 
-卷二十九  ◄李太白全集
-
-卷三十►  卷三十一
 
 李太白文集卷之三十
 
@@ -37056,9 +36951,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十
 
-卷三十  ◄李太白全集
-
-卷三十一►  卷三十二
 
 李太白文集卷之三十一　　　附录一
 
@@ -38234,9 +38126,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十一
 
-卷三十一  ◄李太白全集
-
-卷三十二►  卷三十三
 
 李太白文集卷之三十二　　　附录二
 
@@ -38636,9 +38525,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十二
 
-卷三十二  ◄李太白全集
-
-卷三十三►  卷三十四
 
 李太白文集卷之三十三　　　附录三
 
@@ -39674,9 +39560,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十三
 
-卷三十三  ◄李太白全集
-
-卷三十四►  卷三十五
 
 李太白文集卷之三十四　　　附录四
 
@@ -41736,9 +41619,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十四
 
-卷三十四  ◄李太白全集
-
-卷三十五►  卷三十六
 
 李太白文集卷之三十五　　　附录五
 
@@ -43378,9 +43258,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十五
 
-卷三十五  ◄李太白全集
-
-卷三十六►  跋
 
 李太白文集卷之三十六　　　附录六
 
@@ -46174,9 +46051,6 @@ Public domainPublic domainfalsefalse
 
 李太白文集卷三十六
 
-卷三十六  ◄李太白全集
-
-跋►  总目
 
 跋五则
 
@@ -46547,5 +46421,3 @@ Wikisource is constantly looking for new members. During the realization of this
 The following users contributed to this book:
 
 LiouxiaoTmv沈澄心Rocket000Boris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaR
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

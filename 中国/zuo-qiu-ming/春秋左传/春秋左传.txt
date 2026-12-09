@@ -1,8 +1,5 @@
 # 春秋左氏传
 
-#
-
-#
 
 春秋左氏传
 
@@ -10,11 +7,10 @@
 
 〔周〕孔丘 编 〔周〕左丘明 传
 
-《春秋左氏传》原名《左氏春秋》，简称《左传》，是中国古代一部编年体的史书。儒家列为十三经，以为《春秋》三《传》之一〈与《春秋公羊传》、《春秋梁传》合称「《春秋》三《传》」〉。但自古亦有学者以当时史书多以「春秋」为名，而谓其为一家之史而非《春秋》注本。版本姊妹计划: 百科·大典·吴典·粤典·图册分类·语录·数据项
 
 # 目录
 
-序隐公桓公庄公闵公僖公文公宣公成公襄公昭公定公哀公全览　即将各篇置于同一页阅读
+序隐公桓公庄公闵公僖公文公宣公成公襄公昭公定公哀公
 
 # 参见
 
@@ -36,13 +32,11 @@
 
 诗经 | 尚书 | 周礼 | 仪礼 | 礼记 | 周易 | 左传 | 公羊传 | 谷梁传 | 论语 | 尔雅 | 孝经 | 孟子
 
-Public domainPublic domainfalsefalse
 
 《春秋左氏传》序
 
 作者：杜预
 
-《文选》卷45姊妹计划: 数据项
 
 春秋者，鲁史记之名也。记事者，以事系日，以日系月，以月系时，以时系年，所以纪远近，别同异也。故史之所记，必表年以首事；年有四时，故错举以为所记之名也。周礼有史官，掌邦国四方之事，达四方之志。诸侯亦各有国史，大事书之于策，小事简牍而已。孟子曰：「楚谓之梼杌，晋谓之乘，而鲁谓之春秋，其实一也。」韩宣子适鲁，见易象与鲁春秋，曰：「周礼尽在鲁矣。吾乃今知周公之德，与周之所以王也。」韩子所见，盖周之旧典礼经也。
 
@@ -54,13 +48,6 @@ Public domainPublic domainfalsefalse
 
 曰：然春秋何始于鲁隐公？答曰：周平王，东周之始王也；隐公，让国之贤君也。考乎其时则相接，言乎其位则列国，本乎其始则周公之祚胤也。若平王能祈天永命，绍开中兴，隐公能弘宣祖业，光启王室，则西周之美可寻，文武之迹不坠。是故因其历数，附其行事，采周之旧，以会成王义，垂法将来。所书之王，即平王也；所用之历，即周正也；所称之公，即鲁隐也。安在其黜周而王鲁乎？子曰：「如有用我者，吾其为东周乎！」此其义也。若夫制作之文，所以彰往考来，情见乎辞，言高则旨远，辞约则义微，此理之常，非隐之也。圣人包周身之防，既作之后，方复隐讳以避患，非所闻也。子路使门人为臣，孔子以为欺天，而云仲尼素王，丘明素臣，又非通论也。先儒以为制作三年，文成致麟，既已妖妄，又引经以至仲尼卒，亦又近诬。据公羊经止获麟，而左氏「小邾射」不在三叛之数，故余以为感麟而作，作起获麟，则文止于所起，为得其实，至于反袂拭面，称「吾道穷」，亦无取焉。
 
-Public domainPublic domainfalsefalse
-
-◄春秋左氏传
-
-隐公►  桓公
-
-姊妹计划: 数据项
 
 # 隐公元年
 
@@ -484,13 +471,6 @@ Public domainPublic domainfalsefalse
 
 回目录　下一篇
 
-Public domainPublic domainfalsefalse
-
-隐公  ◄春秋左氏传
-
-桓公►  庄公
-
-姊妹计划: 数据项
 
 # 桓公元年
 
@@ -990,13 +970,6 @@ Public domainPublic domainfalsefalse
 
 初，子仪有宠于桓王，桓王属诸周公。辛伯谏曰：「并、匹嫡、两政、耦国，乱之本也。」周公弗从，故及。
 
-Public domainPublic domainfalsefalse
-
-桓公  ◄春秋左氏传
-
-庄公►  闵公
-
-姊妹计划: 数据项
 
 # 庄公元年
 
@@ -1728,13 +1701,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『亖』作『三』。『赐马三匹』不合礼制。《书・周书・文矦之命》有『用赉尔秬鬯一卣、彤弓一、彤矢百、卢弓一、卢矢百、马亖匹。』，《仪礼・觐礼》有『天子赐矦氏以车服。迎于外门外，再拜。路先设，西上，路下亖』，《昭公六秂》有『见如见王，以其乘马八匹私面。见子皮如上卿，以马六匹。见子产，以马亖匹。见子大叔，以马二匹。』，《竹书纪秂・武乙》有『卅亖年，周王季歴来朝，王赐地卅里、玉十瑴、马八匹。』，应矦见工钟铭有『唯正二月初吉。王归自成周。应矦见工遗王于周。辛未，王格于康宫，荣伯入右应矦见工。赐彤弓一、彤矢百、马亖匹。』，应矦见工簋铭有『唯正月初吉丁亥，王在某，飨酒，应矦见工友，赐玉五瑴、马亖匹。』，尹姞鬲铭有『君蔑尹姞历，赐玉五品、马亖匹。』。塙明传世本作『三』为讹误。
 
-Public domainPublic domainfalsefalse
-
-庄公  ◄春秋左氏传
-
-闵公►  僖公
-
-姊妹计划: 数据项
 
 # 闵公元年
 
@@ -1818,13 +1784,6 @@ Public domainPublic domainfalsefalse
 
 卫文公大布之衣、大帛之冠，务材训农，通商惠工，敬教劝学，授方任能。元年，革车三十乘；季年，乃三百乘。
 
-Public domainPublic domainfalsefalse
-
-闵公  ◄春秋左氏传
-
-僖公►  文公
-
-姊妹计划: 数据项
 
 # 僖公元年
 
@@ -2958,13 +2917,6 @@ Public domainPublic domainfalsefalse
 
 葬僖公，缓，作主，非礼也。凡君薨，卒哭而祔，祔而作主，特祀于主，烝、尝、禘于庙。
 
-Public domainPublic domainfalsefalse
-
-僖公  ◄春秋左氏传
-
-文公►  宣公
-
-姊妹计划: 数据项
 
 # 文公元年
 
@@ -3530,13 +3482,6 @@ Public domainPublic domainfalsefalse
 
 宋武氏之族道昭公子，将奉司城须以作乱，十二月，宋公杀母弟须，及昭公子使戴，庄，桓，之族，攻武氏于司马子伯之馆，遂出武穆之族，使公孙师为司城，公子朝卒，使乐吕为司寇，以靖国人。
 
-Public domainPublic domainfalsefalse
-
-文公  ◄春秋左氏传
-
-宣公►  成公
-
-姊妹计划: 数据项
 
 # 宣公元年
 
@@ -3968,13 +3913,6 @@ Public domainPublic domainfalsefalse
 
 冬，公薨。季文子言于朝曰：「使我杀适立庶，以失大援者，仲也夫。」臧宣叔怒曰：「当其时，不能治也，后之人何罪？子欲去之，许请去之。」遂逐东门氏。子家还及笙，坛帷，复命于介。既复命，袒括发，即位哭，三踊而出，遂奔齐。书曰：「归父还自晋。」善之也。
 
-Public domainPublic domainfalsefalse
-
-宣公  ◄春秋左氏传
-
-成公►  襄公
-
-姊妹计划: 数据项
 
 # 成公元年
 
@@ -4508,13 +4446,6 @@ Public domainPublic domainfalsefalse
 
 十二月。孟献子会于虚朾。谋救宋也。宋人辞诸侯。而请师以围彭城。孟献子请于诸侯而先归会葬。丁未。葬我君成公。书顺也。
 
-Public domainPublic domainfalsefalse
-
-成公  ◄春秋左氏传
-
-襄公►  昭公
-
-姊妹计划: 数据项
 
 # 襄公元年
 
@@ -5452,13 +5383,6 @@ Public domainPublic domainfalsefalse
 
 卫侯在楚．北宫文子见令尹围之威仪．言于卫侯曰．令尹似君矣．将有他志．虽获其志．不能终也．诗云．靡不有初．鲜克有终．终之实难．令尹其将不免．公曰．子何以知之．对曰．诗云．敬慎威仪．惟民之则．令尹无威仪．民无则焉．民所不则．以在民上．不可以终．公曰．善哉．何谓威仪．对曰．有威而可畏．谓之威．有仪而可象．谓之仪．君有君之威仪．其臣畏而爱之．则而象之．故能有其国家．令闻长世．臣有臣之威仪．其下畏而爱之．故能守其官职．保族宜家．顺是以下．皆如是．是以上下能相固也．卫诗曰．威仪棣棣．不可选也．言君臣上下．父子兄弟．内外大小．皆有威仪也．周诗曰．朋友攸摄．摄以威仪．言朋友之道．必相教训．以威仪也．周书数文王之德曰．大国畏其力．小国怀其德．言畏而爱之也．诗云．不识不知．顺帝之则．言则而象之也．纣囚文王七年．诸侯皆从之囚．纣于是乎惧而归之．可谓爱之．文王伐崇．再驾而降为臣．蛮夷帅服．可谓畏之．文王之功．天下诵而歌舞之．可谓则之．文王之行．至今为法．可谓象之．有威仪也．故君子在位可畏．施舍可爱．进退可度．周旋可则．容止可观．作事可法．德行可象．声气可乐．动作有文．言语有章．以临其下．谓之有威仪也．
 
-Public domainPublic domainfalsefalse
-
-襄公  ◄春秋左氏传
-
-昭公►  定公
-
-姊妹计划: 数据项
 
 # 昭公元年
 
@@ -6490,13 +6414,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『戌』作『成』。《春秋公羊传・昭公十年》作『十有二月，甲子，宋公戌卒。』，宋公戌镈铭有『宋公戌之謌钟』六字。塙明传世本作『成』为讹误。
 
-Public domainPublic domainfalsefalse
-
-昭公  ◄春秋左氏传
-
-定公►  哀公
-
-姊妹计划: 数据项
 
 # 定公元年
 
@@ -6870,13 +6787,6 @@ Public domainPublic domainfalsefalse
 
 冬．城漆．书不时告也．
 
-Public domainPublic domainfalsefalse
-
-定公  ◄春秋左氏传
-
-哀公►
-
-姊妹计划: 数据项
 
 # 哀公元年
 
@@ -7396,7 +7306,6 @@ Public domainPublic domainfalsefalse
 
 悼之四年，晋荀瑶帅师围郑，未至郑驷弘曰：「知伯愎而好胜，早下之，则可行也。」乃先保南里以待之。知伯入南里，门于桔柣之门，郑人俘酅魁垒，赂之以知政，闭其口而死。将门，知伯谓赵孟，入之，对曰：「主在此。」知伯曰：「恶而无勇，何以为子？」对曰：「以能忍耻，庶无害赵宗乎？」知伯不悛，赵襄子由是惎知伯，遂丧之。知伯贪而愎，故韩魏反而丧之。
 
-Public domainPublic domainfalsefalse
 
 春秋左氏传
 
@@ -14691,7 +14600,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-SteeleBlahhmoshZhaofeng-shu33一天下RuanTevatron~zhwikisourceRspdLiouxiao芥诚CHih-See HsieCHANAHLAFion2009.z姚妫颍Vanished user 9fc6831189f74d3556ecc64228ec08b7AntiquatedMan2025ViztorYueyiJonghah1MidleadingCES1596Ericliu1912ChpNemoKoo~2026-39857-93DinoWPIjtedofphull~2026-49902-06AspirationFlowWmrwiki魔琴GthwooP9iKC7B1SaKkLiuyao12Quinlan718Tegel~2026-51611-06行间YiFeiBotPrimrose20260623逐风天地Dreamer in Utopia~2026-51227-74~2026-60259-21汉哥~2026-47551-46~2026-48200-56Kichyou~zhwikisource枻雍Rockuln辻畠Shizhao崇德象贤~2026-50203-19KamakuraFranklyzzm1956Vasily鸟甲西城东路LadsgroupMinoraxRocket000JdxRei-artur-xfi-Fred JIndolencesNkDieBucheCrtNickshanksAlvesgasparBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbenn
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

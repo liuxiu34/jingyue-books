@@ -1,14 +1,10 @@
 # 诗经
 
-#
-
-#
 
 关于相同或类似标题的作品，可参见诗 (消歧义)。
 
 诗经
 
-《诗经》是中国最早的诗歌总集。《诗经》原本叫《诗》，共有诗歌305首（另外还有6篇有题目无内容，即有目无辞，称为笙诗），因此又称「诗三百」。从汉朝起儒家将其奉为经典，因此称为《诗经》。西汉时，有鲁诗、齐诗、韩诗三家，置博士，为官学。后毛亨、毛苌曾注释《诗经》，因此又称《毛诗》，逐渐成为显学。后三家诗多湮没无闻，独毛诗完存。《诗经》中的诗的作者绝大部分已经无法考证。版本相关导览：诗经，十三经 姊妹计划: 百科·大典·吴典·粤典·图册分类·语录·数据项
 
 # 国风
 
@@ -142,17 +138,11 @@
 
 那烈祖玄鸟长发殷武
 
-Public domainPublic domainfalsefalse
 
 十三经
 
 诗经 | 尚书 | 周礼 | 仪礼 | 礼记 | 周易 | 左传 | 公羊传 | 谷梁传 | 论语 | 尔雅 | 孝经 | 孟子
 
-序  ◄诗经
-
-关雎►  葛覃
-
-姊妹计划: 百科·粤典·数据项
 
 # 诗·国风·周南·关雎
 
@@ -200,13 +190,6 @@ Public domainPublic domainfalsefalse
 
 按王先谦《诗三家义集疏》考证，鲁、齐、韩三家诗对此篇的解释都认为其应是讽刺诗。毛诗认为是赞美诗。关关：按鲁诗、毛诗传，指声音相和。雎鸠：即鹗，俗称鱼鹰。洲：鲁齐韩三家作「州」。《说文》州，水中可居曰州。窈窕：鲁诗说解作：「美好的样子」，韩诗说解作「忠贞专一的样子」。窈，音读若「妖」。好逑：鲁诗、齐诗皆作「好仇」，解为「和好仇怨」，韩诗解为：「建立女子的道德准则」。毛诗仇改作逑。解逑字为：「配偶」。好逑，按毛诗，是指「美好的配偶」。此处鲁、齐、韩三家诗与毛诗差异巨大。参差：长短不一。荇菜：又称莕、接余。按陆机的描述，白茎，叶赤紫色，浮在水上，根在水底。荇，音读若「杏」。左右：帮助。本字为「佐佑」。流：挑选，选择。寤寐：睡不着。音读若「悟未」。思服：服，事情，亦指思念。按鲁诗，此处指思考有关淑女和好众妾的事情。毛诗笺发现了毛诗在解释好仇／好逑一词时的错误，此处也按照鲁诗解释，但前后矛盾。服，粤音读若「北」。悠哉：悠，指思考，亦指长、远。动词。悠哉悠哉：想来想去。芼：拿取，粤音读若「冒」。解䆁：之所以写勤勉地去采荇，是为了衬托出作者自己是如何用琴瑟和钟鼓去亲近和取悦爱人。琴瑟钟鼓非普通乐器，可见作者非常人。
 
-Public domainPublic domainfalsefalse
-
-关雎  ◄诗经
-
-葛覃►  卷耳
-
-姊妹计划: 数据项
 
 # 国风‧周南‧葛覃
 
@@ -228,13 +211,6 @@ Public domainPublic domainfalsefalse
 
 「葛」：葛根，豆科多年生植物，花紫红色，纤维可以织布。「覃」：长。「施（音易，粤音二）」：移动，蔓延。「维」：语气助词，放于句首，无义。「萋萋」：艸叶茂盛的样子。「黄鸟」：黄鹂或黄雀。「于」：动词词缀，无义。「喈喈」：鸟叫。「莫莫」：茂密的样子。「是」：又。「刈（音义，粤音艾）」：割艸，割断。「濩（音获，粤音获）」：煮。「𫄨（音吃，粤音痴）」：细葛布。「绤（音戏，粤音郤，高息切）」：粗葛布。「服」：穿着。「斁（音义，粤音亦）」：厌倦，嫌弃。「言」：语气助词，无义。「师氏」：学官，教师，教育辅导贵族子女之官。「薄」：动词词头，无义。「污」：同污，洗去污垢。「私」：日常衣物。「澣」：同浣，水洗。「害」：通「曷」，何。「否」：不，没有。「归宁」：回家省亲。归，返回；宁，告慰。
 
-Public domainPublic domainfalsefalse
-
-葛覃  ◄诗经
-
-卷耳►  樛木
-
-姊妹计划: 数据项
 
 # 国风‧周南‧卷耳
 
@@ -262,13 +238,6 @@ Public domainPublic domainfalsefalse
 
 采采：采呀采。卷耳：一种菊科植物，即苍耳，嫩苗可食。盈：满。顷筐：斜口的浅筐，形近簸箕。寘：同置，搁置。周行(ㄏㄤˊ，音航)：大道。陟(ㄓˋ，音至)：登。崔嵬(ㄨㄟˊ)：高山。虺(ㄏㄨㄟ，音灰)𬯎(ㄊㄨㄟˊ，音颓)：疲极至病酌：斟酒。金罍(ㄌㄟˊ，音雷)：一种青铜酒器。维：发语词，无义。永怀：长久地思念。玄黄：生病。兕(ㄙˋ，音四)觥(ㄍㄨㄥ，音公)：酒器，兕角杯。兕：犀牛。伤：伤感，悲伤。砠(ㄐㄩ，音居)：有土的石山。瘏(ㄊㄨˊ，音图)：疲累而病。痡(ㄆㄨ，音扑)：义同“瘏”。云：语气助词，无义。吁：鲁诗或作盱，忧愁的意思。
 
-Public domainPublic domainfalsefalse
-
-卷耳  ◄诗经
-
-樛木►  螽斯
-
-姊妹计划: 数据项
 
 # 国风‧周南‧樛木
 
@@ -290,13 +259,6 @@ Public domainPublic domainfalsefalse
 
 「樛（音究，粤音沟）」：向下弯曲的树木「葛藟（音磊，粤音侣）」：籐蔓「累（音雷，粤音雷）」：缠绕「乐」：快乐「只」：助词「福履」：福禄。履，禄「绥（音虽，粤音虽）」：安抚「荒」：覆盖「将」：扶持「萦」：缠绕「成」：成全
 
-Public domainPublic domainfalsefalse
-
-樛木  ◄诗经
-
-螽斯►  桃夭
-
-姊妹计划: 百科·数据项
 
 # 国风‧周南‧螽斯
 
@@ -318,13 +280,6 @@ Public domainPublic domainfalsefalse
 
 「螽」：音钟，一种直翅目昆虫「诜」：音身，同莘莘，众多的样子「宜」：多「振振」：音真，品德仁厚的样子「薨」：音轰，成群的昆虫一起飞的样子「绳绳」：谨慎、认真，韩诗：敬貌、戒也，毛诗：戒慎「揖揖」：同集，会聚「蛰蛰」：音执，众多的样子
 
-Public domainPublic domainfalsefalse
-
-螽斯  ◄诗经
-
-桃夭►  兔罝
-
-姊妹计划: 数据项
 
 # 国风‧周南‧桃夭
 
@@ -350,13 +305,6 @@ Public domainPublic domainfalsefalse
 
 桃：木名。华红，实可食。夭夭：茂盛。鲁诗作枖枖，字音、意义完全相同。少好之貌。灼灼：明亮，华之盛。华：花于：同聿、曰，语气词，无意义。归：妇人谓嫁曰归。宜其室家：按齐诗解释为：于住处安居。宜者，和顺之意。室，谓夫妇所居。家，谓一门之内。蕡：音坟（fén），结出果实的样子，实之盛。本指大麻的籽。宜其家室：同宜其室家。蓁蓁：叶之盛。家人：一家之人。
 
-Public domainPublic domainfalsefalse
-
-桃夭  ◄诗经
-
-兔罝►  芣苢
-
-姊妹计划: 数据项
 
 # 国风‧周南‧兔罝
 
@@ -382,13 +330,6 @@ Public domainPublic domainfalsefalse
 
 肃肃：《说文》：战战兢兢的样子。《释训》：敬也。罝，音居。兔罝，捕捉兔子用的网。罝即网。椓：音啄，《说文》：击打。丁丁：击打貌赳，音纠。赳赳：威武的样子。单个赳字按《说文》解为：轻劲有材力也。《释训》：赳，材也。（才能）干：音捍，义同捍。捍卫。公侯干城：诸侯为天子守御城池。中逵：即逵中，倒桩。四通八达的交叉路口。韩诗作“中馗”，意义相同。好仇：按鲁、齐、韩诗：公侯与敌人和好，化解仇怨。中林：即林中，倒桩。
 
-Public domainPublic domainfalsefalse
-
-兔罝  ◄诗经
-
-芣苢►  汉广
-
-姊妹计划: 数据项
 
 # 国风‧周南‧芣苢
 
@@ -412,13 +353,6 @@ Public domainPublic domainfalsefalse
 
 芣(ㄈㄡˊ)（fú）苢(ㄧˇ)（yǐ）：植物名，即车前子。古人认为可以治妇女不育及难产。薄言：薄、言，都是语气词。有：采取。掇(ㄉㄨㄛˊ)（duó）：拾取。捋(ㄌㄜˋ)（lè）：抹取。袺(ㄐㄧㄝˊ)（jié）：手提衣襟兜取。襭(ㄒㄧㄝˊ)（xié）：将衣襟别起兜取。
 
-Public domainPublic domainfalsefalse
-
-芣苢  ◄汉广
-
-国风‧周南►  汝坟
-
-姊妹计划: 数据项
 
 # 韩诗叙
 
@@ -438,13 +372,6 @@ Public domainPublic domainfalsefalse
 
 《汉广》，三章，章八句。
 
-Public domainPublic domainfalsefalse
-
-汉广  ◄诗经
-
-汝坟►  麟之趾
-
-姊妹计划: 数据项
 
 # 国风‧周南‧汝坟
 
@@ -460,13 +387,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-汝坟  ◄诗经
-
-麟之趾►  鹊巢
-
-姊妹计划: 数据项
 
 # 国风‧周南‧麟之趾
 
@@ -492,13 +412,6 @@ Public domainPublic domainfalsefalse
 
 麟：按《说文》，即体型大的母鹿。公鹿称麒，母鹿称麟。或训为大麚。按《康熙字典》引《说文》大麚：麕身牛尾，狼额马蹄，五彩腹下黄，高丈二。又与字通假，按《尔雅·释兽》，麕身，牛尾，一角。趾：足。振振：音真，品德仁厚的样子。于嗟：感叹词。定：顁的通假字，额头。公子、公姓、公族：公的众子孙。
 
-Public domainPublic domainfalsefalse
-
-麟之趾  ◄诗经
-
-鹊巢►  采蘩
-
-姊妹计划: 数据项
 
 # 国风‧召南‧鹊巢
 
@@ -522,13 +435,6 @@ Public domainPublic domainfalsefalse
 
 《左传》昭公元年：赵孟为客，礼终乃宴，穆叔赋鹊巢，赵孟曰：“武不堪也”。按《诗三家义集疏》，穆叔此处比喻晋国为筑巢的鹊，赵文子为实际治理的鸠。鸠占鹊巢：成语。
 
-Public domainPublic domainfalsefalse
-
-鹊巢  ◄诗经
-
-采蘩►  草虫
-
-姊妹计划: 数据项
 
 # 国风‧召南‧采蘩
 
@@ -548,13 +454,6 @@ Public domainPublic domainfalsefalse
 
 失职：按乡饮酒郑注，指帮助国君举行祭祀的职责。此篇鲁、齐、韩、毛四家解释相同，无异义。于以：按马瑞辰考证，即爰以、粤以，语词，无意义。毛诗传笺误训为“往以”。蘩：按《尔雅·释草》又称皤蒿。按《诗三家》又称由胡、旁勃、按《康熙字典》称白蒿。学名 Artimisia sieversiana。按陆机记载，该植物可作腌菜也可蒸食。此处按上下文义，是用于祭祀。沼：池子。沚：渚，《尔雅·释水》小洲曰渚。于沼：在池水旁。公侯之事：按《诗三家义集疏》，指祭祀已去世的公侯的事。涧：夹在山中的溪流。宫：庙、寝。即公侯的葬身处。被：指髲鬄，髲音必。鬄音剃。假发。此处按《周礼》，指祭祀时妇女佩戴的假发。僮僮：鲁、齐、韩作童童，解释为“兴盛的样子”。毛诗解作“竦敬”。夙：早。夙夜：凌晨未日出的时候。另一用法指“早晚”。按王先谦考证，此处指前者，即夜未旦之时刻。在公：忙于公务。此处指祭祀。祁祁：徐徐，缓慢。薄言还归：指祭祀结束，夫人回家。
 
-Public domainPublic domainfalsefalse
-
-采蘩  ◄诗经
-
-草虫►  采苹
-
-姊妹计划: 数据项
 
 # 国风‧召南‧草虫
 
@@ -584,13 +483,6 @@ Public domainPublic domainfalsefalse
 
 充满活力的草虫唤起作者心中不安和忧心的情绪。作者为一妇人，其丈夫大有可能是去了服役，妇人对他十分挂念，于是试图幻想丈夫归来的情形以聊以自慰，也故意登山眺望丈夫归来与否。文中的植物皆于春天生长，代表著逝去的一年，丈夫的服役日子。
 
-Public domainPublic domainfalsefalse
-
-草虫  ◄诗经
-
-采苹►  甘棠
-
-姊妹计划: 数据项
 
 # 国风‧召南‧采苹
 
@@ -606,13 +498,6 @@ Public domainPublic domainfalsefalse
 
 以：同爰以、粤以。语词，无义。苹：按王先谦考证，正字当作，音同。按李时珍说，即白苹。涧：夹在山间的溪流。行潦：潦音老(lǎo),雨水于低洼地带的蓄积处。盛，因承。与今义同。筐、筥：用来盛苹的容器，按鲁诗，筐的底部是方的，筥的底部是圆的。湘：韩诗解作鬺（音伤），鬺亨（按服虔《音义》，亨此处音同享），指通过煮来祭祀神明。鬺单字指烹饪、煮熟。锜：音同奇，指三脚釜。即有三个支脚的锅。釜：没有支脚的锅。奠：按《说文》，奠上班部分为酋，指酒，下半部分是一个丌（音奇，指基座）。是指在祭祀时摆放酒于台上。牖，音有（yǒu），按黄以周《礼书通故》卷二宫室通故，牖指可以打开的窗。尸：按《释诂》：主也。动词，主持，谁其尸之？即“谁来主持（祭祀）？”齐：韩诗解释为“好”。毛诗解作“敬”。季女：据王先谦，按士昏礼，出嫁前，女子在祖庙或者宗室学习妇德、妇言、妇容、妇功四项功课。季女此处指学完了这些课程的少女，季即年轻的意思。
 
-Public domainPublic domainfalsefalse
-
-采苹  ◄诗经
-
-甘棠►  行露
-
-姊妹计划: 数据项
 
 # 国风‧召南‧甘棠
 
@@ -640,13 +525,6 @@ Public domainPublic domainfalsefalse
 
 「蔽芾」：小貌。（《群经治要》卷三） ，按《说文》蔽蔽：小草。释诂：蔽，微也。芾：正字按王先谦考证当作“茀”（音弗，fú），指杂草太多而导致道路阻塞。「甘棠」：杜也。（《群经治要》卷三），即杜梨。「苃」：草舍也。（《群经治要》卷三）败：毁坏。憇：本作，音同。休息。拜：鲁诗、韩诗皆作“扒”，擘的通假字，用手劈开。说：音舍，义同舍，居住。
 
-Public domainPublic domainfalsefalse
-
-甘棠  ◄诗经
-
-行露►  羔羊
-
-姊妹计划: 数据项
 
 # 国风‧召南‧行露
 
@@ -666,13 +544,6 @@ Public domainPublic domainfalsefalse
 
 厌浥：潮湿，鲁诗、韩诗作“湆浥”，湆音qì。行：道路露：露水夙夜：凌晨，太阳未起时。夙：早谁谓……何以……：以这种句式组成的8句，都是反问句。女：尔、汝速：毛诗解作“召”，王先谦认为应解作“疾速”狱：官司、狱讼。室家不足：指迎娶的礼数不到位。墉：墙讼：《说文》争也。即在打官司时争辩。亦不女从：即使你和我争辩，我也不会从了你的。
 
-Public domainPublic domainfalsefalse
-
-行露  ◄诗经
-
-羔羊►  殷其靁
-
-姊妹计划: 数据项
 
 # 国风‧召南‧羔羊
 
@@ -694,13 +565,6 @@ Public domainPublic domainfalsefalse
 
 按王先谦引证《易林》，齐诗、鲁诗都认为该诗是赞美召公。羔：小羊，《说文》羔，羊子也。素：洁白的绢布，引申为形容词，白色的。丝：蚕丝紽：音佗，量词退食自公：从办公的地方退下来，在私处就食。委蛇：同逶迤，齐诗、韩诗都解作“公正貌”。此处作副词形容退食自公这个动作。緎：音域，量词。缝：按《说文》，指用针缝制衣服。即缝制。緫：音总，量词。
 
-Public domainPublic domainfalsefalse
-
-羔羊  ◄诗经
-
-殷其靁►  摽有梅
-
-姊妹计划: 数据项
 
 # 国风‧召南‧殷其靁
 
@@ -716,13 +580,6 @@ Public domainPublic domainfalsefalse
 
 殷：韩诗说解作雷，毛诗传解作雷声。韩诗中殷字作䨨（音夷，yí）。古时两字通假。其：语词，无意义。靁，音雷，意思相同，即雷。阳：山的南麓。违：离、去。斯：此。或：古时与“有”通假。遑：通徨、偟。闲暇的时候。闲暇。（不遑：没空）振振：诚信忠厚的样子。处：停止。休止。说文：处，止也。归哉归哉：叠语，与单个归哉意义相同。闵其劳而望其归。即“回来吧，回来吧！”
 
-Public domainPublic domainfalsefalse
-
-殷其靁  ◄诗经
-
-摽有梅►  小星
-
-姊妹计划: 百科·数据项
 
 # 国风‧召南‧摽有梅
 
@@ -738,13 +595,6 @@ Public domainPublic domainfalsefalse
 
 摽：落。尔雅：摽蘦（后讹为飘零），落也。庶：众。众多。说文：庶，屋下众也。（在屋下的人们）迨：按韩诗，此处作“愿”（动词祈愿）解。王先谦：诗迨字多属愿望意。其他含义：按尔雅释言，迨，及也。今：即。即时。迨其今兮：但愿现在还有（梅花未落）顷：即倾。塈：取。顷筐塈之：倾筐取之。谓：勤也。殷勤盼望、切望。
 
-Public domainPublic domainfalsefalse
-
-摽有梅  ◄诗经
-
-小星►  江有汜
-
-姊妹计划: 数据项
 
 # 国风‧召南‧小星
 
@@ -760,13 +610,6 @@ Public domainPublic domainfalsefalse
 
 嘒：微小的样子。《毛诗传》嘒，微貌。韩诗作“暳”，解作“众星貌”，即星辰众多的样子。王先谦认为韩诗的解释更为恰当。三五：虚指数词。即“有几颗（星）”肃肃：恭敬地。宵：夜晚。征：行。宵征：夜行。夙夜：早晚。此处指早晨与晚上两者。其他情况下也指凌晨。各家见解有不同的地方。寔：是。此、这个。韩诗解作“有”。衾：被子。裯：通帱，帐。犹：或作猷。若也。类似，相似。
 
-Public domainPublic domainfalsefalse
-
-小星  ◄诗经
-
-江有汜►  野有死麕
-
-姊妹计划: 数据项
 
 # 国风‧召南‧江有汜
 
@@ -806,13 +649,6 @@ Public domainPublic domainfalsefalse
 
 大江也会有支流，姑娘就要出嫁了。姑娘从此不再来，从此不再来看我，她将长歌当号哭。
 
-Public domainPublic domainfalsefalse
-
-江有汜  ◄诗经
-
-野有死►  何彼襛矣
-
-姊妹计划: 数据项
 
 # 国风‧召南‧野有死
 
@@ -832,13 +668,6 @@ Public domainPublic domainfalsefalse
 
 据魏源、王先谦的考证，这篇诗应当作于平王东迁之后不久。而作者则来自西畿（西周都城及附近区域）。，音君（jūn）。即、獐。属鹿科空齿鹿亚科。白茅：一种植物。今仍叫白茅。包：包裹，动词。怀：思也。怀春：隐喻与男子相会。吉士：善士，男子的美称。诱：诱导朴樕：按尔雅，即槲樕。栎木。毛诗解作“小的树木”纯：屯的通假字。古时纯、屯通假。纯束：聚在一起而捆成一束。舒：按《说文》；舒，缓也。《毛诗传》舒，徐也（缓慢）。脱脱：除毛诗以外，鲁齐韩三家诗皆作“娧娧”，按《玉篇》娧（音蜕，tuì）；好貌（容貌美好）。此处本字为娧，脱为假字。感：三家诗皆作撼；以手取物。帨：shuì 佩巾。尨：音máng，狗。
 
-Public domainPublic domainfalsefalse
-
-野有死麕  ◄诗经
-
-何彼襛矣►  驺虞
-
-姊妹计划: 数据项
 
 # 国风‧召南‧何彼襛矣
 
@@ -862,13 +691,6 @@ Public domainPublic domainfalsefalse
 
 何：惊叹词。何其。秾：犹戎戎也。（《群经治要》卷三）或作襛、茙。戎戎，形容大。此处作形容词形容后面的唐棣之华。唐棣：栘也。（《群经治要》卷三），一名常棣、棠棣、郁李。今名郁李。华：花。肃，敬也。（《群经治要》卷三），和也。（《群经治要》卷三）曷，何也。（《群经治要》卷三）车：按王先谦考证，此天子、大夫嫁娶时留车反马之礼。女方嫁至男方时所乘之车，到达后归属于男方家庭，但所用之马则要退还给女方。华如桃李：比喻郁李的华茂盛如桃李一般。平：按郑玄《毛诗传》；平，正也。正王，正统的君主。此处非周平王。伊：同维。维、伊皆语词，无意义。缗：鱼线。钓鱼用的线。
 
-Public domainPublic domainfalsefalse
-
-何彼襛矣  ◄诗经
-
-驺虞►  邶‧柏舟
-
-姊妹计划: 百科·数据项
 
 # 国风‧召南‧驺虞
 
@@ -896,13 +718,6 @@ Public domainPublic domainfalsefalse
 
 驺虞：按鲁、韩诗说，驺虞是为天子掌管鸟兽的官职。齐诗说：天子园林的守卫齐备。驺：或称“梁驺”，天子的用于狩猎的园林。虞：虞人，是守卫园林的职位。茁：刚从地里生长出来的样子葭：芦苇壹：即一。发：发射弓箭豝：音巴，母猪。一发五豝：指虞人驱赶五头猪以供天子狩猎。按王先谦注疏，这里不是指一次猎杀五头猪，而是只杀其中一头猪。于嗟乎：感叹词。蓬：蓬蒿𫎆：音宗，猪的三胞胎。
 
-Public domainPublic domainfalsefalse
-
-召南‧驺虞  ◄诗经
-
-柏舟►  邶‧绿衣
-
-姊妹计划: 数据项
 
 # 国风‧邶‧柏舟
 
@@ -922,13 +737,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-邶‧柏舟  ◄诗经
-
-绿衣►  燕燕
-
-姊妹计划: 数据项
 
 毛诗序：「《绿衣》，衞庄姜伤己也。妾上僭，夫人失位而作是诗也。」
 
@@ -940,13 +748,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-绿衣  ◄诗经
-
-燕燕►  日月
-
-姊妹计划: 数据项
 
 毛诗序：「《燕燕》，衞庄姜送归妾也。」
 
@@ -970,13 +771,6 @@ Public domainPublic domainfalsefalse
 
 勗：勖，勉励，提醒
 
-Public domainPublic domainfalsefalse
-
-燕燕  ◄诗经
-
-日月►  终风
-
-姊妹计划: 数据项
 
 毛诗序：「《日月》，衞庄姜伤己也。遭州吁之难，伤己不见荅于先君，以至困穷之诗也。」
 
@@ -988,13 +782,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-日月  ◄诗经
-
-终风►  击鼓
-
-姊妹计划: 数据项
 
 毛诗序：「《终风》，衞庄姜伤己也。遭州吁之暴，见侮慢而不能正也。」
 
@@ -1006,13 +793,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-终风  ◄击鼓
-
-国风‧邶►  凯风
-
-姊妹计划: 数据项
 
 # 齐诗说
 
@@ -1036,11 +816,6 @@ Public domainPublic domainfalsefalse
 
 《击鼓》，五章，章四句。
 
-击鼓  ◄诗经
-
-凯风►  雄雉
-
-姊妹计划: 数据项
 
 毛诗序：「《凯风》，美孝子也。衞之淫风流行，虽有七子之母，犹不能安其室，故美七子能尽其孝道，以慰其母心，而成其志尔。」
 
@@ -1060,13 +835,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 凯风：和暧的风。一说南风，夏天的风。↑ 棘心：酸枣树的幼苖。↑ 夭夭：树木嫰壮貌，形容棘心之茁壮。↑ 棘薪：「喻子之成立。」指成长到可以当柴烧的酸枣树。↑ 圣善：明理而有美德。↑ 令：善。↑ 爰：普通话音（原），音（缓）。指何处。一说发语词，无义。↑ 浚：卫国地名。↑ 𪾢睆：普通话音（现缓），音（演碗）【jiin5 wun2】指清和宛转的鸟鸣声。一说美丽，好看。↑ 载：传载，载送。
 
-Public domainPublic domainfalsefalse
-
-凯风  ◄雄雉
-
-国风‧邶►  匏有苦叶
-
-姊妹计划: 数据项
 
 毛诗序：「《雄雉》，刺衞宣公也。淫乱不恤国事，军旅数起，大夫久役，男女怨旷，国人患之而作是诗。」
 
@@ -1078,13 +846,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-雄雉  ◄诗经
-
-匏有苦叶►  邶‧谷风
-
-姊妹计划: 数据项
 
 # 国风‧邶‧匏有苦叶
 
@@ -1098,13 +859,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-邶‧匏有苦叶  ◄诗经
-
-国风‧邶‧谷风►  邶‧式微
-
-姊妹计划: 数据项
 
 # 国风‧邶‧谷风
 
@@ -1128,13 +882,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-邶‧谷风  ◄诗经
-
-式微►  旄丘
-
-姊妹计划: 数据项
 
 # 国风‧邶‧式微
 
@@ -1150,13 +897,6 @@ Public domainPublic domainfalsefalse
 
 式：发声词，无意义。微：微小。式微式微：按鲁诗，即微乎其微。十分渺小、卑贱。胡不归：何不归去？微君之故：此处微字作“非”解。即“若非因为君的缘故”中露：倒桩，即露中。此处露为路的通假字。即路中。
 
-Public domainPublic domainfalsefalse
-
-式微  ◄诗经
-
-旄丘►  简兮
-
-姊妹计划: 数据项
 
 # 国风‧邶‧旄丘
 
@@ -1170,13 +910,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-旄丘  ◄诗经
-
-简兮►  泉水
-
-姊妹计划: 数据项
 
 # 国风‧邶‧简兮
 
@@ -1190,13 +923,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-简兮  ◄诗经
-
-泉水►  北门
-
-姊妹计划: 数据项
 
 # 国风‧邶‧泉水
 
@@ -1210,13 +936,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-泉水  ◄诗经
-
-北门►  北风
-
-姊妹计划: 数据项
 
 # 国风‧邶‧北门
 
@@ -1230,13 +949,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-北门  ◄诗经
-
-国风‧邶‧北风►  静女
-
-姊妹计划: 数据项
 
 毛诗序：「《北风》，刺虐也。衞国并为威虐，百姓不亲，莫不相携持而去焉。」
 
@@ -1272,13 +984,6 @@ Public domainPublic domainfalsefalse
 
 暴政如北风之虐，国乱将倾，大势如赤狐黑乌之易见也，士人去之唯恐不速。
 
-Public domainPublic domainfalsefalse
-
-北风  ◄诗经
-
-静女►  新台
-
-姊妹计划: 数据项
 
 # 国风‧邶‧静女
 
@@ -1294,13 +999,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 「爱」，通“𫉁”，躲藏。↑ 「归荑」，读如“馈提”。「归」，通“馈”，赠送。「荑」，茅的嫩芽。
 
-Public domainPublic domainfalsefalse
-
-静女  ◄诗经
-
-新台►  二子乘舟
-
-姊妹计划: 数据项
 
 # 国风‧邶‧新台
 
@@ -1314,13 +1012,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-新台  ◄诗经
-
-二子乘舟►  鄘‧柏舟
-
-姊妹计划: 数据项
 
 # 国风‧邶‧二子乘舟
 
@@ -1334,11 +1025,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-邶‧二子乘舟  ◄诗经
-
-国风‧鄘‧柏舟►  鄘‧墙有茨
 
 # 国风‧鄘‧柏舟
 
@@ -1352,13 +1038,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鄘‧柏舟  ◄诗经
-
-墙有茨►  君子偕老
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧墙有茨
 
@@ -1372,13 +1051,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-墙有茨  ◄诗经
-
-君子偕老►  桑中
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧君子偕老
 
@@ -1420,13 +1092,6 @@ Public domainPublic domainfalsefalse
 
 吕氏曰：「首章之末云『子之不淑，云如之何』，责之也；二章之末云『胡然而天也，胡然而帝也』，问之也；三章之末云『展如之人兮，邦之媛也』，惜之也。辞益惋而意益深矣。」[1]↑ 《诗经集传》卷二
 
-Public domainPublic domainfalsefalse
-
-君子偕老  ◄诗经
-
-桑中►  鹑之奔奔
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧桑中
 
@@ -1440,13 +1105,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-桑中  ◄诗经
-
-鹑之奔奔►  定之方中
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧鹑之奔奔
 
@@ -1460,13 +1118,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鹑之奔奔  ◄诗经
-
-定之方中►  蝃𬟽
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧定之方中
 
@@ -1480,13 +1131,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-定之方中  ◄诗经
-
-蝃𬟽►  相鼠
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧蝃𬟽
 
@@ -1500,13 +1144,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-蝃𬟽  ◄诗经
-
-相鼠►  干旄
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧相鼠
 
@@ -1520,13 +1157,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-相鼠  ◄诗经
-
-干旄►  载驰
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧干旄
 
@@ -1540,13 +1170,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-干旄  ◄诗经
-
-国风‧鄘‧载驰►  淇奥
-
-姊妹计划: 数据项
 
 # 国风‧鄘‧载驰
 
@@ -1560,13 +1183,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-载驰  ◄诗经
-
-国风‧衞‧淇奥►  考槃
-
-姊妹计划: 数据项
 
 # 国风‧衞‧淇奥
 
@@ -1580,13 +1196,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-淇奥  ◄诗经
-
-国风‧衞‧考槃►  硕人
-
-姊妹计划: 数据项
 
 # 国风‧衞‧考槃
 
@@ -1600,13 +1209,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-考槃  ◄诗经
-
-国风‧衞‧硕人►  氓
-
-姊妹计划: 百科·数据项
 
 # 国风‧衞‧硕人
 
@@ -1620,13 +1222,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-硕人  ◄诗经
-
-国风‧衞‧氓►  竹竿
-
-姊妹计划: 数据项
 
 # 国风‧衞‧氓
 
@@ -1636,13 +1231,6 @@ Public domainPublic domainfalsefalse
 
 《氓》，六章，章十句。
 
-Public domainPublic domainfalsefalse
-
-氓  ◄诗经
-
-国风‧衞‧竹竿►  芄兰
-
-姊妹计划: 数据项
 
 # 国风‧衞‧竹竿
 
@@ -1656,13 +1244,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-竹竿  ◄诗经
-
-国风‧衞‧芄兰►  河广
-
-姊妹计划: 数据项
 
 # 国风‧衞‧芄兰
 
@@ -1676,13 +1257,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-芄兰  ◄诗经
-
-国风‧衞‧河广►  伯兮
-
-姊妹计划: 数据项
 
 # 国风‧衞‧河广
 
@@ -1704,13 +1278,6 @@ Public domainPublic domainfalsefalse
 
 谁说宋国路遥远？  一个上午可走到。
 
-Public domainPublic domainfalsefalse
-
-河广  ◄诗经
-
-国风‧衞‧伯兮►  有狐
-
-姊妹计划: 数据项
 
 # 国风‧衞‧伯兮
 
@@ -1724,13 +1291,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-伯兮  ◄诗经
-
-国风‧衞‧有狐►  木瓜
-
-姊妹计划: 数据项
 
 # 国风‧衞‧有狐
 
@@ -1744,13 +1304,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-有狐  ◄诗经
-
-国风‧衞‧木瓜►  国风‧王风‧黍离
-
-姊妹计划: 数据项
 
 # 国风‧衞‧木瓜
 
@@ -1774,13 +1327,6 @@ Public domainPublic domainfalsefalse
 
 琼玖:黑色的玉
 
-Public domainPublic domainfalsefalse
-
-木瓜  ◄诗经
-
-黍离►  君子于役
-
-姊妹计划: 百科·数据项
 
 ↑诗经·国风
 
@@ -1796,13 +1342,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-黍离  ◄诗经
-
-君子于役►  君子阳阳
-
-姊妹计划: 数据项
 
 # 国风‧王‧君子于役
 
@@ -1816,13 +1355,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-君子于役  ◄诗经
-
-君子阳阳►  王‧扬之水
-
-姊妹计划: 数据项
 
 # 国风‧王‧君子阳阳
 
@@ -1838,13 +1370,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-君子阳阳  ◄诗经
-
-扬之水►  中谷有蓷
-
-姊妹计划: 数据项
 
 # 国风‧王‧扬之水
 
@@ -1858,13 +1383,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-王‧扬之水  ◄诗经
-
-中谷有蓷►  兔爰
-
-姊妹计划: 数据项
 
 # 国风‧王‧中谷有蓷
 
@@ -1878,13 +1396,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-中谷有蓷  ◄诗经
-
-兔爰►  葛藟
-
-姊妹计划: 数据项
 
 # 国风‧王‧兔爰
 
@@ -1898,13 +1409,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-兔爰  ◄诗经
-
-葛藟►  采葛
-
-姊妹计划: 数据项
 
 # 国风‧王‧葛藟
 
@@ -1918,13 +1422,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-葛藟  ◄诗经
-
-采葛►  大车
-
-姊妹计划: 数据项
 
 # 国风‧王‧采葛
 
@@ -1938,13 +1435,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采葛  ◄诗经
-
-大车►  丘中有麻
-
-姊妹计划: 数据项
 
 # 国风‧王‧大车
 
@@ -1958,13 +1448,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-大车  ◄诗经
-
-丘中有麻►  缁衣
-
-姊妹计划: 数据项
 
 # 国风‧王‧丘中有麻
 
@@ -1978,13 +1461,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-丘中有麻  ◄诗经
-
-缁衣►  将仲子
-
-姊妹计划: 数据项
 
 毛诗序：「《缁衣》，美武公也。父子并为周司徒，善于其职，国人宜之，故美其德，以明有国善善之功焉。」
 
@@ -1996,13 +1472,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-缁衣  ◄诗经
-
-将仲子►  叔于田
-
-姊妹计划: 数据项
 
 # 国风‧郑‧将仲子
 
@@ -2016,13 +1485,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-将仲子  ◄诗经
-
-叔于田►  大叔于田
-
-姊妹计划: 数据项
 
 # 国风‧郑‧叔于田
 
@@ -2036,13 +1498,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-叔于田  ◄诗经
-
-大叔于田►  清人
-
-姊妹计划: 数据项
 
 # 国风‧郑‧大叔于田
 
@@ -2056,13 +1511,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-大叔于田  ◄诗经
-
-清人►  郑‧羔裘
-
-姊妹计划: 数据项
 
 # 国风‧郑‧清人
 
@@ -2076,13 +1524,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-清人  ◄诗经
-
-羔裘►  遵大路
-
-姊妹计划: 数据项
 
 # 国风‧郑‧羔裘
 
@@ -2096,13 +1537,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-郑‧羔裘  ◄诗经
-
-遵大路►  女曰鸡鸣
-
-姊妹计划: 数据项
 
 # 国风‧郑‧遵大路
 
@@ -2116,13 +1550,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-遵大路  ◄诗经
-
-女曰鸡鸣►  有女同车
-
-姊妹计划: 数据项
 
 # 国风‧郑‧女曰鸡鸣
 
@@ -2136,13 +1563,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-女曰鸡鸣  ◄诗经
-
-有女同车►  山有扶苏
-
-姊妹计划: 数据项
 
 # 国风‧郑‧有女同车
 
@@ -2152,13 +1572,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-有女同车  ◄诗经
-
-山有扶苏►  萚兮
-
-姊妹计划: 数据项
 
 # 国风‧郑‧山有扶苏
 
@@ -2172,13 +1585,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-山有扶苏  ◄诗经
-
-萚兮►  狡童
-
-姊妹计划: 数据项
 
 # 国风‧郑‧萚兮
 
@@ -2192,13 +1598,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-萚兮  ◄诗经
-
-狡童►  褰裳
-
-姊妹计划: 数据项
 
 # 国风‧郑‧狡童
 
@@ -2214,13 +1613,6 @@ Public domainPublic domainfalsefalse
 
 狡童：美貌少年。维：因为。息：安稳入睡。
 
-Public domainPublic domainfalsefalse
-
-狡童  ◄诗经
-
-褰裳►
-
-姊妹计划: 数据项
 
 # 国风‧郑‧褰裳
 
@@ -2234,19 +1626,11 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-褰裳  ◄诗经
-
-►  东门之𫮃
-
-姊妹计划: 数据项
 
 # 国风‧郑‧
 
 毛诗序：「《》，刺乱也。婚姻之道缺，阳倡而阴不和，男行而女不随。」
 
-#
 
 子之兮，俟我乎巷兮。悔予不送兮。子之昌兮，俟我乎堂兮。悔予不将兮。衣锦褧衣，裳锦褧裳。叔兮伯兮，驾予与行。裳锦褧裳，衣锦褧衣。叔兮伯兮，驾予与归。
 
@@ -2254,13 +1638,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-◄诗经
-
-东门之𫮃►  风雨
-
-姊妹计划: 数据项
 
 # 国风‧郑‧东门之𫮃
 
@@ -2274,13 +1651,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东门之𫮃  ◄诗经
-
-风雨►  子衿
-
-姊妹计划: 数据项
 
 # 国风‧郑‧风雨
 
@@ -2294,13 +1664,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-风雨  ◄诗经
-
-子衿►  郑‧扬之水
-
-姊妹计划: 数据项
 
 # 国风‧郑‧子衿
 
@@ -2310,11 +1673,6 @@ Public domainPublic domainfalsefalse
 
 《子衿》，三章，章四句。
 
-Public domainPublic domainfalsefalse
-
-子衿  ◄诗经
-
-扬之水►  出其东门
 
 # 国风‧郑‧扬之水
 
@@ -2328,13 +1686,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-郑‧扬之水  ◄诗经
-
-出其东门►  野有蔓草
-
-姊妹计划: 数据项
 
 # 国风‧郑‧出其东门
 
@@ -2348,13 +1699,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-出其东门  ◄诗经
-
-野有蔓草►  溱洧
-
-姊妹计划: 数据项
 
 # 国风‧郑‧野有蔓草
 
@@ -2368,13 +1712,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-野有蔓草  ◄诗经
-
-溱洧►  鸡鸣
-
-姊妹计划: 数据项
 
 # 国风‧郑‧溱洧
 
@@ -2388,13 +1725,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-溱洧  ◄诗经
-
-鸡鸣►  还
-
-姊妹计划: 数据项
 
 # 国风‧齐‧鸡鸣
 
@@ -2408,13 +1738,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸡鸣  ◄诗经
-
-还►  著
-
-姊妹计划: 数据项
 
 毛诗序：「《还》，刺荒也。哀公好田猎，从禽兽而无厌，国人化之，遂成风俗，习于田猎，谓之贤，闲于驰逐，谓之好焉。」
 
@@ -2426,13 +1749,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-还  ◄诗经
-
-著►  东方之日
-
-姊妹计划: 数据项
 
 # 国风‧齐‧著
 
@@ -2446,13 +1762,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-著  ◄诗经
-
-东方之日►  东方未明
-
-姊妹计划: 数据项
 
 # 国风‧齐‧东方之日
 
@@ -2466,13 +1775,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东方之日  ◄诗经
-
-东方未明►  南山
-
-姊妹计划: 数据项
 
 # 国风‧齐‧东方未明
 
@@ -2486,13 +1788,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东方未明  ◄诗经
-
-南山►  齐‧甫田
-
-姊妹计划: 数据项
 
 # 国风‧齐‧南山
 
@@ -2506,13 +1801,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-齐‧南山  ◄诗经
-
-国风‧齐‧甫田►  齐‧卢令
-
-姊妹计划: 数据项
 
 # 国风‧齐‧甫田
 
@@ -2526,13 +1814,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-齐‧甫田  ◄诗经
-
-卢令►  敝笱
-
-姊妹计划: 数据项
 
 # 国风‧齐‧卢令
 
@@ -2546,13 +1827,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-卢令  ◄诗经
-
-敝笱►  载驱
-
-姊妹计划: 数据项
 
 # 国风‧齐‧敝笱
 
@@ -2566,13 +1840,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-敝笱  ◄诗经
-
-载驱►  猗嗟
-
-姊妹计划: 数据项
 
 # 国风‧齐‧载驱
 
@@ -2582,13 +1849,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-载驱  ◄诗经
-
-猗嗟►  葛屦
-
-姊妹计划: 数据项
 
 # 国风‧齐‧猗嗟
 
@@ -2602,13 +1862,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-猗嗟  ◄诗经
-
-葛屦►  汾沮洳
-
-姊妹计划: 数据项
 
 # 国风‧魏‧葛屦
 
@@ -2622,13 +1875,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-葛屦  ◄诗经
-
-汾沮洳►  园有桃
-
-姊妹计划: 数据项
 
 # 国风‧魏‧汾沮洳
 
@@ -2642,13 +1888,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-汾沮洳  ◄诗经
-
-园有桃►  陟岵
-
-姊妹计划: 数据项
 
 # 国风‧魏‧园有桃
 
@@ -2662,13 +1901,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-园有桃  ◄诗经
-
-陟岵►  十亩之间
-
-姊妹计划: 数据项
 
 毛诗序：「《陟岵》，孝子行役思念父母也。国迫而数侵削，役乎大国，父母兄弟离散，而作是诗也。」
 
@@ -2684,13 +1916,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-陟岵  ◄诗经
-
-十亩之间►  伐檀
-
-姊妹计划: 数据项
 
 # 国风‧魏‧十亩之间
 
@@ -2706,13 +1931,6 @@ Public domainPublic domainfalsefalse
 
 泄泄（音亦，粤音跩，义魏切）：和乐的样子
 
-Public domainPublic domainfalsefalse
-
-十亩之间  ◄诗经
-
-伐檀►  硕鼠
-
-姊妹计划: 数据项
 
 # 国风‧魏‧伐檀
 
@@ -2726,13 +1944,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-伐檀  ◄诗经
-
-硕鼠►  蟋蟀
-
-姊妹计划: 数据项
 
 # 国风‧魏‧硕鼠
 
@@ -2750,13 +1961,6 @@ Public domainPublic domainfalsefalse
 
 # 注释
 
-Public domainPublic domainfalsefalse
-
-硕鼠  ◄诗经
-
-蟋蟀►  山有枢
-
-姊妹计划: 数据项
 
 清华简《耆夜》有“周公秉爵未饮，蟋蟀跃降于堂，公作歌一终曰《蟋蟀》”，有人据此推测此诗为周公姬旦所作。姑存疑。
 
@@ -2772,13 +1976,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-蟋蟀  ◄诗经
-
-山有枢►  唐‧扬之水
-
-姊妹计划: 数据项
 
 # 国风‧唐‧山有枢
 
@@ -2792,11 +1989,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-山有枢  ◄诗经
-
-扬之水►  椒聊
 
 # 国风‧唐‧扬之水
 
@@ -2810,13 +2002,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧扬之水  ◄诗经
-
-椒聊►  绸缪
-
-姊妹计划: 数据项
 
 # 国风‧唐‧椒聊
 
@@ -2830,13 +2015,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-椒聊  ◄诗经
-
-绸缪►  唐‧杕杜
-
-姊妹计划: 数据项
 
 # 国风‧唐‧绸缪
 
@@ -2850,13 +2028,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧绸缪  ◄诗经
-
-国风‧唐‧杕杜►  唐‧羔裘
-
-姊妹计划: 数据项
 
 # 国风‧唐‧杕杜
 
@@ -2870,11 +2041,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧杕杜  ◄诗经
-
-羔裘►  鸨羽
 
 # 国风‧唐‧羔裘
 
@@ -2888,13 +2054,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧羔裘  ◄诗经
-
-鸨羽►  唐‧无衣
-
-姊妹计划: 数据项
 
 毛诗序：「《鸨羽》，刺时也。昭公之后，大乱五世，君子下从征役，不得养其父母，而作是诗也。」
 
@@ -2906,13 +2065,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧鸨羽  ◄诗经
-
-国风‧唐‧无衣►  唐‧有杕之杜
-
-姊妹计划: 数据项
 
 # 国风‧唐‧无衣
 
@@ -2926,13 +2078,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-唐‧无衣  ◄诗经
-
-有杕之杜►  葛生
-
-姊妹计划: 数据项
 
 # 国风‧唐‧有杕之杜
 
@@ -2946,13 +2091,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-有杕之杜  ◄诗经
-
-葛生►  采苓
-
-姊妹计划: 数据项
 
 # 国风‧唐‧葛生
 
@@ -2966,13 +2104,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-葛生  ◄诗经
-
-采苓►  车邻
-
-姊妹计划: 数据项
 
 # 国风‧唐‧采苓
 
@@ -2986,13 +2117,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采苓  ◄诗经
-
-车邻►  驷驖
-
-姊妹计划: 数据项
 
 # 国风‧秦‧车邻
 
@@ -3006,13 +2130,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-车邻  ◄诗经
-
-驷驖►  小戎
-
-姊妹计划: 数据项
 
 # 国风‧秦‧驷驖
 
@@ -3026,13 +2143,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-驷驖  ◄诗经
-
-小戎►  蒹葭
-
-姊妹计划: 数据项
 
 # 国风‧秦‧小戎
 
@@ -3046,13 +2156,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-小戎  ◄诗经
-
-蒹葭►  终南
-
-姊妹计划: 数据项
 
 # 国风‧秦‧蒹葭
 
@@ -3078,13 +2181,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-蒹葭  ◄诗经
-
-终南►  秦‧黄鸟
-
-姊妹计划: 数据项
 
 # 国风‧秦‧终南
 
@@ -3098,13 +2194,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-秦‧终南  ◄诗经
-
-国风‧秦‧黄鸟►  秦‧晨风
-
-姊妹计划: 数据项
 
 # 国风‧秦‧黄鸟
 
@@ -3122,13 +2211,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-秦‧黄鸟  ◄诗经
-
-晨风►  秦‧无衣
-
-姊妹计划: 数据项
 
 # 国风‧秦‧晨风
 
@@ -3142,13 +2224,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-秦‧晨风  ◄诗经
-
-国风‧秦‧无衣►  秦‧渭阳
-
-姊妹计划: 百科·数据项
 
 # 国风‧秦‧无衣
 
@@ -3166,13 +2241,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-秦‧无衣  ◄诗经
-
-渭阳►  权舆
-
-姊妹计划: 数据项
 
 # 国风‧秦‧渭阳
 
@@ -3186,13 +2254,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-渭阳  ◄诗经
-
-权舆►  宛丘
-
-姊妹计划: 百科·数据项
 
 # 国风‧秦‧权舆
 
@@ -3206,13 +2267,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-权舆  ◄诗经
-
-宛丘►  东门之枌
-
-姊妹计划: 数据项
 
 # 国风‧陈‧宛丘
 
@@ -3226,13 +2280,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-宛丘  ◄诗经
-
-东门之枌►  衡门
-
-姊妹计划: 数据项
 
 # 国风‧陈‧东门之枌
 
@@ -3246,13 +2293,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东门之枌  ◄诗经
-
-衡门►  东门之池
-
-姊妹计划: 数据项
 
 # 国风‧陈‧衡门
 
@@ -3266,13 +2306,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-衡门  ◄诗经
-
-东门之池►  东门之杨
-
-姊妹计划: 数据项
 
 # 国风‧陈‧东门之池
 
@@ -3286,13 +2319,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东门之池  ◄诗经
-
-东门之杨►  墓门
-
-姊妹计划: 数据项
 
 # 国风‧陈‧东门之杨
 
@@ -3306,13 +2332,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东门之杨  ◄诗经
-
-墓门►  防有鹊巢
-
-姊妹计划: 数据项
 
 # 国风‧陈‧墓门
 
@@ -3332,13 +2351,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『谇』作『讯』。『讯』与上句『萃』不押，段玉裁《说文解字注・谇》：『今国语、毛诗、尔雅及他书谇皆譌讯。皆由转写形近而误。』，《阜阳汉简・诗》正作『夫也不良，歌以谇之。』，得传世本作『讯』为讹误。
 
-Public domainPublic domainfalsefalse
-
-墓门  ◄诗经
-
-防有鹊巢►  月出
-
-姊妹计划: 数据项
 
 # 国风‧陈‧防有鹊巢
 
@@ -3352,13 +2364,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-防有鹊巢  ◄诗经
-
-月出►  株林
-
-姊妹计划: 数据项
 
 # 国风‧陈‧月出
 
@@ -3372,13 +2377,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-月出  ◄诗经
-
-株林►  泽陂
-
-姊妹计划: 数据项
 
 # 国风‧陈‧株林
 
@@ -3392,13 +2390,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-株林  ◄诗经
-
-泽陂►  桧‧羔裘
-
-姊妹计划: 数据项
 
 # 国风‧陈‧泽陂
 
@@ -3412,11 +2403,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-泽陂  ◄诗经
-
-羔裘►  素冠
 
 # 国风‧桧‧羔裘
 
@@ -3430,13 +2416,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-桧‧羔裘  ◄诗经
-
-素冠►  隰有苌楚
-
-姊妹计划: 数据项
 
 # 国风‧桧‧素冠
 
@@ -3450,13 +2429,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-素冠  ◄诗经
-
-隰有苌楚►  匪风
-
-姊妹计划: 数据项
 
 # 国风‧桧‧隰有苌楚
 
@@ -3472,13 +2444,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 猗傩，婀娜。柔顺的样子。
 
-Public domainPublic domainfalsefalse
-
-隰有苌楚  ◄诗经
-
-匪风►  蜉蝣
-
-姊妹计划: 数据项
 
 # 国风‧桧‧匪风
 
@@ -3492,13 +2457,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-匪风  ◄诗经
-
-蜉蝣►  候人
-
-姊妹计划: 数据项
 
 # 国风‧曹‧蜉蝣
 
@@ -3512,13 +2470,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-蜉蝣  ◄诗经
-
-候人►  鸤鸠
-
-姊妹计划: 数据项
 
 # 国风‧曹‧候人
 
@@ -3532,13 +2483,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-候人  ◄诗经
-
-鸤鸠►  下泉
-
-姊妹计划: 数据项
 
 # 国风‧曹‧鸤鸠
 
@@ -3558,13 +2502,6 @@ Public domainPublic domainfalsefalse
 
 鸤鸠在桑　其子在榛　淑人君子　正是国人　正是国人　胡不万年
 
-Public domainPublic domainfalsefalse
-
-鸤鸠  ◄诗经
-
-下泉►  七月
-
-姊妹计划: 数据项
 
 # 国风‧曹‧下泉
 
@@ -3578,13 +2515,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-下泉  ◄诗经
-
-七月►  鸱鸮
-
-姊妹计划: 数据项
 
 # 国风‧豳‧七月
 
@@ -3626,13 +2556,6 @@ Public domainPublic domainfalsefalse
 
 《七月》，八章，章十一句。
 
-Public domainPublic domainfalsefalse
-
-七月  ◄诗经
-
-鸱鸮►  东山
-
-姊妹计划: 数据项
 
 旧题姬旦作。
 
@@ -3648,13 +2571,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸱鸮  ◄诗经
-
-东山►  破斧
-
-姊妹计划: 数据项
 
 # 国风‧豳‧东山
 
@@ -3674,13 +2590,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-东山  ◄诗经
-
-破斧►  伐柯
-
-姊妹计划: 数据项
 
 # 国风‧豳‧破斧
 
@@ -3694,13 +2603,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-破斧  ◄诗经
-
-伐柯►  九罭
-
-姊妹计划: 数据项
 
 # 国风‧豳‧伐柯
 
@@ -3714,13 +2616,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-伐柯  ◄诗经
-
-九罭►  狼跋
-
-姊妹计划: 数据项
 
 # 国风‧豳‧九罭
 
@@ -3734,13 +2629,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-九罭  ◄诗经
-
-狼跋►  鹿鸣
-
-姊妹计划: 数据项
 
 # 国风‧豳‧狼跋
 
@@ -3754,13 +2642,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-狼跋  ◄诗经
-
-鹿鸣►  四牡
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧鹿鸣
 
@@ -3782,13 +2663,6 @@ Public domainPublic domainfalsefalse
 
 呦呦：鹿鸣声。苹：按鲁诗说，为艾蒿。毛诗认为是水中之苹，郑玄、孔颖达认为毛诗是错的。将：按《康熙字典》引《增韵》：赉也，即赠送。承筐是将：按周振甫译注，指“送客币帛盛满筐”好我：好第四声，爱好我。示我周行：周行毛诗解作“至道”。郑玄将周字解释为忠信。但按齐诗，周是国家名。王先谦解作：“示我周邦应行之善道”。蒿：青蒿。德音：王先谦解作“先王道德之教”，周振甫解作“宾客的盛名昭昭”。孔昭：十分清楚明白，孔，即甚、非常。昭，明、清楚。视：通示恌：通佻，《说文》佻，偷也。即苟且。周振甫解作“轻佻”。是则是傚：按郑玄，此处指效仿孔昭之德音。式：按《康熙字典》，是一种发语辞。无意义。如式微中的式一样。燕：宴会。敖：游玩。芩：黄芩。湛：郑玄解作“乐之久”，即欢乐长久。旨：美也。美好的。旨酒：美酒。
 
-Public domainPublic domainfalsefalse
-
-鹿鸣  ◄诗经
-
-四牡►  皇皇者华
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧四牡
 
@@ -3802,13 +2676,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-四牡  ◄诗经
-
-皇皇者华►  常棣
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧皇皇者华
 
@@ -3830,13 +2697,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-皇皇者华  ◄诗经
-
-常棣►  伐木
-
-姊妹计划: 百科·数据项
 
 # 小雅‧鹿鸣之什‧常棣
 
@@ -3850,13 +2710,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-常棣  ◄诗经
-
-伐木►  天保
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧伐木
 
@@ -3870,13 +2723,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-伐木  ◄诗经
-
-天保►  采薇
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧天保
 
@@ -3890,13 +2736,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-天保  ◄诗经
-
-采薇►  出车
-
-姊妹计划: 百科·数据项
 
 # 小雅‧鹿鸣之什‧采薇
 
@@ -3904,7 +2743,6 @@ Public domainPublic domainfalsefalse
 
 《诗经》
 
-姊妹计划: 百科·数据项
 
 毛诗序：「《采薇》，遣戍役也。文王之时，西有昆夷之患，北有𤞤狁之难，以天子之命，命将率，遣戍役，以守衞中国。故歌采薇以遣之，出车以劳还，杕杜以勤归也。」
 
@@ -3926,13 +2764,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采薇  ◄诗经
-
-出车►  鹿鸣之什‧杕杜
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧出车
 
@@ -3956,11 +2787,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鹿鸣之什‧出车  ◄诗经
-
-小雅‧鹿鸣之什‧杕杜►  鹿鸣之什‧鱼丽
 
 # 小雅‧鹿鸣之什‧杕杜
 
@@ -3974,13 +2800,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鹿鸣之什‧杕杜  ◄诗经
-
-鱼丽►  南陔
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧鱼丽
 
@@ -3994,13 +2813,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鱼丽  ◄诗经
-
-南陔►  鹿鸣之什‧白华
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧南陔
 
@@ -4010,11 +2822,6 @@ Public domainPublic domainfalsefalse
 
 有其义而亡其辞。
 
-Public domainPublic domainfalsefalse
-
-鹿鸣之什‧南陔  ◄诗经
-
-小雅‧鹿鸣之什‧白华►  鹿鸣之什‧华黍
 
 # 小雅‧鹿鸣之什‧白华
 
@@ -4026,13 +2833,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鹿鸣之什‧白华  ◄诗经
-
-华黍►  南有嘉鱼
-
-姊妹计划: 数据项
 
 # 小雅‧鹿鸣之什‧华黍
 
@@ -4042,13 +2842,6 @@ Public domainPublic domainfalsefalse
 
 有其义而亡其辞。
 
-Public domainPublic domainfalsefalse
-
-华黍  ◄诗经
-
-南有嘉鱼►  南山有台
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧南有嘉鱼
 
@@ -4062,13 +2855,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-南有嘉鱼  ◄诗经
-
-南山有台►  由庚
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧南山有台
 
@@ -4082,13 +2868,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-南山有台  ◄诗经
-
-由庚►  崇丘
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧由庚
 
@@ -4098,13 +2877,6 @@ Public domainPublic domainfalsefalse
 
 有其义而亡其辞。
 
-Public domainPublic domainfalsefalse
-
-由庚  ◄诗经
-
-崇丘►  由仪
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧崇丘
 
@@ -4114,13 +2886,6 @@ Public domainPublic domainfalsefalse
 
 有其义而亡其辞。
 
-Public domainPublic domainfalsefalse
-
-崇丘  ◄诗经
-
-由仪►  蓼萧
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧由仪
 
@@ -4130,13 +2895,6 @@ Public domainPublic domainfalsefalse
 
 有其义而亡其辞。
 
-Public domainPublic domainfalsefalse
-
-由仪  ◄诗经
-
-蓼萧►  湛露
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧蓼萧
 
@@ -4150,13 +2908,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-蓼萧  ◄诗经
-
-湛露►  彤弓
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧湛露
 
@@ -4170,13 +2921,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-湛露  ◄诗经
-
-彤弓►  菁菁者莪
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧彤弓
 
@@ -4190,13 +2934,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-彤弓  ◄诗经
-
-菁菁者莪►  六月
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧菁菁者莪
 
@@ -4210,13 +2947,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-菁菁者莪  ◄诗经
-
-六月►  采芑
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧六月
 
@@ -4240,13 +2970,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-六月  ◄诗经
-
-采芑►  车攻
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧采芑
 
@@ -4266,13 +2989,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采芑  ◄诗经
-
-车攻►  吉日
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧车攻
 
@@ -4286,13 +3002,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-车攻  ◄诗经
-
-吉日►  鸿鴈
-
-姊妹计划: 数据项
 
 # 小雅‧南有嘉鱼之什‧吉日
 
@@ -4306,13 +3015,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-吉日  ◄诗经
-
-鸿鴈►  庭燎
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧鸿鴈
 
@@ -4326,13 +3028,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸿鴈  ◄诗经
-
-庭燎►  沔水
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧庭燎
 
@@ -4346,13 +3041,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-庭燎  ◄诗经
-
-沔水►  鹤鸣
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧沔水
 
@@ -4370,13 +3058,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-沔水  ◄诗经
-
-鹤鸣►  祈父
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧鹤鸣
 
@@ -4392,13 +3073,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鹤鸣  ◄诗经
-
-祈父►  白驹
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧祈父
 
@@ -4412,13 +3086,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-祈父  ◄诗经
-
-白驹►  鸿鴈之什‧黄鸟
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧白驹
 
@@ -4432,11 +3099,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸿鴈之什‧白驹  ◄诗经
-
-小雅‧鸿鴈之什‧黄鸟►  鸿鴈之什‧我行其野
 
 # 小雅‧鸿鴈之什‧黄鸟
 
@@ -4454,13 +3116,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸿鴈之什‧黄鸟  ◄诗经
-
-我行其野►  斯干
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧我行其野
 
@@ -4474,13 +3129,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-我行其野  ◄诗经
-
-斯干►  无羊
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧斯干
 
@@ -4510,13 +3158,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-斯干  ◄诗经
-
-无羊►  节南山
-
-姊妹计划: 数据项
 
 # 小雅‧鸿鴈之什‧无羊
 
@@ -4536,13 +3177,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-无羊  ◄诗经
-
-节南山►  正月
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧节南山
 
@@ -4572,13 +3206,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-节南山  ◄诗经
-
-正月►  十月之交
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧正月
 
@@ -4616,13 +3243,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-正月  ◄诗经
-
-十月之交►  雨无正
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧十月之交
 
@@ -4652,13 +3272,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 维宰，一作冡宰。↑ 《唐石经》初刻为「𢯺」。后改「楀」。
 
-Public domainPublic domainfalsefalse
-
-十月之交  ◄诗经
-
-雨无正►  小旻
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧雨无正
 
@@ -4684,13 +3297,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-雨无正  ◄诗经
-
-小旻►  小宛
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧小旻
 
@@ -4714,13 +3320,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-小旻  ◄诗经
-
-小宛►  小弁
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧小宛
 
@@ -4746,13 +3345,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 据北京大学出版、李学勤等人整理之十三经注疏整理本中说明，根据清代阮元考证，「宣」实为「幽」之讹误。
 
-Public domainPublic domainfalsefalse
-
-小宛  ◄诗经
-
-小弁►  巧言
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧小弁
 
@@ -4782,13 +3374,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 弁，ㄆㄢˊ，乐也。↑ 鸒，ㄩˋ，即鹎鶋。一种鸟，大如鸽，腹下白，多群居。
 
-Public domainPublic domainfalsefalse
-
-小弁  ◄诗经
-
-巧言►  何人斯
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧巧言
 
@@ -4812,13 +3397,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-巧言  ◄诗经
-
-何人斯►  巷伯
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧何人斯
 
@@ -4846,13 +3424,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-何人斯  ◄诗经
-
-巷伯►  谷风之什‧谷风
-
-姊妹计划: 数据项
 
 # 小雅‧节南山之什‧巷伯
 
@@ -4878,11 +3449,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-节南山之什‧巷伯  ◄诗经
-
-小雅‧谷风之什‧谷风►  谷风之什‧蓼莪
 
 # 小雅‧谷风之什‧谷风
 
@@ -4900,13 +3466,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-谷风之什‧谷风  ◄诗经
-
-蓼莪►  大东
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧蓼莪
 
@@ -4934,13 +3493,6 @@ Public domainPublic domainfalsefalse
 
 成氏曰：毛诗之序言此讽幽王之意，民之言此，时不则予，何哉？实则郢书燕说之疑焉
 
-Public domainPublic domainfalsefalse
-
-蓼莪  ◄诗经
-
-大东►  四月
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧大东
 
@@ -5008,13 +3560,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-大东  ◄诗经
-
-四月►  北山
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧四月
 
@@ -5028,13 +3573,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-四月  ◄诗经
-
-北山►  无将大车
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧北山
 
@@ -5048,13 +3586,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-北山  ◄诗经
-
-无将大车►  小明
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧无将大车
 
@@ -5068,13 +3599,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-无将大车  ◄诗经
-
-小明►  鼓钟
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧小明
 
@@ -5098,13 +3622,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 莫，延文本作暮。↑ 睠睠，延文本作眷眷。↑ 奥，延文本作燠。
 
-Public domainPublic domainfalsefalse
-
-小明  ◄诗经
-
-鼓钟►  楚茨
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧鼓钟
 
@@ -5120,13 +3637,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 延文本，钟作钟。下皆同。
 
-Public domainPublic domainfalsefalse
-
-鼓钟  ◄诗经
-
-楚茨►  信南山
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧楚茨
 
@@ -5152,13 +3662,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 亨，延文本作烹。
 
-Public domainPublic domainfalsefalse
-
-楚茨  ◄诗经
-
-信南山►  甫田之什‧甫田
-
-姊妹计划: 数据项
 
 # 小雅‧谷风之什‧信南山
 
@@ -5172,11 +3675,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-谷风之什‧信南山  ◄诗经
-
-小雅‧甫田之什‧甫田►  甫田之什‧大田
 
 # 小雅‧甫田之什‧甫田
 
@@ -5196,13 +3694,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-甫田之什‧甫田  ◄诗经
-
-大田►  瞻彼洛矣
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧大田
 
@@ -5224,13 +3715,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 穧，延文本作积。
 
-Public domainPublic domainfalsefalse
-
-大田  ◄诗经
-
-瞻彼洛矣►  裳裳者华
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧瞻彼洛矣
 
@@ -5246,13 +3730,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 鞸，《唐石经》作鞞。
 
-Public domainPublic domainfalsefalse
-
-瞻彼洛矣  ◄诗经
-
-裳裳者华►  桑扈
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧裳裳者华
 
@@ -5266,13 +3743,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-裳裳者华  ◄诗经
-
-桑扈►  鸳鸯
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧桑扈
 
@@ -5286,13 +3756,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-桑扈  ◄诗经
-
-鸳鸯►  𫠆弁
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧鸳鸯
 
@@ -5306,13 +3769,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鸳鸯  ◄诗经
-
-𫠆弁►  车舝
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧𫠆弁
 
@@ -5330,13 +3786,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-𫠆弁  ◄诗经
-
-车舝►  青蝇
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧车舝
 
@@ -5352,13 +3801,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 殽，延文本作肴。
 
-Public domainPublic domainfalsefalse
-
-车舝  ◄诗经
-
-青蝇►  宾之初筵
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧青蝇
 
@@ -5374,13 +3816,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 营营，苍蝇飞舞时发出的声音。↑ 樊，指篱笆。↑ 岂弟，延文本作恺悌。
 
-Public domainPublic domainfalsefalse
-
-青蝇  ◄诗经
-
-宾之初筵►  鱼藻
-
-姊妹计划: 数据项
 
 # 小雅‧甫田之什‧宾之初筵
 
@@ -5402,13 +3837,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-宾之初筵  ◄诗经
-
-鱼藻►  采菽
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧鱼藻
 
@@ -5422,13 +3850,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鱼藻  ◄诗经
-
-采菽►  角弓
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧采菽
 
@@ -5450,13 +3871,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采菽  ◄诗经
-
-角弓►  菀柳
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧角弓
 
@@ -5470,13 +3884,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-角弓  ◄诗经
-
-菀柳►  都人士
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧菀柳
 
@@ -5490,13 +3897,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-菀柳  ◄诗经
-
-都人士►  采绿
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧都人士
 
@@ -5512,13 +3912,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 衣字，《卷子本》傍注本无。
 
-Public domainPublic domainfalsefalse
-
-都人士  ◄诗经
-
-采绿►  黍苗
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧采绿
 
@@ -5532,13 +3925,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-采绿  ◄诗经
-
-黍苗►  隰桑
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧黍苗
 
@@ -5552,13 +3938,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-黍苗  ◄诗经
-
-隰桑►  鱼藻之什‧白华
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧隰桑
 
@@ -5572,13 +3951,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鱼藻之什‧隰桑  ◄诗经
-
-小雅‧鱼藻之什‧白华►  鱼藻之什‧緜蛮
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧白华
 
@@ -5592,13 +3964,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-鱼藻之什‧白华  ◄诗经
-
-緜蛮►  瓠叶
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧緜蛮
 
@@ -5616,13 +3981,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-緜蛮  ◄诗经
-
-瓠叶►  渐渐之石
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧瓠叶
 
@@ -5638,13 +3996,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 饔，原「上雝下食」→Unicode:297F7。
 
-Public domainPublic domainfalsefalse
-
-瓠叶  ◄诗经
-
-渐渐之石►  苕之华
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧渐渐之石
 
@@ -5658,13 +4009,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-渐渐之石  ◄诗经
-
-苕之华►  何草不黄
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧苕之华
 
@@ -5678,13 +4022,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-苕之华  ◄诗经
-
-何草不黄►  文王
-
-姊妹计划: 数据项
 
 # 小雅‧鱼藻之什‧何草不黄
 
@@ -5698,13 +4035,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-何草不黄  ◄诗经
-
-文王►  大明
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧文王
 
@@ -5732,13 +4062,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 冔，一作𠳲。
 
-Public domainPublic domainfalsefalse
-
-文王  ◄诗经
-
-大明►  緜
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧大明
 
@@ -5766,13 +4089,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-大明  ◄诗经
-
-緜►  棫朴
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧緜
 
@@ -5786,13 +4102,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-緜  ◄诗经
-
-棫朴►  旱麓
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧棫朴
 
@@ -5806,13 +4115,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-棫朴  ◄诗经
-
-旱麓►  思齐
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧旱麓
 
@@ -5826,13 +4128,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-旱麓  ◄诗经
-
-思齐►  皇矣
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧思齐
 
@@ -5846,13 +4141,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-思齐  ◄诗经
-
-皇矣►  灵台
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧皇矣
 
@@ -5880,13 +4168,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-皇矣  ◄诗经
-
-灵台►  下武
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧灵台
 
@@ -5900,13 +4181,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-灵台  ◄诗经
-
-下武►  文王有声
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧下武
 
@@ -5920,13 +4194,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-下武  ◄诗经
-
-文王有声►  生民
-
-姊妹计划: 数据项
 
 # 大雅‧文王之什‧文王有声
 
@@ -5940,13 +4207,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-文王有声  ◄诗经
-
-生民►  行苇
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧生民
 
@@ -5976,13 +4236,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 登，一作豋。
 
-Public domainPublic domainfalsefalse
-
-生民  ◄诗经
-
-行苇►  既醉
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧行苇
 
@@ -5998,13 +4251,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 耇，一作耈。
 
-Public domainPublic domainfalsefalse
-
-行苇  ◄诗经
-
-既醉►  凫鹥
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧既醉
 
@@ -6018,13 +4264,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-既醉  ◄诗经
-
-凫鹥►  假乐
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧凫鹥
 
@@ -6038,13 +4277,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-凫鹥  ◄诗经
-
-假乐►  公刘
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧假乐
 
@@ -6058,13 +4290,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-假乐  ◄诗经
-
-公刘►  泂酌
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧公刘
 
@@ -6090,13 +4315,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 迺，一作乃。下同。↑ 埸，一作场，误也。↑ 叹，一作叹。↑ 乃，一作迺。下同。↑ 厉，一作砺。↑ 锻，一作碫。
 
-Public domainPublic domainfalsefalse
-
-公刘  ◄诗经
-
-泂酌►  卷阿
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧泂酌
 
@@ -6112,13 +4330,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 岂弟，一作恺悌。下同。
 
-Public domainPublic domainfalsefalse
-
-泂酌  ◄诗经
-
-卷阿►  民劳
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧卷阿
 
@@ -6134,13 +4345,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 岂弟，《延文本》作恺悌。下同。↑ 《延文本》无尔字。↑ 雝雝，《唐石经》、《延文本》并作雍雍。
 
-Public domainPublic domainfalsefalse
-
-卷阿  ◄诗经
-
-民劳►  板
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧民劳
 
@@ -6164,13 +4368,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 憯，《延文本》作惨。↑ 惛，一作惽。↑ 弃，《唐石经》作弃。↑ 休，《延文本》作烋。↑ 女，《延文本》作汝。↑ 用，一作以。
 
-Public domainPublic domainfalsefalse
-
-民劳  ◄诗经
-
-板►  荡
-
-姊妹计划: 数据项
 
 # 大雅‧生民之什‧板
 
@@ -6200,13 +4397,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 于，《唐石经》《延文本》并作于。↑ 用，一作以。↑ 泄泄，《唐石经》作泄泄。↑ 洽，《左传》作协。↑ 怿，《延文本》作绎。↑ 寮，《延文本》作僚。↑ 耄，《延文本》作旄。↑ 殿屎，呻吟也。↑ 牖，《延文本》作诱。下同。
 
-Public domainPublic domainfalsefalse
-
-板  ◄诗经
-
-荡►  抑
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧荡
 
@@ -6236,13 +4426,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 女，《延文本》作汝。
 
-Public domainPublic domainfalsefalse
-
-荡  ◄诗经
-
-抑►  桑柔
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧抑
 
@@ -6280,13 +4463,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 僭，《延文本》作谮。下同。
 
-Public domainPublic domainfalsefalse
-
-抑  ◄诗经
-
-桑柔►  云汉
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧桑柔
 
@@ -6330,13 +4506,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-桑柔  ◄诗经
-
-云汉►  崧高
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧云汉
 
@@ -6366,13 +4535,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 烖，《延文本》作灾。↑ 卬，《延文本》作仰。下同。↑ 弃，《唐石经》作弃。
 
-Public domainPublic domainfalsefalse
-
-云汉  ◄诗经
-
-崧高►  烝民
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧崧高
 
@@ -6400,13 +4562,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-崧高  ◄诗经
-
-烝民►  韩奕
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧烝民
 
@@ -6434,13 +4589,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-烝民  ◄诗经
-
-韩奕►  江汉
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧韩奕
 
@@ -6464,13 +4612,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-韩奕  ◄诗经
-
-江汉►  常武
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧江汉
 
@@ -6494,13 +4635,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-江汉  ◄诗经
-
-常武►  瞻卬
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧常武
 
@@ -6524,13 +4658,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-常武  ◄诗经
-
-瞻卬►  召旻
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧瞻卬
 
@@ -6556,13 +4683,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-瞻卬  ◄诗经
-
-召旻►  清庙
-
-姊妹计划: 数据项
 
 # 大雅‧荡之什‧召旻
 
@@ -6590,13 +4710,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 昏，一作昬。
 
-Public domainPublic domainfalsefalse
-
-召旻  ◄诗经
-
-清庙►  维天之命
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧清庙
 
@@ -6610,13 +4723,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-清庙  ◄诗经
-
-维天之命►  维清
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧维天之命
 
@@ -6630,13 +4736,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-维天之命  ◄诗经
-
-维清►  烈文
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧维清
 
@@ -6650,13 +4749,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-维清  ◄诗经
-
-烈文►  天作
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧烈文
 
@@ -6670,13 +4762,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-烈文  ◄诗经
-
-天作►  昊天有成命
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧天作
 
@@ -6690,13 +4775,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-天作  ◄诗经
-
-昊天有成命►  我将
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧昊天有成命
 
@@ -6710,13 +4788,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-昊天有成命  ◄诗经
-
-我将►  时迈
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧我将
 
@@ -6730,13 +4801,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-我将  ◄诗经
-
-时迈►  执竞
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧时迈
 
@@ -6750,13 +4814,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-时迈  ◄诗经
-
-执竞►  思文
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧执竞
 
@@ -6770,13 +4827,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-执竞  ◄诗经
-
-思文►  臣工
-
-姊妹计划: 数据项
 
 # 周颂‧清庙之什‧思文
 
@@ -6790,13 +4840,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-思文  ◄诗经
-
-臣工►  噫嘻
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧臣工
 
@@ -6810,13 +4853,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-臣工  ◄诗经
-
-噫嘻►  振鹭
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧噫嘻
 
@@ -6830,13 +4866,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-噫嘻  ◄诗经
-
-振鹭►  丰年
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧振鹭
 
@@ -6850,13 +4879,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-振鹭  ◄诗经
-
-丰年►  有瞽
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧丰年
 
@@ -6870,13 +4892,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-丰年  ◄诗经
-
-有瞽►  潜
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧有瞽
 
@@ -6890,13 +4905,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-有瞽  ◄诗经
-
-潜►  雝
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧潜
 
@@ -6910,13 +4918,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-潜  ◄诗经
-
-雝►  载见
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧雝
 
@@ -6930,13 +4931,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-雝  ◄诗经
-
-载见►  有客
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧载见
 
@@ -6950,13 +4944,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-载见  ◄诗经
-
-有客►  武
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧有客
 
@@ -6972,13 +4959,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 宿宿，一作「㝛㝛」。
 
-Public domainPublic domainfalsefalse
-
-有客  ◄诗经
-
-武►  闵予小子
-
-姊妹计划: 数据项
 
 # 周颂‧臣工之什‧武
 
@@ -6992,13 +4972,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-武  ◄诗经
-
-闵予小子►  访落
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧闵予小子
 
@@ -7014,13 +4987,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 庭，《汉书》卷八十一，作「廷」。
 
-Public domainPublic domainfalsefalse
-
-闵予小子  ◄诗经
-
-访落►  敬之
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧访落
 
@@ -7034,13 +5000,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-访落  ◄诗经
-
-敬之►  小毖
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧敬之
 
@@ -7054,13 +5013,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-敬之  ◄诗经
-
-小毖►  载芟
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧小毖
 
@@ -7074,13 +5026,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-小毖  ◄诗经
-
-载芟►  良耜
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧载芟
 
@@ -7094,13 +5039,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-载芟  ◄诗经
-
-良耜►  丝衣
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧良耜
 
@@ -7114,13 +5052,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-良耜  ◄诗经
-
-丝衣►  酌
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧丝衣
 
@@ -7134,13 +5065,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-丝衣  ◄诗经
-
-酌►  桓
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧酌
 
@@ -7154,13 +5078,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-酌  ◄诗经
-
-桓►  赉
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧桓
 
@@ -7174,13 +5091,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-桓  ◄诗经
-
-赉►  般
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧赉
 
@@ -7194,13 +5104,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-赉  ◄诗经
-
-般►  𬳶
-
-姊妹计划: 数据项
 
 # 周颂‧闵予小子之什‧般
 
@@ -7214,13 +5117,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-般  ◄诗经
-
-𬳶►  有駜
-
-姊妹计划: 数据项
 
 # 鲁颂‧𬳶之什‧𬳶
 
@@ -7258,13 +5154,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 祛祛，《唐石经》作「袪袪」。
 
-Public domainPublic domainfalsefalse
-
-𬳶  ◄诗经
-
-有駜►  泮水
-
-姊妹计划: 数据项
 
 # 鲁颂‧𬳶之什‧有駜
 
@@ -7288,13 +5177,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-有駜  ◄诗经
-
-泮水►  閟宫
-
-姊妹计划: 数据项
 
 # 鲁颂‧𬳶之什‧泮水
 
@@ -7338,13 +5220,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-泮水  ◄诗经
-
-閟宫►  那
-
-姊妹计划: 数据项
 
 # 鲁颂‧𬳶之什‧閟宫
 
@@ -7470,13 +5345,6 @@ Public domainPublic domainfalsefalse
 
 《閟宫》，八章：二章，章十七句；一章，十二句；一章，三十八句；二章，章八句；二章，章十句。
 
-Public domainPublic domainfalsefalse
-
-閟宫  ◄诗经
-
-那►  烈祖
-
-姊妹计划: 数据项
 
 # 商颂‧那
 
@@ -7512,13 +5380,6 @@ Public domainPublic domainfalsefalse
 
 猗与，叹美之言也。衎，乐也。绥，安也。斁，斁然，盛也。奕，次序也。
 
-Public domainPublic domainfalsefalse
-
-那  ◄诗经
-
-烈祖►  玄鸟
-
-姊妹计划: 数据项
 
 # 商颂‧烈祖
 
@@ -7554,13 +5415,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-烈祖  ◄诗经
-
-玄鸟►  长发
-
-姊妹计划: 数据项
 
 # 商颂‧玄鸟
 
@@ -7598,13 +5452,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-玄鸟  ◄诗经
-
-长发►  殷武
-
-姊妹计划: 数据项
 
 # 商颂‧长发
 
@@ -7662,13 +5509,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
-
-长发  ◄诗经
-
-殷武►
-
-姊妹计划: 数据项
 
 # 商颂‧殷武
 
@@ -7716,7 +5556,6 @@ Public domainPublic domainfalsefalse
 
 # 注解
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -7727,7 +5566,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-RuanVx13PacmanD松照庵Quinlan718S M LeeLorryboyMidleadingLiouxiaoTigre1射命丸乱世，酌ㄧ杯，不慯不惙洗心光复民国还于旧都Kc kennylauVipuserRrssrrZhxy 519Jim.shengConnectdellTunnelESONXionglingfengWinter MomentPedistWmrwikiRien~zhwikisourceNewbambooSinkpointMinmautw谭国才Jonghah1Sayonzei鸟甲Tbearzhang~2026-44339-39白布飘扬Thering29SteeleWongXAChiefweiItsmine丁子君~2026-38322-41Horizon SunsetMincores~2026-32961-91Young0715Jh9806Shizhao魔琴NemoKoo想入非非的毛玉PennusCyt~zhwikisourceCokunhuiHerryCFPLHat600DavisanChpC9mVio9JRyNeonlight467听风吹过的声音DreamWalkerhkpW12ww~2026-57540-33Yt17ijNACHOgao3Ff19ViztorPawsdt小林子冲TongcyDaiRainyleZhaofeng-shu33王桁霁CJKVRLanternDAskitayoLeeshihgang诵EnscienceAndayunxiaoD9N0042Immanuel GielSuperGreyX79628ZjutoeClelerenartOranchoVanished user 9fc6831189f74d3556ecc64228ec08b7红鹤枻雍银色雪莉维尼尔基Renamed user 203fdf26960280cc3fc2ddba6f1730c977dce904e0faedd98b6456c84e46d607FengliBinhaizzTZGreatWill629Yiyi chenFlamereccaTim Song一个大大大大大聪明DanielTianchengLIY11971alexOoojroooHappyMidnight姚妫颍Derrick ElvisGlobetrotter19DiginaturONARLadsgroupBowdieMinoraxBlondieZgVengolisDr. Raju KasambeRocket000仓茧SnowyowlsJdxChrisiPKChris-martinNkDieBucheCrtNickshanksAlvesgasparBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbennRei-arturZanimum
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

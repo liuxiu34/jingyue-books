@@ -1,10 +1,5 @@
 # 论语
 
-#
-
-#
-
-←古文论语
 
 孔子、孔子弟子
 
@@ -18,25 +13,9 @@
 
 先进第十一颜渊第十二子路第十三宪问第十四衞灵公第十五季氏第十六阳货第十七微子第十八子张第十九尧曰第二十知道第二十二
 
-# 全览
-
-全览（将全篇放在同一页中阅读）
-
-四书
-
-大学 | 中庸 | 论语 | 孟子 |
-
-十三经
 
 诗经 | 尚书 | 周礼 | 仪礼 | 礼记 | 周易 | 左传 | 公羊传 | 谷梁传 | 论语 | 尔雅 | 孝经 | 孟子
 
-Public domainPublic domainfalsefalse
-
-◄论语
-
-序说►  学而第一
-
-姊妹计划: 数据项
 
 《史记》世家曰：“孔子名丘，字仲尼。其先宋人。父叔梁纥，母颜氏。以鲁襄公二十二年，庚戌之岁，十一月庚子，生孔子于鲁昌平乡陬邑。为儿嬉戏，常陈俎豆，设礼容。及长，为委吏，料量平；为司职吏，畜蕃息。适周，问礼于老子，既反，而弟子益进。
 
@@ -90,13 +69,6 @@ Public domainPublic domainfalsefalse
 
 程子曰：“读论语孟子而不知道，所谓‘虽多，亦奚以为’。”
 
-Public domainPublic domainfalsefalse
-
-序说  ◄论语
-
-学而第一►  为政第二
-
-姊妹计划: 数据项
 
 注疏
 
@@ -168,13 +140,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 牛鹏涛根据郭店简《五行》中「心」与「色」的关系认为「贤贤易色」应理解为「尊尚贤人，改易颜色」。牛鹏涛：《简帛零札二则》，上海：中西书局，2012年，第199-201页。
 
-Public domainPublic domainfalsefalse
-
-学而第一  ◄论语
-
-为政第二►  八佾第三
-
-姊妹计划: 数据项
 
 注疏
 
@@ -278,13 +243,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 侯乃峰根据传世文献与出土文献中「耻」「止」二字相通认为这里的「耻」应读为「止」，训为「止度」「节度」。侯乃峰：《〈天子建州〉礼学字词疏证三则》，《古籍研究》2013年第1期。
 
-Public domainPublic domainfalsefalse
-
-为政第二  ◄论语
-
-八佾第三►  里仁第四
-
-姊妹计划: 数据项
 
 注疏
 
@@ -392,13 +350,6 @@ Public domainPublic domainfalsefalse
 
 子曰：「居上不宽，为礼不敬，临丧不哀，吾何以观之哉！」
 
-Public domainPublic domainfalsefalse
-
-八佾第三  ◄论语
-
-里仁第四►  公冶长第五
-
-姊妹计划: 数据项
 
 注疏
 
@@ -510,13 +461,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『未』作『求』。《宪问》有『不患人之不己知，患其不能也。』，《衞灵公》有『君子病无能焉，不病人之不己知也。』，与本章语意近，《定州汉墓竹简・论语》正作『不患无位，患所以立。不患莫己知，未为可知也。』，得传世本作『求』为讹误。
 
-Public domainPublic domainfalsefalse
-
-里仁第四  ◄论语
-
-公冶长第五►  雍也第六
-
-姊妹计划: 数据项
 
 注疏
 
@@ -632,13 +576,6 @@ Public domainPublic domainfalsefalse
 
 子曰：「十室之邑，必有忠信如丘者焉，不如丘之好学也。」
 
-Public domainPublic domainfalsefalse
-
-公冶长第五  ◄论语
-
-雍也第六►  述而第七
-
-姊妹计划: 数据项
 
 注疏
 
@@ -758,13 +695,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 袁金平、李丽珠根据出土文献与之对应句作「君子可选」，认为「选」优于今本「逝」。袁金平、李丽珠：《据古文字资料再论〈论语·雍也〉「君子可逝」句》，《语言科学》2019年第1期。
 
-Public domainPublic domainfalsefalse
-
-雍也第六  ◄论语
-
-述而第七►  泰伯第八
-
-姊妹计划: 数据项
 
 注疏七之一
 
@@ -918,13 +848,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『狎』作『据』。《礼记・缁衣》有『德易狎而难亲也』，与本章语意近，《郭店楚墓竹简・语丛三》正作『志于道，狎于德，依于仁，游于艺。』，得传世本作『据』为讹误。↑ 黄尚明根据「执」「埶」二字相混指出这里的「执」应该读为「埶（艺）」。黄尚明：《从楚简证「《诗》《书》执礼」的「执」应读为「埶」》，简帛网，2011年10月14日。
 
-Public domainPublic domainfalsefalse
-
-述而第七  ◄论语
-
-泰伯第八►  子罕第九
-
-姊妹计划: 数据项
 
 注疏八之一
 
@@ -1014,13 +937,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 颜世铉认为「动容貌」应为「谨容貌」。颜世铉：《说「重」「堇」形讹现象与相关的古书校读》，《先秦两汉讹字学术研讨会论文集》，清华大学，2018年7月14日-15日，第245-246页。↑ 颜世铉根据古文字「弘」「强」同形的关系认为「弘」应读为「强」。↑ 此句之句读颇有争议，亦可为「民可，使由之；不可，使知之。」↑ 颜世铉据此认为「失」可能读为「逸」。颜世铉：《以出土文献的用字方法校读传世古书-以两则〈论语〉的校读为例》《源远流长：汉字国际学术研讨会暨AEARU第三届汉字文化研讨会论文集》，北京：北京大学出版社，2017年6月，第248-261页。
 
-Public domainPublic domainfalsefalse
-
-泰伯第八  ◄论语
-
-子罕第九►  乡党第十
-
-姊妹计划: 数据项
 
 注疏
 
@@ -1148,13 +1064,6 @@ Public domainPublic domainfalsefalse
 
 「唐棣之华，偏其反而；岂不尔思？室是远而」。子曰：「未之思也，夫何远之有？」
 
-Public domainPublic domainfalsefalse
-
-子罕第九  ◄论语
-
-乡党第十►  先进第十一
-
-姊妹计划: 数据项
 
 注疏十之一
 
@@ -1232,13 +1141,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 陈剑根据出土文献「色」「疑」二字的写法指出「色」为「疑」字之误。陈剑：《据战国竹简文字校读古书两则》，《第四届国际中国古文字学研讨会论文集—新世纪的古文字学与经典诠释》，香港中文大学中国语言及文学系，2003年10月，第371-373页。
 
-Public domainPublic domainfalsefalse
-
-乡党第十  ◄论语
-
-先进第十一►  颜渊第十二
-
-姊妹计划: 数据项
 
 注疏
 
@@ -1352,11 +1254,6 @@ Public domainPublic domainfalsefalse
 
 三子者出，曾皙后。曾皙曰：「夫三子者之言何如？」子曰：「亦各言其志也已矣。」曰：「夫子何哂一作「讯」由也？」曰：「为国以礼，其言不让，是故哂之。」「唯求则非邦也与？」「安见方六七十，如五六十，而非邦也者？」「唯赤则非邦也与？」「宗庙会同，非诸侯而何？赤也为之小，孰能为之大？」
 
-先进第十一  ◄论语
-
-颜渊第十二►  子路第十三
-
-姊妹计划: 数据项
 
 注疏
 
@@ -1456,13 +1353,6 @@ Public domainPublic domainfalsefalse
 
 曾子曰：「君子以文会友，以友辅仁。」
 
-Public domainPublic domainfalsefalse
-
-颜渊第十二  ◄论语
-
-子路第十三►  宪问第十四
-
-姊妹计划: 数据项
 
 注疏十三之一
 
@@ -1588,13 +1478,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 李锐认为「直躬」可能读为「德躬」。李锐：《孔子「直躬」章「直」字新说》，《古文字研究》第三十五辑，北京：中华书局，2024年，第560-563页。
 
-Public domainPublic domainfalsefalse
-
-子路第十三  ◄论语
-
-宪问第十四►  衞灵公第十五
-
-姊妹计划: 数据项
 
 注疏
 
@@ -1790,13 +1673,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 吴昊亨根据楚简中有「直」表示{德}的现象认为「以直报怨」应读为「以德报怨」。 吴昊亨：《战国楚第竹简多字记录一词现象研究》，吉林大学博士学位论文，2023年，第267-268页。
 
-Public domainPublic domainfalsefalse
-
-宪问第十四  ◄论语
-
-衞灵公第十五►  季氏第十六
-
-姊妹计划: 数据项
 
 注疏
 
@@ -1964,13 +1840,6 @@ Public domainPublic domainfalsefalse
 
 师冕见。及阶，子曰：「阶也。」及席，子曰：「席也。」皆坐，子吿之曰：「某在斯，某在斯。」师冕出，子张问曰：「与师言之道与？」子曰：「然，固相师之道也。」
 
-Public domainPublic domainfalsefalse
-
-衞灵公第十五  ◄论语
-
-季氏第十六►  阳货第十七
-
-姊妹计划: 数据项
 
 十六之一
 
@@ -2032,13 +1901,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 蔡伟认为「求」为「成」字之讹。 蔡伟：《据安大简〈仲尼曰〉校〈论语〉一则》，复旦大学出土文献与古文字研究中心，2022年8月31日。
 
-Public domainPublic domainfalsefalse
-
-季氏第十六  ◄论语
-
-阳货第十七►  微子第十八
-
-姊妹计划: 数据项
 
 注疏
 
@@ -2146,13 +2008,6 @@ Public domainPublic domainfalsefalse
 
 子曰：「年四十而见恶焉，其终也已。」
 
-Public domainPublic domainfalsefalse
-
-阳货第十七  ◄论语
-
-微子第十八►  子张第十九
-
-姊妹计划: 数据项
 
 注疏
 
@@ -2200,13 +2055,6 @@ Public domainPublic domainfalsefalse
 
 周有八士：伯达、伯适、仲突、仲忽、叔夜、叔夏、季随、季䯄。
 
-Public domainPublic domainfalsefalse
-
-微子第十八  ◄论语
-
-子张第十九►  尧曰第二十
-
-姊妹计划: 数据项
 
 注疏
 
@@ -2310,13 +2158,6 @@ Public domainPublic domainfalsefalse
 
 陈子禽谓子贡曰：「子为恭也，仲尼岂贤于子乎？」子贡曰：「君子一言以为知，一言以为不知，言不可不愼也！夫子之不可及也，犹天之不可阶而升也。夫子之得邦家者，所谓『立之斯立，道之斯行，绥之斯来，动之斯和。其生也荣，其死也哀』。如之何其可及也？」
 
-Public domainPublic domainfalsefalse
-
-子张第十九  ◄论语
-
-尧曰第二十►  知道第二十二
-
-姊妹计划: 数据项
 
 注疏
 
@@ -2336,11 +2177,6 @@ Public domainPublic domainfalsefalse
 
 ↑ 传世本『贪』作『有司』二字，据侯乃峰《据新出楚简校读〈论语〉一则》改。
 
-Public domainPublic domainfalsefalse
-
-尧曰第二十  ◄论语
-
-知道第二十二►
 
 二十二之一
 
@@ -4419,4 +4255,3 @@ Public domainPublic domainfalsefalse
 # 校勘记
 
 ↑ 传世本『贪』作『有司』二字，据侯乃峰《据新出楚简校读〈论语〉一则》改。
-

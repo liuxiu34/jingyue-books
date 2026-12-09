@@ -1,14 +1,10 @@
 # 千字文
 
-#
-
-#
 
 千字文
 
 作者：周兴嗣　南朝梁
 
-姊妹计划: 百科·大典·吴典·粤典·图册分类·语录·数据项
 
 天地玄黄　宇宙洪荒
 
@@ -260,7 +256,6 @@
 
 谓语助者　焉哉乎也
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -271,7 +266,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-LiouxiaoZhxy 519RuanMidleadingPolyhedronFranklyzzmKc~zhwikisourceFince10086Shiuh bee魔琴CandalBotQuinlan718Horizon SunsetPentelandMartinKevinUpHopfLouis' Art StudioJc.Sun1998JasonckfungTunnelESONPhiLiPPedistTropicalkittyWihwangEdward55978597Hvn0413KotobaSukeSfnganLightful~2026-12760-76LonicearKc kennylauDhljckyFengliFanjiayiLeo768Acrux1119何谦羽An MacaneseR96340ShizhaoViztorDersonlwdDirrivalYiFeiBotRocket000JdxBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbenn
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

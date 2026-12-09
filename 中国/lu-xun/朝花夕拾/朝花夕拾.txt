@@ -1,16 +1,10 @@
 # 朝花夕拾
 
-#
-
-#
-
-←彷徨朝花夕拾
 
 作者：鲁迅
 
 1928年9月故事新编→
 
-姊妹计划: 百科·粤典·图册分类·数据项 鲁迅一九二六年所作回忆散文的结集，共十篇。前五篇写于北京，后五篇写于厦门。本书收录文章（除《小引》及《后记》外，惟此二文亦发表于《莽原》）最初以《旧事重提》为总题目陆续发表于《莽原》半月刊上。1928年9月初次结集出版。
 
 # 目录
 
@@ -126,7 +120,6 @@ B是从南京的李光明庄刻本上取来的，图画和A相同，而题字则
 
 一九二七年七月十一日，写完于广州东堤寓楼之西窗下。
 
-Public domainPublic domainfalsefalse
 
 「朝华夕拾」小引
 
@@ -138,7 +131,6 @@ Public domainPublic domainfalsefalse
 
 《朝花夕拾》和《莽原》
 
-姊妹计划: 数据项
 
 我常想在纷扰中寻出一点闲静来，然而委实不容易。目前是这么离奇，心里是这么芜杂。一个人做到只剩了囘忆的时候，生涯大概总要算是无聊了罢，但有时竟会连囘忆也没有。中国的做文章有轨范，世事也仍然是螺旋。前几天我离开中山大学的时候，便想起四个月以前的离开厦门大学；听到飞机在头上鸣叫，竟记得了一年前在北京城上日日旋绕的飞机。我那时还做了一篇短文，叫做《一觉》。现在是，连这「一觉」也没有了。
 
@@ -152,15 +144,11 @@ Public domainPublic domainfalsefalse
 
 一九二七年五月一日，鲁迅于广州白云楼记。一作「五月一日，广州。」
 
-Public domainPublic domainfalsefalse
-
-←狗·猫·鼠阿长与《山海经》
 
 作者：鲁迅二十四孝图→
 
 《朝花夕拾》
 
-姊妹计划: 数据项
 
 长妈妈，已经说过，是一个一向带领著我的女工，说得阔气一点，就是我的保姆。我的母亲和许多别的人都这样称呼她，似乎略带些客气的意思。只有祖母叫她阿长。我平时叫她“阿妈”，连“长”字也不带；但到憎恶她的时候，——例如知道了谋死我那隐鼠的却是她的时候，就叫她阿长。
 
@@ -226,15 +214,11 @@ Public domainPublic domainfalsefalse
 
 三月十日。
 
-Public domainPublic domainfalsefalse
-
-←阿长与《山海经》二十四孝图
 
 作者：鲁迅五猖会→
 
 《朝花夕拾》
 
-姊妹计划: 数据项
 
 我总要上下四方寻求，得到一种最黑，最黑，最黑的咒文，先来诅咒一切反对白话，妨害白话者。即使人死了真有灵魂，因这最恶的心，应该堕入地狱，也将决不改悔，总要先来诅咒一切反对白话，妨害白话者。
 
@@ -276,15 +260,11 @@ Public domainPublic domainfalsefalse
 
 五月十日。
 
-Public domainPublic domainfalsefalse
-
-←二十四孝图五猖会
 
 作者：鲁迅无常→
 
 《朝花夕拾》
 
-姊妹计划: 数据项
 
 孩子们所盼望的，过年过节之外，大概要数迎神赛会的时候了。但我家的所在很偏僻，待到赛会的行列经过时，一定已在下午，仪仗之类，也减而又减，所剩的极其寥寥。往往伸著颈子等候多时，却只见十几个人擡著一个金脸或蓝脸红脸的神像匆匆地跑过去。于是，完了。
 
@@ -336,15 +316,11 @@ Public domainPublic domainfalsefalse
 
 五月二十五日。
 
-Public domainPublic domainfalsefalse
-
-←无常从百草园到三味书屋
 
 作者：鲁迅父亲的病→
 
 《朝花夕拾》
 
-姊妹计划: 百科·数据项
 
 我家的后面有一个很大的园，相传叫作百草园。现在是早已并屋子一起卖给朱文公的子孙了，连那最末次的相见也已经隔了七八年，其中似乎确凿只有一些野草；但那时却是我的乐园。
 
@@ -396,15 +372,11 @@ Public domainPublic domainfalsefalse
 
 九月十八日。
 
-Public domainPublic domainfalsefalse
-
-←琐记藤野先生
 
 作者：鲁迅范爱农→
 
 《朝花夕拾》
 
-姊妹计划: 百科·数据项
 
 东京也无非是这样。上野的樱花烂熳的时节，望去确也像绯红的轻云，但花下也缺不了成群结队的“清国留学生”的速成班，头顶上盘著大辫子，顶得学生制帽的顶上高高耸起，形成一座富士山。也有解散辫子，盘得平的，除下帽来，油光可鉴，宛如小姑娘的发髻一般，还要将脖子扭几扭。实在标致极了。
 
@@ -484,9 +456,6 @@ Public domainPublic domainfalsefalse
 
 十月十二日。
 
-Public domainPublic domainfalsefalse
-
-←藤野先生范爱农
 
 作者：鲁迅
 
@@ -496,7 +465,6 @@ Public domainPublic domainfalsefalse
 
 《朝花夕拾》和《莽原》
 
-姊妹计划: 数据项
 
 在东京的客店里，我们大抵一起来就看报。学生所看的多是《朝日新闻》和《读卖新闻》，专爱打听社会上琐事的就看《二六新闻》。一天早晨，辟头就看见一条从中国来的电报，大概是：——
 
@@ -610,9 +578,6 @@ Public domainPublic domainfalsefalse
 
 十一月十八日。
 
-Public domainPublic domainfalsefalse
-
-←范爱农「朝花夕拾」后记
 
 作者：鲁迅
 
@@ -622,7 +587,6 @@ Public domainPublic domainfalsefalse
 
 《朝花夕拾》和《莽原》
 
-姊妹计划: 数据项
 
 我在第三篇讲《二十四孝》的开头，说北京恐吓小孩的「马虎子」应作「麻胡子」，是指麻叔谋，而且以他为胡人。现在知道是错了，「胡」应作「祜」，是叔谋之名，见唐人李济翁做的《资暇集》卷下，题云《非麻胡》。原文如次：
 
@@ -718,7 +682,6 @@ B是从南京的李光明庄刻本上取来的，图画和A相同，而题字则
 
 一九二七年七月十一日，写完于广州东堤寓楼之西窗下。
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -729,7 +692,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-银色雪莉VipuserShizhaoWmrwiki鸟甲TunnelESONHamhamScottYuan09RuanLiouxiaoWalker114514秋霖骤雨Thering29JianghanshuaigeHuerdadaItsmineCekuCuikaicnDongping1996Wyf01MydjsoundChoiheiZhonghxKcx36BlahhmoshWmr89502270ShujenchangDjx333SgsgZy26全无尊严先生Nowhere14维基小霸王Zhxy 519MidleadingTigerzengMspreilsCNKorrigiert~zhwikisourceKen418KobatttLiehfLcyanstarsWebridgeGlenwitheringtonChong Yi LamQiyue2001Rocket000JdxBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbenn
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

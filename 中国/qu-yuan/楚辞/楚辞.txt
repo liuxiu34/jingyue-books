@@ -1,14 +1,10 @@
 # 楚辞
 
-#
-
-#
 
 楚辞
 
 辑者：刘向
 
-姊妹计划: 百科·吴典·粤典·图册分类·语录·数据项
 
 # 目录
 
@@ -18,9 +14,6 @@
 
 楚辞章句楚辞补注楚辞集注屈原赋注
 
-Public domainPublic domainfalsefalse
-
-←九章远游
 
 楚辞卷第五
 
@@ -28,7 +21,6 @@ Public domainPublic domainfalsefalse
 
 《楚辞》
 
-《远游》者，屈原之所作也。屈原履方直之行，不容于世。上为谗佞所谮毁，下为俗人所困极，章皇山泽，无所告诉。乃深惟元一，修执恬漠。思欲济世，则意中愤然，文采铺发，遂叙妙思，托配仙人，与俱游戏，周历天地，无所不到。然犹怀念楚国，思慕旧故，忠信之笃，仁义之厚也。是以君子珍重其志，而玮其辞焉。姊妹计划: 百科·数据项
 
 悲时俗之迫阨兮，愿轻举而远游。质菲薄而无因兮，焉托乘而上浮？遭沈浊而污秽兮，独郁结其谁语！夜耿耿而不寐兮，魂焭焭而至曙。
 
@@ -48,7 +40,6 @@ Public domainPublic domainfalsefalse
 
 览方外之荒忽兮，沛罔象而自浮。祝融戒而还衡兮，腾告鸾鸟迎宓妃。张咸池奏承云兮，二女御九韶歌。使湘灵鼓瑟兮，令海若舞冯夷。玄螭虫象并出进兮，形蟉虬而逶蛇。雌蜺便娟㠯增挠兮，鸾鸟轩翥而翔飞。音乐博衍无终极兮，焉乃逝以俳佪。舒并节以驰骛兮，逴绝垠乎寒门。轶迅风于清源兮，从颛顼乎增冰。历玄冥以邪径兮，乘间维以反顾。召黔嬴而见之兮，为余先乎平路。经营四荒兮，周流六漠。上至列𡙇兮，降望大壑。下峥嵘而无地兮，上寥廓而无天。视儵忽而无见兮，听惝怳而无闻。超无为以至清兮，与泰初而为邻。
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -59,7 +50,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-RuanFranklyzzmAminor1TunnelESON鸟甲HellWKHorizon SunsetRenamed user 516f0fe9f52a063adf092f3e11566949InteloutsideStabsnowMidleadingZhxy 519损斋HappyMidnightXybShizhaoDiderotTonync~zhwikisourceRocket000JdxFleshgrinderBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbennVanished user 24kwjf10h32h
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

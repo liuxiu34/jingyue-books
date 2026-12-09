@@ -1,14 +1,10 @@
 # 增广贤文
 
-#
-
-#
 
 增广昔时贤文
 
 佚名
 
-姊妹计划: 百科·大典·粤典·语录·数据项
 
 # 上集
 
@@ -1518,7 +1514,6 @@
 
 勤奋读，苦奋，走遍天涯如刃。
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -1531,5 +1526,3 @@ Wikisource is constantly looking for new members. During the realization of this
 The following users contributed to this book:
 
 MidleadingRocket000JdxFleshgrinderBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbennVanished user 24kwjf10h32h
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

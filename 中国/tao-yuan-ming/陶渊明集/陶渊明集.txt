@@ -1,14 +1,10 @@
 # 陶渊明集
 
-#
-
-#
 
 陶渊明集
 
 作者：陶渊明　晋
 
-姊妹计划: 百科·图册分类·数据项 晋陶潜撰。案北齐阳休之序录潜集行世凡三本。一本八卷，无序。一本六卷，有序目，而编比颠乱，兼复阙少。一本为萧统所撰〈【案古人编录之书亦谓之撰，故《文选》旧本皆题梁昭明太子撰，而徐陵《玉台新咏·序》亦称撰录艳歌凡为十卷。休之称潜集为统撰，盖沿当日之称，今亦仍其旧文】〉，亦八卷，而少《五孝传》及《四八目》。《四八目》即《圣贤群辅录》也。休之参合三本，定为十卷，已非昭明之旧。又宋庠《私记》称《隋·经籍志》潜集九卷，又云梁有五卷，录一卷。《唐志》作五卷。庠时所行，一为萧统八卷本，以文列诗前。一为阳休之十卷本。其他又数十本，终不知何者为是。晚乃得江左旧本，次第最为伦贯。
 
 今世所行，即庠称江左本也。然昭明太子去潜世近，已不见《五孝传》、《四八目》，不以入集，阳休之何出续得？且《五孝传》及《四八目》所引《尚书》自相矛盾，决不出于一手，当必依托之文，休之误信而增之。以后诸本，虽卷帙多少，次第先后，各有不同，其窜入伪作，则同一辙，实自休之所编始。庠《私记》但疑《八儒》、《三墨》二条之误，亦考之不审矣。今《四八目》巳经睿鉴指示，灼知其赝，别著录于子部类书而详辩之。其《五孝传》文义庸浅，决非潜作。既与《四八目》一时同出，其赝亦不待言。今并删除。惟编潜诗文仍从昭明太子为八卷。虽梁时旧第今不可考，而黜伪存真，庶几犹为近古焉。
 
@@ -68,7 +64,6 @@
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 停云
 
@@ -276,13 +271,11 @@
 
 晨风清兴，好音时交。矰缴奚施，已卷安劳？
 
-Public domainPublic domainfalsefalse
 
 陶渊明集
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 形影神
 
@@ -822,7 +815,6 @@ Public domainPublic domainfalsefalse
 
 迟迟将回步，恻恻悲襟盈。
 
-Public domainPublic domainfalsefalse
 
 ↑ 曾本云，一作树木残根株。
 
@@ -830,7 +822,6 @@ Public domainPublic domainfalsefalse
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 始作镇军参军经曲阿
 
@@ -1452,13 +1443,11 @@ Public domainPublic domainfalsefalse
 
 未能明多少，章山有奇歌。
 
-Public domainPublic domainfalsefalse
 
 陶渊明集
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 拟古
 
@@ -2162,13 +2151,11 @@ Public domainPublic domainfalsefalse
 
 思绝庆未看，徒使生迷惑。（渊明）
 
-Public domainPublic domainfalsefalse
 
 陶渊明集
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 感士不遇赋（并序）
 
@@ -2262,7 +2249,6 @@ Public domainPublic domainfalsefalse
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 桃花源记
 
@@ -2404,7 +2390,6 @@ Public domainPublic domainfalsefalse
 
 远哉长公，萧然何事？世路多端，皆为我异。敛辔朅来，独养其志。寝迹穷年，谁知斯意？
 
-Public domainPublic domainfalsefalse
 
 ↑ 《艺文类聚》无此二字，亦通↑ 《艺文类聚》「夹」下有「两」字↑ 以上十四字艺文类聚作：桃花林夹两岸，数百步无雑木。↑ 另有断句：忽逢桃花林，夹岸数百步中无杂树↑ 自「土地平旷」至「鸡犬相闻」：《艺文类聚》作「邑室连接，鸡犬相闻」，《太平御览》作「邑屋连接，鸡犬相闻」↑ 自「其中往来种作」至「并怡然自乐」：《艺文类聚》作「男女被发，怡然并足」，《太平御览》仅「男女衣著悉如外人」一句。
 
@@ -2420,7 +2405,6 @@ Public domainPublic domainfalsefalse
 
 作者：陶渊明　晋
 
-姊妹计划: 数据项
 
 # 与子俨等疏
 
@@ -2460,7 +2444,6 @@ Public domainPublic domainfalsefalse
 
 窅窅我行，萧萧墓门。奢侈宋臣，俭笑王孙。廓兮已灭，慨焉已遐，不封不树，日月遂过。匪贵前誉，孰重后歌。人生实难，死如之何！呜呼哀哉！
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -2471,7 +2454,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-WmrwikiShiuh beePoldavianMochida204TongcyDaiRabbitpot.rplNemoKoo仅仅修补GhrenSinthytaMidleadingRepeatHjuang007KingsmileTunnelESONS M LeeRocket000JdxFleshgrinderBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbennVanished user 24kwjf10h32h
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium

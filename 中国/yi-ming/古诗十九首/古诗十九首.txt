@@ -1,14 +1,10 @@
 # 古诗十九首
 
-#
-
-#
 
 古诗十九首
 
 《古诗源》
 
-《昭明文选·卷二十九》版本姊妹计划: 百科·粤典·数据项
 
 行行重行行·之一行行重行行　　与君生别离
 
@@ -266,7 +262,6 @@
 
 ↑ 《昭明文选》作「鸣鹤」，《玉台新咏》作「鸿鹄」
 
-Public domainPublic domainfalsefalse
 
 # About this digital edition
 
@@ -277,7 +272,3 @@ We distribute our books for free, starting from works not copyrighted or publish
 Wikisource is constantly looking for new members. During the realization of this book, it's possible that we made some errors. You can report them at this page[4].
 
 The following users contributed to this book:
-
-ShizhaoPolyhedron霍枯燥~zhwikisourceSamwingkitGreat BrightstarMidleadingRuanTunnelESONViztorNjzjzMdsShakil晞世道明Zhxy 519FuguMinoraxRocket000JdxNkDieBucheCrtNickshanksAlvesgasparBoris23KABALINIBromsklossTene~commonswikiAzaTothBender235PatríciaRDbenbenn
-
-↑ https://wikisource.org↑ https://www.creativecommons.org/licenses/by-sa/3.0↑ https://www.gnu.org/copyleft/fdl.html↑ https://wikisource.org/wiki/Wikisource:Scriptorium
