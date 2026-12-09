@@ -1,13 +1,6 @@
-Produced by Beginners Projects, Anne Reshnyk
-and the Online Distributed Proofreading Team
-
-
-
-
 THE GODS OF PEGANA
 
 LORD DUNSANY
-
 
 
 CONTENTS
@@ -80,7 +73,6 @@ The River
 The Bird of Doom and THE END
 
 
-
 PREFACE
 
 
@@ -91,7 +83,6 @@ I have won the cast and the Game is to be Mine." Who it was that
 won the cast, and whether it was Fate or whether Chance that went
 through the mists before THE BEGINNING to MANA-YOOD-SUSHAI--_none
 knoweth._
-
 
 
 INTRODUCTION
@@ -117,7 +108,6 @@ whom he hath made.
 
 And the gods and the worlds shall depart, and there shall be only
 MANA-YOOD-SUSHAI.
-
 
 
 OF SKARL THE DRUMMER
@@ -158,7 +148,6 @@ is over.
 There may arise some other god whom Skarl may serve, or it may be
 that he shall perish; but to Skarl it shall matter not, for he shall
 have done the work of Skarl.
-
 
 
 OF THE MAKING OF THE WORLDS
@@ -224,7 +213,6 @@ hand according to his sign.
 And Earth was.
 
 
-
 OF THE GAME OF THE GODS
 
 
@@ -280,7 +268,6 @@ his mouth.
 And there was no longer silence in Pegana or the Worlds.
 
 
-
 THE CHAUNT OF THE GODS
 
 
@@ -303,7 +290,6 @@ playing with Worlds and Suns, We will hastily put them behind us,
 and there shall be Worlds no more."
 
 
-
 THE SAYINGS OF KIB
 
 (Sender of Life in all the Worlds)
@@ -323,7 +309,6 @@ Kib said: "It will be lonely for MANA-YOOD-SUSHAI."
 
 Because this is written, believe! For is it not written, or are
 you greater than Kib? Kib is Kib.
-
 
 
 CONCERNING SISH
@@ -392,7 +377,6 @@ Time is the hound of the gods; but it hath been said of old that
 he will one day turn upon his masters, and seek to slay the gods,
 excepting only MANA-YOOD-SUSHAI, whose dreams are the gods
 themselves--dreamed long ago.
-
 
 
 THE SAYINGS OF SLID
@@ -480,7 +464,6 @@ chaunt of Slid, even as will at the Last gather all the Lives of
 the People about the feet of MANA-YOOD-SUSHAI.
 
 
-
 THE DEEDS OF MUNG
 
 (Lord of all Deaths between Pegana and the Rim)
@@ -545,7 +528,6 @@ shall go the way of thine." And the man beheld Mung making the
 sign of Mung before his eyes, which beheld things no more.
 
 
-
 THE CHAUNT OF THE PRIESTS
 
 
@@ -581,7 +563,6 @@ This is the chaunt of the Priests.
 The chaunt of the Priests of Mung.
 
 This is the chaunt of the Priests.
-
 
 
 THE SAYINGS OF LIMPANG-TUNG
@@ -666,7 +647,6 @@ minstrels sleep and mirth and melody have sunk to rest, Limpang-Tung
 goeth back again to his mountain land.
 
 
-
 OF YOHARNETH-LAHAI
 
 (The God of Little Dreams and Fancies)
@@ -696,7 +676,6 @@ the Things that are done in the Day be real, or the Things that
 are done in the Day be false and the dreams and the fancies of
 Yoharneth-Lahai be true, none knoweth saving only MANA-YOOD-SUSHAI,
 who hath not spoken.
-
 
 
 OF ROON, THE GOD OF GOING, AND THE THOUSAND HOME GODS
@@ -825,7 +804,6 @@ Wohoon. And there arise the sounds of voices and the stirring of
 leaves.
 
 
-
 THE REVOLT OF THE HOME GODS
 
 
@@ -917,7 +895,6 @@ with fishes and frogs, but never essayed to play it any more with
 men, as do the gods of Pegana.
 
 
-
 OF DOROZHAND
 
 (Whose Eyes Regard The End)
@@ -994,7 +971,6 @@ he be a harsh or merciful god. It may be that he shall have mercy,
 and that these things shall be.
 
 
-
 THE EYE IN THE WASTE
 
 
@@ -1055,7 +1031,6 @@ city where the caravans end.
 All this the camel drivers tell when the caravans come in from
 Bodrahan; but who shall credit tales that camel drivers have heard
 from aged men in so remote a city?
-
 
 
 OF THE THING THAT IS NEITHER GOD NOR BEAST
@@ -1168,7 +1143,6 @@ until he come to the words: _Mai Doon Izahn_, which means The
 End For Ever, and book and gods and worlds shall be no more.
 
 
-
 YONATH THE PROPHET
 
 
@@ -1230,7 +1204,6 @@ Seek not to know.
 These be the Words of Yonath.
 
 
-
 YUG THE PROPHET
 
 
@@ -1253,7 +1226,6 @@ One day Yug saw Mung behind the hills making the sign of Mung. And
 Yug was Yug no more.
 
 
-
 ALHIRETH-HOTEP THE PROPHET
 
 
@@ -1272,7 +1244,6 @@ All Things, for he hath spoken with Mung."
 And Mung stepped from behind him, making the sign of Mung, saying:
 "Knowest thou All Things, then, Alhireth-Hotep?" And Alhireth-Hotep
 became among the Things that Were.
-
 
 
 KABOK THE PROPHET
@@ -1347,7 +1318,6 @@ And the fears of Kabok had rest from troubling Kabok any more, for
 they and he were among accomplished things.
 
 
-
 OF THE CALAMITY THAT BEFEL YUN-ILARA BY THE SEA, AND OF THE
 BUILDING OF THE TOWER OF THE ENDING OF DAYS
 
@@ -1417,7 +1387,6 @@ Still from a heap of bones that are Yun-Ilara still, lying about
 the ruined base of the tower that once he builded, goes up a
 shrill voice with the wind crying out for the mercy of Mung, if
 any such there be.
-
 
 
 OF HOW THE GODS WHELMED SIDITH
@@ -1516,7 +1485,6 @@ Such as now speak of Sidith tell of a fierce and potent tribe
 that smote away a people in a valley enfeebled by pestilence,
 where stood a temple to "All the gods save One" in which was no
 high priest.
-
 
 
 OF HOW IMBAUN BECAME HIGH PROPHET IN ARADEC OF ALL
@@ -1637,7 +1605,6 @@ beheld THE END that a man should never behold it or know the doom
 of the gods. This They have hidden."
 
 
-
 OF HOW IMBAUN MET ZODRAK
 
 
@@ -1728,7 +1695,6 @@ as drifted sand, because thou biddest me, I, a man, forgive thee.'
 
 "And he answered: 'I was but a shepherd, and I could not know.'
 Then he was gone."
-
 
 
 PEGANA
@@ -1853,7 +1819,6 @@ Pegana's mountains, upon which sit the gods: 'Thine Enemies Are
 Forgiven."'
 
 
-
 THE SAYINGS OF IMBAUN
 
 
@@ -1927,7 +1892,6 @@ he not again behold the gardens of his youth? Or does he set to
 end?"
 
 
-
 OF HOW IMBAUN SPAKE OF DEATH TO THE KING
 
 
@@ -1959,7 +1923,6 @@ Then guards led the prophet away.
 
 And there arose prophets in Aradec who spake not of death to
 Kings.
-
 
 
 OF OOD
@@ -1994,7 +1957,6 @@ mountains. But for certain hidden reasons it were better for thee
 to go by the peaks and snow, even though thou shouldst perish by
 the way, that thou shouldst seek to come to the house of Ood by
 the smooth, straight road.
-
 
 
 THE RIVER
@@ -2076,7 +2038,6 @@ bay their old hound Time, that shall seek to rend his masters; while
 MANA-YOOD-SUSHAI shall think some other plan concerning gods and worlds.
 
 
-
 THE BIRD OF DOOM AND THE END
 
 
@@ -2130,10 +2091,3 @@ the passing lives.
 But far away from Pegana shall go the galleons of gold that bear
 the gods away, upon whose faces shall be utter calm, because They
 are the gods knowing that it is THE END.
-
-
-
-
-
-End of the Project Gutenberg EBook of The Gods of Pegana
-by Lord Dunsany [Edward J. M. D. Plunkett]

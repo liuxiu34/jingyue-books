@@ -1,275 +1,5 @@
-The Project Gutenberg Etext of A Strange Disappearance, by Green
-
-
-Copyright laws are changing all over the world, be sure to check
-the copyright laws for your country before posting these files!!
-
-Please take a look at the important information in this header.
-We encourage you to keep this file on your own disk, keeping an
-electronic path open for the next readers.  Do not remove this.
-
-
-**Welcome To The World of Free Plain Vanilla Electronic Texts**
-
-**Etexts Readable By Both Humans and By Computers, Since 1971**
-
-*These Etexts Prepared By Hundreds of Volunteers and Donations*
-
-Information on contacting Project Gutenberg to get Etexts, and
-further information is included below.  We need your donations.
-
-
-A Strange Disappearance
-
-by Anna Katharine Green
-
-January, 1998  [Etext #1167]
-
-
-The Project Gutenberg Etext of A Strange Disappearance, by Green
-******This file should be named sdsph10.txt or sdsph10.zip******
-
-Corrected EDITIONS of our etexts get a new NUMBER, sdspp11.txt.
-VERSIONS based on separate sources get new LETTER, sdsph10a.txt.
-
-
-This etext was prepared by Lisa Bennett (faren451@ix.netcom.com).
-
-
-Project Gutenberg Etexts are usually created from multiple editions,
-all of which are in the Public Domain in the United States, unless a
-copyright notice is included.  Therefore, we do NOT keep these books
-in compliance with any particular paper edition, usually otherwise.
-
-
-We are now trying to release all our books one month in advance
-of the official release dates, for time for better editing.
-
-Please note:  neither this list nor its contents are final till
-midnight of the last day of the month of any such announcement.
-The official release date of all Project Gutenberg Etexts is at
-Midnight, Central Time, of the last day of the stated month.  A
-preliminary version may often be posted for suggestion, comment
-and editing by those who wish to do so.  To be sure you have an
-up to date first edition [xxxxx10x.xxx] please check file sizes
-in the first week of the next month.  Since our ftp program has
-a bug in it that scrambles the date [tried to fix and failed] a
-look at the file size will have to do, but we will try to see a
-new copy has at least one byte more or less.
-
-
-Information about Project Gutenberg (one page)
-
-We produce about two million dollars for each hour we work.  The
-fifty hours is one conservative estimate for how long it we take
-to get any etext selected, entered, proofread, edited, copyright
-searched and analyzed, the copyright letters written, etc.  This
-projected audience is one hundred million readers.  If our value
-per text is nominally estimated at one dollar then we produce $2
-million dollars per hour this year as we release thirty-two text
-files per month, or 384 more Etexts in 1997 for a total of 1000+
-If these reach just 10% of the computerized population, then the
-total should reach over 100 billion Etexts given away.
-
-The Goal of Project Gutenberg is to Give Away One Trillion Etext
-Files by the December 31, 2001.  [10,000 x 100,000,000=Trillion]
-This is ten thousand titles each to one hundred million readers,
-which is only 10% of the present number of computer users.  2001
-should have at least twice as many computer users as that, so it
-will require us reaching less than 5% of the users in 2001.
-
-
-We need your donations more than ever!
-
-
-All donations should be made to "Project Gutenberg/CMU": and are
-tax deductible to the extent allowable by law.  (CMU = Carnegie-
-Mellon University).
-
-For these and other matters, please mail to:
-
-Project Gutenberg
-P. O. Box  2782
-Champaign, IL 61825
-
-When all other email fails try our Executive Director:
-Michael S. Hart <hart@pobox.com>
-
-We would prefer to send you this information by email
-(Internet, Bitnet, Compuserve, ATTMAIL or MCImail).
-
-******
-If you have an FTP program (or emulator), please
-FTP directly to the Project Gutenberg archives:
-[Mac users, do NOT point and click. . .type]
-
-ftp uiarchive.cso.uiuc.edu
-login:  anonymous
-password:  your@login
-cd etext/etext90 through /etext96
-or cd etext/articles [get suggest gut for more information]
-dir [to see files]
-get or mget [to get files. . .set bin for zip files]
-GET INDEX?00.GUT
-for a list of books
-and
-GET NEW GUT for general information
-and
-MGET GUT* for newsletters.
-
-**Information prepared by the Project Gutenberg legal advisor**
-(Three Pages)
-
-
-***START**THE SMALL PRINT!**FOR PUBLIC DOMAIN ETEXTS**START***
-Why is this "Small Print!" statement here?  You know: lawyers.
-They tell us you might sue us if there is something wrong with
-your copy of this etext, even if you got it for free from
-someone other than us, and even if what's wrong is not our
-fault.  So, among other things, this "Small Print!" statement
-disclaims most of our liability to you.  It also tells you how
-you can distribute copies of this etext if you want to.
-
-*BEFORE!* YOU USE OR READ THIS ETEXT
-By using or reading any part of this PROJECT GUTENBERG-tm
-etext, you indicate that you understand, agree to and accept
-this "Small Print!" statement.  If you do not, you can receive
-a refund of the money (if any) you paid for this etext by
-sending a request within 30 days of receiving it to the person
-you got it from.  If you received this etext on a physical
-medium (such as a disk), you must return it with your request.
-
-ABOUT PROJECT GUTENBERG-TM ETEXTS
-This PROJECT GUTENBERG-tm etext, like most PROJECT GUTENBERG-
-tm etexts, is a "public domain" work distributed by Professor
-Michael S. Hart through the Project Gutenberg Association at
-Carnegie-Mellon University (the "Project").  Among other
-things, this means that no one owns a United States copyright
-on or for this work, so the Project (and you!) can copy and
-distribute it in the United States without permission and
-without paying copyright royalties.  Special rules, set forth
-below, apply if you wish to copy and distribute this etext
-under the Project's "PROJECT GUTENBERG" trademark.
-
-To create these etexts, the Project expends considerable
-efforts to identify, transcribe and proofread public domain
-works.  Despite these efforts, the Project's etexts and any
-medium they may be on may contain "Defects".  Among other
-things, Defects may take the form of incomplete, inaccurate or
-corrupt data, transcription errors, a copyright or other
-intellectual property infringement, a defective or damaged
-disk or other etext medium, a computer virus, or computer
-codes that damage or cannot be read by your equipment.
-
-LIMITED WARRANTY; DISCLAIMER OF DAMAGES
-But for the "Right of Replacement or Refund" described below,
-[1] the Project (and any other party you may receive this
-etext from as a PROJECT GUTENBERG-tm etext) disclaims all
-liability to you for damages, costs and expenses, including
-legal fees, and [2] YOU HAVE NO REMEDIES FOR NEGLIGENCE OR
-UNDER STRICT LIABILITY, OR FOR BREACH OF WARRANTY OR CONTRACT,
-INCLUDING BUT NOT LIMITED TO INDIRECT, CONSEQUENTIAL, PUNITIVE
-OR INCIDENTAL DAMAGES, EVEN IF YOU GIVE NOTICE OF THE
-POSSIBILITY OF SUCH DAMAGES.
-
-If you discover a Defect in this etext within 90 days of
-receiving it, you can receive a refund of the money (if any)
-you paid for it by sending an explanatory note within that
-time to the person you received it from.  If you received it
-on a physical medium, you must return it with your note, and
-such person may choose to alternatively give you a replacement
-copy.  If you received it electronically, such person may
-choose to alternatively give you a second opportunity to
-receive it electronically.
-
-THIS ETEXT IS OTHERWISE PROVIDED TO YOU "AS-IS".  NO OTHER
-WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, ARE MADE TO YOU AS
-TO THE ETEXT OR ANY MEDIUM IT MAY BE ON, INCLUDING BUT NOT
-LIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A
-PARTICULAR PURPOSE.
-
-Some states do not allow disclaimers of implied warranties or
-the exclusion or limitation of consequential damages, so the
-above disclaimers and exclusions may not apply to you, and you
-may have other legal rights.
-
-INDEMNITY
-You will indemnify and hold the Project, its directors,
-officers, members and agents harmless from all liability, cost
-and expense, including legal fees, that arise directly or
-indirectly from any of the following that you do or cause:
-[1] distribution of this etext, [2] alteration, modification,
-or addition to the etext, or [3] any Defect.
-
-DISTRIBUTION UNDER "PROJECT GUTENBERG-tm"
-You may distribute copies of this etext electronically, or by
-disk, book or any other medium if you either delete this
-"Small Print!" and all other references to Project Gutenberg,
-or:
-
-[1]  Only give exact copies of it.  Among other things, this
-     requires that you do not remove, alter or modify the
-     etext or this "small print!" statement.  You may however,
-     if you wish, distribute this etext in machine readable
-     binary, compressed, mark-up, or proprietary form,
-     including any form resulting from conversion by word pro-
-     cessing or hypertext software, but only so long as
-     *EITHER*:
-
-     [*]  The etext, when displayed, is clearly readable, and
-          does *not* contain characters other than those
-          intended by the author of the work, although tilde
-          (~), asterisk (*) and underline (_) characters may
-          be used to convey punctuation intended by the
-          author, and additional characters may be used to
-          indicate hypertext links; OR
-
-     [*]  The etext may be readily converted by the reader at
-          no expense into plain ASCII, EBCDIC or equivalent
-          form by the program that displays the etext (as is
-          the case, for instance, with most word processors);
-          OR
-
-     [*]  You provide, or agree to also provide on request at
-          no additional cost, fee or expense, a copy of the
-          etext in its original plain ASCII form (or in EBCDIC
-          or other equivalent proprietary form).
-
-[2]  Honor the etext refund and replacement provisions of this
-     "Small Print!" statement.
-
-[3]  Pay a trademark license fee to the Project of 20% of the
-     net profits you derive calculated using the method you
-     already use to calculate your applicable taxes.  If you
-     don't derive profits, no royalty is due.  Royalties are
-     payable to "Project Gutenberg Association/Carnegie-Mellon
-     University" within the 60 days following each
-     date you prepare (or were legally required to prepare)
-     your annual (or equivalent periodic) tax return.
-
-WHAT IF YOU *WANT* TO SEND MONEY EVEN IF YOU DON'T HAVE TO?
-The Project gratefully accepts contributions in money, time,
-scanning machines, OCR software, public domain etexts, royalty
-free copyright licenses, and every other sort of contribution
-you can think of.  Money should be paid to "Project Gutenberg
-Association / Carnegie-Mellon University".
-
-*END*THE SMALL PRINT! FOR PUBLIC DOMAIN ETEXTS*Ver.04.29.93*END*
-
-
-
-
-
-This etext was prepared by Lisa Bennett (faren451@ix.netcom.com).
-
-
-
-
-
 A STRANGE DISAPPEARANCE
 By Anna Katharine Green
-
-
 
 
  A STRANGE DISAPPEARANCE
@@ -277,7 +7,6 @@ By Anna Katharine Green
  BY
 
  ANNA KATHARINE GREEN
-
 
 
  OTHER BOOKS BY THIS AUTHOR
@@ -292,7 +21,6 @@ By Anna Katharine Green
  Cynthia Wakeham's Money             Risifi's Daughter. A Drama
  Marked "Personal"                   The Golden Slipper
  To the Minute
-
 
 
  CONTENTS
@@ -319,10 +47,7 @@ By Anna Katharine Green
  CHAPTER XX      THE BOND THAT UNITES
 
 
-
-
  A STRANGE DISAPPEARANCE
-
 
 
 CHAPTER I
@@ -572,7 +297,6 @@ stairs; he won't notice, or if he does will not ask any questions."
 And having by this time reached the basement door, she took out a key
 from her pocket and inserting it in the lock, at once admitted us
 into the dwelling.
-
 
 
 CHAPTER II
@@ -974,7 +698,6 @@ And ignoring my presence with all the egotism of extreme agitation,
 she hurried past me to the room above, where I speedily joined her.
 
 
-
 CHAPTER III
 
 
@@ -1238,7 +961,6 @@ minute a description as possible of the clothing worn by the girl the
 night before, we left the house.
 
 
-
 CHAPTER IV
 
 THOMPSON'S STORY
@@ -1412,7 +1134,6 @@ something in the shape of a clue; but upon resorting to Mr. Gryce with
 my information, he shook his head with a short laugh and told me I
 would have to dive deeper than that if I wanted to fish up the truth
 lying at the bottom of this well.
-
 
 
 CHAPTER V
@@ -1663,7 +1384,6 @@ another moment he had bowed and gone, and she had returned to her
 crowd of adoring sycophants.
 
 
-
 CHAPTER VI
 
 A BIT OF CALICO
@@ -1878,7 +1598,6 @@ this time, he had the remotest idea that he was either watched or
 followed; an ignorance of the truth which I took care to preserve by
 taking my seat in a different car from him and not showing myself
 again during the whole ride from New York to Putney.
-
 
 
 CHAPTER VII
@@ -2330,7 +2049,6 @@ with orders to procure the arrest of the two notable villains
 wherever found.
 
 
-
 CHAPTER VIII
 
 A WORD OVERHEARD
@@ -2578,7 +2296,6 @@ Her brows knitted and she turned away. "I do not want it;" said she,
 I took up the placque and left the room.
 
 
-
 CHAPTER IX
 
 A FEW GOLDEN HAIRS
@@ -2700,7 +2417,6 @@ there with several long golden hairs tangled in it, be very sure
 before you draw any definite conclusions, that your Fannys know what
 they are talking about when they declare the girl who used that comb
 had black hair on her head."
-
 
 
 CHAPTER X
@@ -3184,7 +2900,6 @@ to take anyone into my confidence, affairs have gone too far for me
 to hope any longer to preserve secrecy as to my private concerns."
 
 
-
 CHAPTER XI
 
 LUTTRA
@@ -3651,7 +3366,6 @@ shoulder.
 "'I will give it to you on my return,' said the girl.
 
 
-
 CHAPTER XII
 
 A WOMAN'S LOVE
@@ -4093,7 +3807,6 @@ and looking up I saw Mrs. Daniels glide into the room.
 "'Mrs. Blake has gone, sir, I could not keep her.'
 
 
-
 CHAPTER XIII
 
 A MAN'S HEART
@@ -4292,7 +4005,6 @@ the question that now assails us is set at rest. Mrs. Daniels must--"
 But at that moment the door opened and Mrs. Daniels came in.
 
 
-
 CHAPTER XIV
 
 MRS. DANIELS
@@ -4397,7 +4109,6 @@ that from the moment we left Mr. Blake's house, the capture of that
 brace of thieves became the leading purpose of our two lives?
 
 
-
 CHAPTER XV
 
 A CONFAB
@@ -4487,7 +4198,6 @@ justifies any amount of labor that can be spent upon this matter."
 "And you," I asked.
 
 "Will do my part when you have done yours."
-
 
 
 CHAPTER XVI
@@ -4891,7 +4601,6 @@ I gave her a pat on the chin scarcely consistent with my aged and
 tottering mien and proceeded to shamble painfully to my room.
 
 
-
 CHAPTER XVII
 
 THE CAPTURE
@@ -5162,7 +4871,6 @@ allow this mishap to greatly trouble me, unpleasant as it was at the
 time, but, as soon as ever I could do so, rose from the floor and
 throwing off my strange habiliments, proceeded to finish up to my
 satisfaction, the work already so successfully begun.
-
 
 
 CHAPTER XVIII
@@ -5476,7 +5184,6 @@ most touching appeal, she glided by him and took her way to the room
 where her father and brother awaited her presence.
 
 
-
 CHAPTER XIX
 
 EXPLANATIONS
@@ -5699,7 +5406,6 @@ once more the position of lofty reserve that seemed to shut him back
 from advance like a wall of invincible crystal.
 
 
-
 CHAPTER XX
 
 THE BOND THAT UNITES
@@ -5857,9 +5563,3 @@ in him in the days of my trouble, will suffer no abatement in these of
 my joy and prosperity." And with a look that was more than words, she
 gave me a flower from the bouquet she held in her hand, and smilingly
 withdrew.
-
-
-
-
-
-End of the Project Gutenberg Etext of A Strange Disappearance
