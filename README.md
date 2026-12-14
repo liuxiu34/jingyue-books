@@ -6,6 +6,16 @@
 
 > 统计基准：GitHub `main` commit `b6a9f63`。逐本版权、英译本译者版权与文本完整性状态（含 5 部暂缓作品）见[《翻译进度清单》](翻译进度清单.md)；该清单仍将个别项目列为待核。
 
+## 公开图书馆排除项
+
+下列五部作品统一标记为“版权未清，暂不纳入公开图书馆”。公开图书馆的采集、索引、同步、检索与发布必须跳过其书名目录中 `skip_public_library: true` 的作品及其译稿。原始 TXT 继续保留在仓库原位置；状态解除前不得纳入公开馆藏。
+
+- [Hudson River Bracketed](美国/edith-wharton/hudson-river-bracketed/README.md)
+- [Dodsworth](美国/sinclair-lewis/dodsworth/README.md)
+- [The First Sir Percy](英国/baroness-orczy/the-first-sir-percy/README.md)
+- [A Man Could Stand Up](英国/ford-madox-ford/a-man-could-stand-up/README.md)
+- [The Metamorphosis（Kafka；David Wyllie 英译）](德国/franz-kafka/the-metamorphosis/README.md)（底本文本仍位于 `德国/变形记（Ian Johnston英译）.txt`；文件名译者标注与正文署名不一致。）
+
 ## 中国（58 个文件）
 
 - 白氏长庆集（1506 KB）【中文】 `中国/bai-ju-yi/白氏长庆集/白氏长庆集.txt`
